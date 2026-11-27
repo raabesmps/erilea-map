@@ -1,6 +1,8 @@
 # Adarlan, segundo bioma: diagnóstico, plano técnico e proposta visual
 
 **Status:** diagnóstico e **proposta**, com a **direção preliminar** da revisão de 2026-11-25 incorporada (seção abaixo). Nada disto foi implementado e nada foi mesclado. A branch `bioma-adarlan` parte da `v1.0.0` (`e34b710`) e só contém documentação.
+**Conferência canônica (2026-11-27, realizada pela responsável pelo projeto):** C1 certo, C2 certo, C3 certo, C4 errado, C5 certo, C6 certo, C7 certo, C8 errado, C9 errado, C10 errado (itens em [REVISAO-ARTISTICA-ADARLAN.md](REVISAO-ARTISTICA-ADARLAN.md), seção 2.2). Consequências para este plano: **Perranth pertence a Terrasen**; **a predominância agrícola foi abandonada** (nada de mosaico de parcelas como identidade); **a ausência de montanhas não vale** como premissa: o relevo fica em aberto até a leitura do impresso, sem remover as montanhas padrão do sépia e sem criar montanhas novas. As rejeições (C4, C9, C10) **não** autorizam deduzir a posição de Morath, as estradas ou as cordilheiras. As linhas abaixo que dizem o contrário estão **superadas**.
+
 **Revisão de 2026-11-27:** a consolidação foi encerrada; as propostas deste plano que mudaram com a arquitetura construída, a separação canônico × inferência × arte, as referências pendentes, a sequência de protótipos e os critérios de aceitação revistos estão em [REVISAO-ARTISTICA-ADARLAN.md](REVISAO-ARTISTICA-ADARLAN.md), que **prevalece** sobre este documento onde os dois divergirem.
 A consolidação técnica que precisa vir **antes** (planejador genérico, envelhecimento, overlays, testes) está em [CONSOLIDACAO-TECNICA.md](../CONSOLIDACAO-TECNICA.md).
 
@@ -18,8 +20,8 @@ Direção inicial aprovada para orientar o trabalho, **sem substituir a avaliaç
 | Pegada | manter a pegada artística atual; **sem expandir zonas** (Perranth, Endovier, Meah e Anielle ficam fora por ora) |
 | Vegetação | **folhosas** como vegetação predominante |
 | Composição | bosques concentrados e **campos abertos intencionais** |
-| Campos agrícolas | **testar** mosaicos orgânicos e discretos **no raster**; sebes ficam para uma rodada posterior |
-| Colinas | suaves, em ondulação, **condicionadas à conferência do relevo** |
+| Campos agrícolas | ~~testar mosaicos orgânicos no raster~~ **abandonado** (C8 errado, 2026-11-27): explorar **áreas abertas naturais, bosques, variação de vegetação e textura do terreno** |
+| Colinas | suaves, em ondulação, **condicionadas à conferência do relevo**; o relevo inteiro está **em aberto** (C10 errado) até a leitura do impresso |
 | Rifthold | mantém **apenas o marcador** |
 | Carvalhal | aceitar **temporariamente** a diferença de linguagem visual |
 | Estilos | **A em cor e B em sépia** como direção inicial |
@@ -28,6 +30,7 @@ Direção inicial aprovada para orientar o trabalho, **sem substituir a avaliaç
 | Metas quantitativas | são **critérios auxiliares**, não substitutos da avaliação artística |
 
 **Ainda não validado (não tratar como fato):** (1) a **ausência de montanhas** em Adarlan; (2) a **localização política das cidades** (se Perranth, Endovier, Meah e Anielle pertencem a Adarlan); (3) a **presença de campos agrícolas**. Dependem da conferência do mapa impresso e dos itens canônicos.
+**Atualização (conferência de 2026-11-27):** (1) a premissa "planície sem cordilheiras" foi rejeitada (C10); o relevo depende do impresso. (2) Perranth é de **Terrasen**; Endovier, Meah e Anielle são de **Adarlan** (política; continuam fora da pegada artística). (3) A terra agrícola foi rejeitada (C8).
 
 ## 0. Resultado em uma tabela
 
@@ -114,12 +117,12 @@ Há uma **faixa rala em `y ≈ 0,22`** (2,7 no mapa atual; 4,9 com Terrasen refi
 | Ponto | Classificação | Observação |
 |---|---|---|
 | Adarlan é o império do centro; capital Rifthold, à beira do Rio Avery | [CÂNONE] | no mapa, Rifthold = Forte da Fenda (decisão sua) |
-| Planície central e costa, com cidades, campos e estradas | [CÂNONE a conferir] | base da proposta de campos e de menos mata |
+| Planície central e costa, com cidades, campos e estradas | **rejeitado em 2026-11-27** (C8 terra agrícola, C9 estradas imperiais, C10 planície sem cordilheiras: errados) | a proposta de campos agrícolas foi abandonada; estradas e relevo **não** são deduzidos da rejeição |
 | Floresta Carvalhal (Oakwald) a oeste, de **carvalhos** | [MAPA] [CÂNONE a conferir] | no impresso é a grande mancha pontilhada; apoia folhosas em Adarlan |
 | Linha tracejada logo ao sul do Lago de Perranth | [MAPA] (recorte local) | provavelmente o **limite** Terrasen/Adarlan; define a faixa de transição |
 | Terreno aberto a leste de Perranth e rios de traço duplo | [MAPA] (recortes locais) | pergaminho quase vazio: apoia campos abertos |
 | Rio de Orynth desce para sudeste até a costa | [MAPA] | já desenhado (aprovado); vira **corredor** de árvores ribeirinhas, não novo rio |
-| Endovier (minas de sal), Perranth, Meah, Anielle associados a Adarlan | [CÂNONE a conferir] | seus pontos estão **fora** da zona artística atual |
+| Endovier (minas de sal), Perranth, Meah, Anielle associados a Adarlan | **conferido em 2026-11-27:** Endovier, Meah e Anielle **são** de Adarlan; **Perranth é de Terrasen** | os pontos de Adarlan continuam **fora** da zona artística (decisão de escopo) |
 | Baía da Caveira / Enseada do Sino na costa leste | [MAPA] | costa aprovada; só o acabamento (areia, juncos) é artístico |
 | Estradas imperiais | [CÂNONE a conferir] | **não** serão desenhadas: rotas são geografia aprovada e não se inventam |
 | Pomares, plantações, moinhos como símbolos | [ARTE] | não aparecem no impresso; só entram se você aprovar |

@@ -548,6 +548,18 @@ Dois defeitos do próprio portão foram encontrados e corrigidos durante a demon
 
 **Uso a partir de agora:** `npm run portao` para validar; `npm run publicar` para publicar. **Não se faz `git push` encadeado a outros comandos.** Os logs de falha ficam em `.portao/logs/` (ignorados pelo git).
 
+### 10.8 Ocorrência de 2026-11-27: portão disparado pelo Git Bash (letra minúscula da unidade)
+
+**O que aconteceu:** no commit `ad210aa` (só documentação), `npm run publicar` foi disparado pelo **Git Bash** com o diretório entrado como `/c/xampp/...`. A etapa `unit` falhou com os **18 arquivos** quebrando **antes da coleta** (`Tests: no tests`), todos com `TypeError: Cannot read properties of undefined (reading 'config')` no primeiro `describe`. O portão funcionou como projetado: parou, preservou o log (`.portao/logs/2026-11-27T21-36-47-873Z/unit.log`), gravou o selo com `ok: false`, e **nada foi publicado**.
+
+**Diagnóstico (reproduzido):**
+- As versões de `vitest` e `@vitest/*` estavam consistentes (4.1.12) e o `node_modules` não tinha mudado desde o último portão aprovado; não havia outra instalação do Vitest acima do projeto.
+- No Git Bash, `cd /c/xampp/...` faz o Node receber a unidade como **`c:` minúsculo**, enquanto o Vitest normaliza a raiz para `C:`; o Vitest acaba carregado **duas vezes** e o `describe` do arquivo de teste não encontra o executor.
+- **Reprodução:** o mesmo arquivo (`spoiler.test.ts`) **falha** no Git Bash após `cd /c/...` e **passa** no Git Bash após `cd "C:/..."` e no **PowerShell** (que normaliza a unidade para `C:`).
+- **Não é regressão de código** (o commit só tinha documentação e o mesmo código passara no portão anterior).
+
+**Procedimento validado:** o portão e a publicação são disparados pelo **PowerShell** (`Set-Location 'C:\xampp\htdocs\portfolio\erilea-map'; npm run publicar`). Nessa condição, o mesmo commit passou no portão completo (unit, build, navegador 182 s) e foi publicado. **O portão não foi alterado** (decisão da revisão de 2026-11-27); uma proteção contra a unidade minúscula fica como possível melhoria futura, a propor.
+
 ## 11. Etapa 0d: camada vetorial e `MapaView` para vários biomas — funcionalmente aprovada, com ressalvas de desempenho
 
 Terrasen continua o **único** bioma real; o segundo bioma usado nos testes é **sintético** (`tests/fixtures/bioma-sintetico.ts`) e **nunca** é registrado em produção. Nenhum valor mestre foi regenerado (`mestre.json › atualizacoes` continua vazia); geografia, hidrografia, lugares, rotas e `bordaSul` intactos; demo não atualizada; sem merge; sem protótipo de Adarlan.
