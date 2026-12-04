@@ -245,4 +245,4 @@ Calculadas **separadamente** por sub-área (bosques, campos abertos, corredores,
 1. **R-2 recebida** (conferência canônica, 2026-11-27). **R-1** continua bloqueante para o P3 e para o relevo; **R-3** antes do P2.
 2. Ecótono T1 × T2: **no P3**, por comparação visual.
 3. Ordem **P1 → P2 → P3 → P4** com parada entre eles: aprovada.
-4. **P1 autorizado** (2026-11-27), com texturas revisadas M1–M3; para após o P1.
+4. **P1 autorizado** (2026-11-27), com texturas revisadas M1–M3; **entregue para avaliação visual**: [P1-IDENTIDADE-DO-CHAO.md](p1/P1-IDENTIDADE-DO-CHAO.md). Nenhuma combinação escolhida.

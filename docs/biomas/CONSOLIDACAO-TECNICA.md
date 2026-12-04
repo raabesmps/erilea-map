@@ -320,7 +320,7 @@ Leitura:
 | **R8** | **implementada na 0d** (`tests/navegador/integracao.pw.ts`, 6 testes, com Terrasen + bioma sintético): sem duplicação, ordem global, alinhamento, troca de modo, interação, URLs. **Ainda não exercitada com um segundo bioma real**; será repetida com Adarlan |
 | **R10** | **parcial**: caminhos e tamanho do SVG medidos (≈ 7% do orçamento provisório); picos de zoom investigados **sem causa confirmada**; **o orçamento de +10% de tempo de renderização permanece não verificado** (medição inconclusiva, 11.5); celular só emulado. É ferramenta manual (`tests/desempenho/medir-zoom.mjs`), **fora do portão** |
 | R9 | implementada na 0b |
-| R4 | entra com Adarlan |
+| R4 | **implementada no P1 de Adarlan** (`tests/navegador/adarlan-r4.pw.ts`): 0 pixels alterados no interior protegido de Terrasen e 0 além de 1,6 das zonas de Adarlan, em todas as variantes ([P1](adarlan/p1/P1-IDENTIDADE-DO-CHAO.md)) |
 
 Infraestrutura (**implementada na 0a**): `@playwright/test` como `devDependency`, `tests/navegador/` (config, página vazia, comparador de pixels, `mestre.pw.ts`), scripts `npm run test:navegador`, `npm run golden:referencia` e `npm run mestre:atualizar -- --motivo "..."`; usa o Google Chrome instalado (`channel: 'chrome'`), sem baixar navegador. As camadas R1 (plano), R2, R5, R6, R7 rodam em Vitest puro, sem navegador.
 
