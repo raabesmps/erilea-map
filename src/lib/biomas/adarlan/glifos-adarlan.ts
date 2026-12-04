@@ -259,14 +259,244 @@ function pintarArvore(ctx: Ctx, a: Arvore, s: number, c: Cores, modo: ModoDesenh
   if (modo === 'sepia') for (const o of a.copas) hachurar(ctx, o, c)
 }
 
+/** The style argument selects the finish (A control, B moderate, C hand-illustrated); only colour honours B and C. */
 function desenharArvore(familia: Familia): Desenhista {
-  return (ctx, g, _estilo, modo) => {
+  return (ctx, g, estilo, modo) => {
     ctx.save()
     ctx.translate(g.x, g.y)
     ctx.rotate(g.rot)
-    pintarArvore(ctx, estruturaArvore(familia, g.tam, g.v), g.tam, cores(modo), modo, g.v)
+    if (modo === 'cor' && (estilo === 'B' || estilo === 'C')) pintarArvoreRefinada(ctx, estruturaArvoreRefinada(familia, g.tam, g.v, estilo), g.tam, estilo, g.v)
+    else pintarArvore(ctx, estruturaArvore(familia, g.tam, g.v), g.tam, cores(modo), modo, g.v)
     ctx.restore()
   }
+}
+
+// ---- P2.1: hand-illustrated finishes B and C for the colour broadleaves ----------------------------------------------------------------
+// A (the P2 drawing above) stays byte-identical as the control. B and C are separate functions: lighter halo and outline,
+// organic lit masses instead of round highlights, crowns merged by bridge masses, tapered trunks with twigs, softer ground shadow,
+// and (alongada) wider proportions. They only apply in colour: sepia is still under evaluation and ignores the finish.
+export type Acabamento = 'A' | 'B' | 'C'
+type Refino = 'B' | 'C'
+
+interface Crescente {
+  o: Copa
+  a0: number
+  a1: number
+  r: number
+}
+interface ArvoreRefinada extends Arvore {
+  /** Bridge masses that join neighbouring crowns (part of the silhouette, no own outline or light). */
+  pontes: Copa[]
+  /** Visible twigs (thin quadratic strokes). */
+  ramos: [number, number, number, number, number, number][]
+  /** Organic light masses following the crown contour on the lit (left / upper) side. */
+  crescentes: Crescente[]
+  trincoCurva: number
+}
+
+const luzDe = (q: Q, o: Copa, k: number, fase: number, n: number, k0: number) => gerarCopa(o.cx - o.rx * 0.2, o.cy - o.ry * 0.22, o.rx * k, o.ry * k, n, q, k0, fase)
+const ponteEntre = (q: Q, a: Copa, b: Copa, k0: number): Copa => {
+  const rx = Math.min(a.rx, b.rx) * 0.62 + Math.max(a.rx, b.rx) * 0.12
+  return gerarCopa((a.cx + b.cx) / 2, (a.cy + b.cy) / 2, rx, rx * 0.8, 6, q, k0, 0.3, 0.1)
+}
+function crescentesDe(q: Q, o: Copa, n: number, k0: number): Crescente[] {
+  const out: Crescente[] = []
+  for (let j = 0; j < n; j++) {
+    const t = n === 1 ? 0.5 : j / (n - 1)
+    const a = (1.0 + 0.6 * t + (q(k0 + j) - 0.5) * 0.18) * Math.PI
+    const span = 0.32 + 0.22 * q(k0 + 10 + j)
+    out.push({ o, a0: a - span, a1: a + span, r: 0.58 + 0.2 * q(k0 + 20 + j) })
+  }
+  return out
+}
+
+/** The geometry of a refined (B or C) broadleaf. Same families, same `v`; independent of the mode. */
+export function estruturaArvoreRefinada(familia: Familia, s: number, v: number, acab: Refino): ArvoreRefinada {
+  const q = sorteio(v)
+  const C = acab === 'C'
+  const rug = C ? 0.2 : 0.15
+  const copas: Copa[] = []
+  const pontes: Copa[] = []
+  const luzes: Copa[] = []
+  const troncos: Arvore['troncos'] = []
+  const ramos: ArvoreRefinada['ramos'] = []
+  const crescentes: Crescente[] = []
+  const lado = q(66) < 0.5 ? -1 : 1
+  const curva = (q(60) - 0.5) * 0.34 * s
+  const noTronco = (t: number): P => {
+    const [x0, y0, cx, cy, x1, y1] = troncos[0]!
+    return [(1 - t) ** 2 * x0 + 2 * (1 - t) * t * cx + t * t * x1, (1 - t) ** 2 * y0 + 2 * (1 - t) * t * cy + t * t * y1]
+  }
+  const galho = (t: number, dir: number, comp: number, alt: number) => {
+    const [px, py] = noTronco(t)
+    ramos.push([px, py, px + dir * comp * 0.45, py - alt * 0.4, px + dir * comp, py - alt])
+  }
+
+  if (familia === 'ampla') {
+    const rx = s * (0.86 + 0.3 * q(1))
+    const ry = s * (0.72 + 0.24 * q(2))
+    const cy = -s * (1.15 + 0.2 * q(3))
+    const cx = (q(4) - 0.5) * 0.35 * s
+    const esq = q(22) > 0.3 ? gerarCopa(cx - rx * 0.64, cy + ry * 0.3, rx * (0.4 + 0.18 * q(20)), ry * 0.55, 6, q, 40, 0, rug) : null
+    const dir = q(23) > 0.4 ? gerarCopa(cx + rx * 0.62, cy + ry * 0.22, rx * (0.36 + 0.18 * q(21)), ry * 0.5, 6, q, 60, 0, rug) : null
+    const main = gerarCopa(cx, cy, rx, ry, 9 + Math.floor(q(5) * 4), q, 10, q(6) * 2, rug)
+    for (const c of [esq, dir]) if (c) (copas.push(c), pontes.push(ponteEntre(q, c, main, 130 + copas.length * 9)))
+    copas.push(main)
+    for (const c of copas) luzes.push(luzDe(q, c, c === main ? 0.58 : 0.52, 0.3 + q(7), c === main ? 7 : 5, 80 + luzes.length * 7))
+    crescentes.push(...crescentesDe(q, main, C ? 4 : 2, 150))
+    if (C) for (const c of copas) if (c !== main) crescentes.push(...crescentesDe(q, c, 1, 170 + copas.indexOf(c) * 5))
+    troncos.push([0, s * 0.08, cx * 0.3 + curva, -s * 0.4, cx * 0.55, cy + ry * 0.4])
+    galho(0.42, lado, s * (0.38 + 0.2 * q(61)), s * 0.42)
+    if (q(62) > 0.4) galho(0.62, -lado, s * (0.3 + 0.15 * q(63)), s * 0.34)
+  } else if (familia === 'alongada') {
+    // wider than P2's: an ovate crown with a heavier lower half and a side lobe that breaks the column
+    const rx = s * ((C ? 0.7 : 0.62) + 0.24 * q(1))
+    const ry = s * (0.9 + 0.28 * q(2))
+    const cy = -s * (1.32 + 0.14 * q(3))
+    const cx = (q(4) - 0.5) * 0.45 * s
+    const base = gerarCopa(cx + (q(6) - 0.5) * 0.3 * rx, cy + ry * 0.32, rx * 0.98, ry * 0.56, 7, q, 40, 0, rug)
+    const main = gerarCopa(cx, cy, rx, ry, 8 + Math.floor(q(5) * 3), q, 10, 0.2, rug * 0.9)
+    const topo = gerarCopa(cx - rx * 0.12, cy - ry * 0.7, rx * 0.5, ry * 0.26, 5, q, 60, 0, rug)
+    const lat = gerarCopa(cx + lado * rx * 0.74, cy + ry * (0.02 + 0.2 * q(8)), rx * 0.5, ry * 0.3, 5, q, 100, 0, rug)
+    copas.push(base, lat, main, topo)
+    pontes.push(ponteEntre(q, lat, main, 140), ponteEntre(q, base, main, 146))
+    luzes.push(luzDe(q, base, 0.5, 0.3, 5, 90), luzDe(q, lat, 0.45, 0.2, 4, 95), luzDe(q, main, 0.56, 0.5, 6, 80), luzDe(q, topo, 0.5, 0.1, 4, 99))
+    crescentes.push(...crescentesDe(q, main, C ? 4 : 2, 150))
+    if (C) crescentes.push(...crescentesDe(q, topo, 1, 170))
+    troncos.push([0, s * 0.08, cx * 0.4 + curva, -s * 0.3, cx * 0.6, cy + ry * 0.5])
+    galho(0.5, -lado, s * (0.3 + 0.15 * q(61)), s * 0.3)
+  } else {
+    const main = gerarCopa(-s * 0.1 + (q(4) - 0.5) * 0.2 * s, -s * 1.12, s * 0.84 * (0.9 + 0.2 * q(1)), s * 0.7 * (0.9 + 0.2 * q(2)), 9, q, 10, q(6) * 2, rug)
+    const alta = gerarCopa(-s * (0.46 + 0.3 * q(7)), -s * (1.66 + 0.18 * q(8)), s * 0.56 * (0.9 + 0.25 * q(9)), s * 0.5, 6, q, 40, 0, rug)
+    const baixa = gerarCopa(s * (0.56 + 0.18 * q(12)), -s * (0.8 + 0.15 * q(13)), s * 0.5 * (0.9 + 0.2 * q(14)), s * 0.42, 6, q, 60, 0, rug)
+    const lasca = q(15) > 0.5 ? gerarCopa(s * 0.2 * (q(16) - 0.4), -s * 2.2, s * 0.3, s * 0.25, 5, q, 120, 0, rug) : null
+    copas.push(baixa, main, alta)
+    if (lasca) copas.push(lasca)
+    pontes.push(ponteEntre(q, main, alta, 130), ponteEntre(q, main, baixa, 136))
+    for (const c of copas) luzes.push(luzDe(q, c, c === main ? 0.58 : 0.55, 0.3, 5, 90 + copas.indexOf(c) * 7))
+    crescentes.push(...crescentesDe(q, main, C ? 4 : 2, 150), ...crescentesDe(q, alta, C ? 2 : 1, 165))
+    troncos.push([0, s * 0.08, -s * 0.06 + curva, -s * 0.3, main.cx * 0.7, main.cy + main.ry * 0.5])
+    troncos.push([main.cx * 0.5, -s * 0.5, alta.cx * 0.5, -s * 0.9, alta.cx, alta.cy + alta.ry * 0.6])
+    troncos.push([main.cx * 0.5, -s * 0.45, baixa.cx * 0.6, -s * 0.5, baixa.cx, baixa.cy + baixa.ry * 0.5])
+    galho(0.3, -lado, s * 0.32, s * 0.28)
+  }
+  return { troncos, espessura: Math.max(1.3, s * 0.2), copas, luzes, brilhos: [], sombras: [], pontes, ramos, crescentes, trincoCurva: curva }
+}
+
+function tracarCrescente(ctx: Ctx, c: Crescente) {
+  const P = (a: number, k: number): P => [c.o.cx + Math.cos(a) * c.o.rx * k, c.o.cy + Math.sin(a) * c.o.ry * k]
+  const am = (c.a0 + c.a1) / 2
+  const p0 = P(c.a0, c.r)
+  const p1 = P(c.a1, c.r)
+  const co = P(am, c.r * 1.12)
+  const ci = P(am, c.r * 0.7)
+  ctx.beginPath()
+  ctx.moveTo(p0[0], p0[1])
+  ctx.quadraticCurveTo(co[0], co[1], p1[0], p1[1])
+  ctx.quadraticCurveTo(ci[0], ci[1], p0[0], p0[1])
+  ctx.closePath()
+}
+
+/** Only the contour segments on the shaded side (right / lower), one path. */
+function tracarSombraDoContorno(ctx: Ctx, o: Copa) {
+  ctx.beginPath()
+  for (let i = 0; i < o.v.length; i++) {
+    const c = o.c[i]!
+    const a = Math.atan2((c[1] - o.cy) / o.ry, (c[0] - o.cx) / o.rx)
+    if (a < -0.25 * Math.PI || a > 0.75 * Math.PI) continue
+    const v0 = o.v[i]!
+    const e = o.v[(i + 1) % o.v.length]!
+    ctx.moveTo(v0[0], v0[1])
+    ctx.quadraticCurveTo(c[0], c[1], e[0], e[1])
+  }
+}
+
+function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refino, v: number) {
+  const c = cores('cor')
+  const C = acab === 'C'
+  const q = sorteio(v)
+  ctx.lineJoin = 'round'
+  ctx.lineCap = 'round'
+  const silhueta = [...a.copas, ...a.pontes]
+  // light halo only: it keeps the crown readable on the ground without a dark sticker edge
+  ctx.strokeStyle = C ? 'rgba(14,30,18,0.26)' : 'rgba(14,30,18,0.38)'
+  ctx.fillStyle = C ? 'rgba(14,30,18,0.26)' : 'rgba(14,30,18,0.38)'
+  ctx.lineWidth = C ? 1.1 : 1.7
+  for (const o of silhueta) {
+    tracar(ctx, o)
+    ctx.fill()
+    ctx.stroke()
+  }
+  // soft ground shadow: lower alpha, C layers two feathered blobs
+  if (C) {
+    sombraNoSolo(ctx, s * 0.55, s * 0.13, s * 1.05, s * 0.3, 'rgba(14,26,18,0.07)', q)
+    sombraNoSolo(ctx, s * 0.5, s * 0.12, s * 0.7, s * 0.18, 'rgba(14,26,18,0.11)', q)
+  } else sombraNoSolo(ctx, s * 0.55, s * 0.12, s * 0.85, s * 0.2, 'rgba(14,26,18,0.15)', q)
+  // trunk: tapered, with a root flare; twigs thinner
+  const [x0, y0, cx, cy, x1, y1] = a.troncos[0]!
+  const wb = a.espessura * 0.62
+  const wt = a.espessura * 0.34
+  ctx.beginPath()
+  ctx.moveTo(x0 - wb * 1.35, y0)
+  ctx.quadraticCurveTo(cx - (wb + wt) / 2, cy, x1 - wt, y1)
+  ctx.lineTo(x1 + wt, y1)
+  ctx.quadraticCurveTo(cx + (wb + wt) / 2, cy, x0 + wb * 1.35, y0)
+  ctx.closePath()
+  ctx.fillStyle = c.tronco
+  ctx.fill()
+  if (C) {
+    ctx.strokeStyle = 'rgba(28,20,12,0.42)'
+    ctx.lineWidth = Math.max(0.6, a.espessura * 0.3)
+    ctx.beginPath()
+    ctx.moveTo(x0 + wb * 0.5, y0)
+    ctx.quadraticCurveTo(cx + (wb + wt) * 0.3, cy, x1 + wt * 0.5, y1)
+    ctx.stroke()
+  }
+  ctx.strokeStyle = c.tronco
+  for (let i = 1; i < a.troncos.length; i++) {
+    const [ax, ay, bx, by, ex, ey] = a.troncos[i]!
+    ctx.lineWidth = Math.max(0.9, a.espessura * 0.6)
+    ctx.beginPath()
+    ctx.moveTo(ax, ay)
+    ctx.quadraticCurveTo(bx, by, ex, ey)
+    ctx.stroke()
+  }
+  ctx.lineWidth = Math.max(0.8, a.espessura * 0.45)
+  for (const [ax, ay, bx, by, ex, ey] of a.ramos) {
+    ctx.beginPath()
+    ctx.moveTo(ax, ay)
+    ctx.quadraticCurveTo(bx, by, ex, ey)
+    ctx.stroke()
+  }
+  // one thin ink underlay for the merged silhouette; the fills below cover its inner half and every inner seam
+  ctx.strokeStyle = C ? 'rgba(40,42,30,0.55)' : 'rgba(38,40,28,0.75)'
+  ctx.lineWidth = C ? 1.2 : 1.5
+  for (const o of silhueta) {
+    tracar(ctx, o)
+    ctx.stroke()
+  }
+  for (const o of a.pontes) {
+    preencher(ctx, o, c.sombra)
+    preencher(ctx, derivar(o, 0.9, -o.rx * 0.04, -o.ry * 0.05), c.medio)
+  }
+  const dasCrescentes = (o: Copa) => a.crescentes.filter((k) => k.o === o)
+  a.copas.forEach((o, i) => {
+    preencher(ctx, o, c.sombra)
+    preencher(ctx, derivar(o, 0.92, -o.rx * 0.04, -o.ry * 0.05), c.medio)
+    preencher(ctx, a.luzes[i]!, c.luz)
+    ctx.fillStyle = C ? 'rgba(126,168,90,0.5)' : 'rgba(126,168,90,0.55)'
+    for (const k of dasCrescentes(o)) {
+      tracarCrescente(ctx, k)
+      ctx.fill()
+    }
+    // C: a slightly heavier ink accent on the shaded side only, like a pen that presses harder away from the light
+    if (C) {
+      tracarSombraDoContorno(ctx, o)
+      ctx.strokeStyle = 'rgba(30,34,22,0.7)'
+      ctx.lineWidth = 1.1
+      ctx.stroke()
+    }
+  })
 }
 
 // ---- grove: a small cluster of broadleaves, no mirror symmetry, one dominant tree ------------------------------------------------

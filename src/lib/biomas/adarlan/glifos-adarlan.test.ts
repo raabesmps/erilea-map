@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { GravadorSvg } from '../gravador-svg'
 import { glifosRegistrados } from '../glifos'
 import type { GlifoBase } from '../tipos'
-import { DESENHISTAS_ADARLAN, TIPOS_ADARLAN, estruturaArvore, estruturaBosque, estruturaColina, estruturaJunco, registrarGlifosAdarlan } from './glifos-adarlan'
+import { DESENHISTAS_ADARLAN, TIPOS_ADARLAN, estruturaArvore, estruturaArvoreRefinada, estruturaBosque, estruturaColina, estruturaJunco, registrarGlifosAdarlan } from './glifos-adarlan'
 
 const glifo = (tipo: string, v: number, tam = 9): GlifoBase => ({ x: 0, y: 0, tipo, tam, neve: false, rot: 0, v })
 const gravar = (tipo: (typeof TIPOS_ADARLAN)[number], v: number, modo: 'cor' | 'sepia', tam = 9) => {
@@ -80,6 +80,90 @@ describe('glifos de Adarlan (P2, só folhas de estudo)', () => {
   it('junco: de 5 a 9 hastes, algumas com espiga', () => {
     const contagens = [0.1, 0.3, 0.5, 0.7, 0.9].map((v) => estruturaJunco(9, v).length)
     for (const n of contagens) expect(n >= 5 && n <= 9).toBe(true)
+  })
+
+  it('P2.1: o acabamento A (controle) é exatamente o desenho aprovado no P2 (hashes congelados)', () => {
+    const fnv = (s: string) => {
+      let h = 0x811c9dc5
+      for (let i = 0; i < s.length; i++) {
+        h ^= s.charCodeAt(i)
+        h = Math.imul(h, 0x01000193)
+      }
+      return (h >>> 0).toString(16).padStart(8, '0')
+    }
+    const esperado: Record<string, string> = {
+      'folhosa-ampla/cor': '11ae5660', 'folhosa-ampla/sepia': '3117fb68', 'folhosa-alongada/cor': '13ba295c', 'folhosa-alongada/sepia': '228d6412',
+      'folhosa-irregular/cor': '90999fda', 'folhosa-irregular/sepia': '7343f76f', 'bosque/cor': '3adee594', 'bosque/sepia': 'e05b5b95',
+      'colina-suave/cor': '74cde5cf', 'colina-suave/sepia': 'e5d2f8a7', 'junco/cor': '5e2c37c8', 'junco/sepia': 'a80835fc', 'rasteira/cor': '77d9d4b5', 'rasteira/sepia': 'eb6a3bfe',
+    }
+    for (const t of TIPOS_ADARLAN) {
+      for (const modo of ['cor', 'sepia'] as const) {
+        const gr = new GravadorSvg()
+        for (const v of [0.1, 0.3, 0.5, 0.7, 0.9]) {
+          for (const tam of [6, 9, 12]) {
+            gr.save()
+            gr.translate(v * 100, tam * 10)
+            DESENHISTAS_ADARLAN[t](gr as unknown as CanvasRenderingContext2D, glifo(t, v, tam), 'A', modo)
+            gr.restore()
+          }
+        }
+        expect(fnv(gr.elementos.join('')), `${t}/${modo}`).toBe(esperado[`${t}/${modo}`])
+      }
+    }
+  })
+
+  const FOLHOSAS = ['folhosa-ampla', 'folhosa-alongada', 'folhosa-irregular'] as const
+  const gravarE = (tipo: (typeof FOLHOSAS)[number], v: number, modo: 'cor' | 'sepia', estilo: string, tam = 9) => {
+    const gr = new GravadorSvg()
+    DESENHISTAS_ADARLAN[tipo](gr as unknown as CanvasRenderingContext2D, glifo(tipo, v, tam), estilo, modo)
+    return gr.elementos
+  }
+
+  it('P2.1: B e C são graváveis em SVG, determinísticos e variam com v', () => {
+    for (const t of FOLHOSAS) {
+      for (const est of ['B', 'C']) {
+        for (const tam of [6, 9, 12]) expect(gravarE(t, 0.4, 'cor', est, tam).length).toBeGreaterThan(8)
+        expect(gravarE(t, 0.42, 'cor', est)).toEqual(gravarE(t, 0.42, 'cor', est))
+        expect(new Set([0.1, 0.3, 0.5, 0.7, 0.9].map((v) => gravarE(t, v, 'cor', est).join(''))).size).toBe(5)
+        expect(gravarE(t, 0.42, 'cor', est).join('')).not.toBe(gravarE(t, 0.42, 'cor', 'A').join(''))
+      }
+    }
+  })
+
+  it('P2.1: o sépia ignora o acabamento (avaliação do sépia pendente)', () => {
+    for (const t of FOLHOSAS) for (const est of ['B', 'C']) expect(gravarE(t, 0.5, 'sepia', est)).toEqual(gravarE(t, 0.5, 'sepia', 'A'))
+  })
+
+  it('P2.1: halo e contorno escuros mais leves em B e C (o halo de A tem 2,6 px)', () => {
+    const maior = (els: string[]) => Math.max(...els.map((e) => Number(/stroke-width="([\d.]+)"/.exec(e)?.[1] ?? 0)))
+    for (const t of FOLHOSAS) {
+      expect(maior(gravarE(t, 0.5, 'cor', 'A'))).toBe(2.6)
+      expect(maior(gravarE(t, 0.5, 'cor', 'B'))).toBeLessThan(2.6)
+      expect(maior(gravarE(t, 0.5, 'cor', 'C'))).toBeLessThan(maior(gravarE(t, 0.5, 'cor', 'B')))
+    }
+  })
+
+  it('P2.1: a copa alongada é menos estreita em B e C (razão altura/largura menor que a do P2)', () => {
+    const razao = (est: 'A' | 'B' | 'C') => {
+      const rs = [0.1, 0.3, 0.5, 0.7, 0.9].map((v) => {
+        const a = est === 'A' ? estruturaArvore('alongada', 9, v) : estruturaArvoreRefinada('alongada', 9, v, est)
+        const m = a.copas.reduce((x, c) => (c.rx * c.ry > x.rx * x.ry ? c : x))
+        return m.ry / m.rx
+      })
+      return rs.reduce((x, y) => x + y, 0) / rs.length
+    }
+    expect(razao('B')).toBeLessThan(razao('A') * 0.85)
+    expect(razao('C')).toBeLessThan(razao('A') * 0.85)
+    expect(razao('B')).toBeGreaterThan(1.1)
+  })
+
+  it('P2.1: troncos e ramos variam discretamente com v e a copa irregular tem pontes entre as massas', () => {
+    for (const est of ['B', 'C'] as const) {
+      const curvas = new Set([0.1, 0.3, 0.5, 0.7, 0.9].map((v) => estruturaArvoreRefinada('ampla', 9, v, est).troncos[0]!.join(',')))
+      expect(curvas.size).toBe(5)
+      expect(estruturaArvoreRefinada('irregular', 9, 0.5, est).pontes.length).toBeGreaterThanOrEqual(2)
+      expect(estruturaArvoreRefinada('irregular', 9, 0.5, est).ramos.length).toBeGreaterThanOrEqual(1)
+    }
   })
 
   it('registrar não altera o conjunto de glifos de Terrasen', () => {

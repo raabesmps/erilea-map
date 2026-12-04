@@ -13,27 +13,27 @@ import { registrarGlifosAdarlan, TIPOS_ADARLAN } from '../../src/lib/biomas/adar
 import type { GlifoBase, ModoDesenho } from '../../src/lib/biomas/tipos'
 import { geometria } from '../navegador/adarlan-geometria'
 
-const W = 2400
-const H = 1680
-const ZM = Math.pow(2, 1.5) // the map's maxZoom (1.5) in scale
+export const W = 2400
+export const H = 1680
+export const ZM = Math.pow(2, 1.5) // the map's maxZoom (1.5) in scale
 const ESTUDO = 6
-const FUNDO = '#211912'
-const TEXTO = '#f1e3c4'
-const SUAVE = '#b9a57f'
+export const FUNDO = '#211912'
+export const TEXTO = '#f1e3c4'
+export const SUAVE = '#b9a57f'
 
 registrarGlifosAdarlan()
 
 type Tipo = string
-const glifo = (tipo: Tipo, v: number, tam: number, x: number, y: number): GlifoBase => ({ x, y, tipo, tam, neve: false, rot: 0, v })
+export const glifo = (tipo: Tipo, v: number, tam: number, x: number, y: number): GlifoBase => ({ x, y, tipo, tam, neve: false, rot: 0, v })
 /** Terrasen's approved style: A in colour, B in sepia. Adarlan's glyphs ignore the style. */
 const estiloDe = (modo: ModoDesenho) => (modo === 'cor' ? 'A' : 'B')
 
-function render(modo: ModoDesenho): HTMLCanvasElement {
+export function render(modo: ModoDesenho): HTMLCanvasElement {
   const ativos = ativosDoEstado({ terrasen: 'AB', adarlan: modo === 'cor' ? 'A2s' : 'A3' }, { vetor: false })
   return renderTerrain(W, H, 11, modo === 'cor' ? 'colorido' : 'classico', 'v3', 'alta', { ativos })
 }
 
-function recortar(cv: HTMLCanvasElement, x: number, y: number, w: number, h: number): HTMLCanvasElement {
+export function recortar(cv: HTMLCanvasElement, x: number, y: number, w: number, h: number): HTMLCanvasElement {
   const out = document.createElement('canvas')
   out.width = w
   out.height = h
@@ -41,7 +41,7 @@ function recortar(cv: HTMLCanvasElement, x: number, y: number, w: number, h: num
   return out
 }
 
-function mediana(cv: HTMLCanvasElement): string {
+export function mediana(cv: HTMLCanvasElement): string {
   const d = cv.getContext('2d')!.getImageData(0, 0, cv.width, cv.height).data
   const canais = [[], [], []] as number[][]
   for (let i = 0; i < d.length; i += 4) for (let k = 0; k < 3; k++) canais[k]!.push(d[i + k]!)
@@ -73,7 +73,7 @@ function rasterizar(ctx: CanvasRenderingContext2D, glifos: GlifoBase[], modo: Mo
 }
 
 /** The raster path of the map: drawn at 1×, then magnified by the browser with smoothing (what zoom does to the raster layer). */
-function ampliar(src: HTMLCanvasElement, z: number, suave = true): HTMLCanvasElement {
+export function ampliar(src: HTMLCanvasElement, z: number, suave = true): HTMLCanvasElement {
   const out = document.createElement('canvas')
   out.width = Math.round(src.width * z)
   out.height = Math.round(src.height * z)
@@ -85,8 +85,8 @@ function ampliar(src: HTMLCanvasElement, z: number, suave = true): HTMLCanvasEle
 }
 
 // ---- layout helpers ------------------------------------------------------------------------------------------------------
-const M = 18
-function folha(titulo: string, sub: string, w: number, h: number): { cv: HTMLCanvasElement; c: CanvasRenderingContext2D } {
+export const M = 18
+export function folha(titulo: string, sub: string, w: number, h: number): { cv: HTMLCanvasElement; c: CanvasRenderingContext2D } {
   const cv = document.createElement('canvas')
   cv.width = Math.max(Math.ceil(w), 1100)
   cv.height = Math.ceil(h + 90)
@@ -101,13 +101,13 @@ function folha(titulo: string, sub: string, w: number, h: number): { cv: HTMLCan
   c.fillText(sub, M, 68)
   return { cv, c }
 }
-const legenda = (c: CanvasRenderingContext2D, t: string, x: number, y: number, cor = TEXTO, tam = 16) => {
+export const legenda = (c: CanvasRenderingContext2D, t: string, x: number, y: number, cor = TEXTO, tam = 16) => {
   c.fillStyle = cor
   c.font = `${tam}px Georgia, serif`
   c.fillText(t, x, y)
 }
-const png = (cv: HTMLCanvasElement) => cv.toDataURL('image/png')
-function tile(cor: string, w: number, h: number): HTMLCanvasElement {
+export const png = (cv: HTMLCanvasElement) => cv.toDataURL('image/png')
+export function tile(cor: string, w: number, h: number): HTMLCanvasElement {
   const cv = document.createElement('canvas')
   cv.width = w
   cv.height = h
@@ -136,8 +136,8 @@ const OUTROS: Familia[] = [
 ]
 const VARIANTES = [0.1, 0.3, 0.5, 0.7, 0.9]
 const ESTUDO_V = [0.2, 0.5, 0.8]
-const CELULA = 64
-const PIV: [number, number] = [32, 52]
+export const CELULA = 64
+export const PIV: [number, number] = [32, 52]
 
 async function folhaFamilias(titulo: string, familias: Familia[], modo: ModoDesenho, chao: string): Promise<string> {
   const wNativo = 15 * (CELULA + 4) + 190
@@ -190,10 +190,10 @@ async function folhaFamilias(titulo: string, familias: Familia[], modo: ModoDese
 
 // ---- scenes over the real ground (sheets 3, 5, 6) ------------------------------------------------------------------------------------------
 type Item = [Tipo, number, number, number, number] // tipo, v, tam, x, y (crop-local)
-const CROP = { w: 240, h: 150 }
+export const CROP = { w: 240, h: 150 }
 
 /** Hand-placed scenes, only to read the glyphs over the ground. Not a distribution scheme (P3). */
-const CENAS: { nome: string; itens: Item[] }[] = [
+export const CENAS: { nome: string; itens: Item[] }[] = [
   {
     nome: 'A · bosques de tamanhos diferentes',
     itens: [
@@ -223,7 +223,7 @@ const CENAS: { nome: string; itens: Item[] }[] = [
     ],
   },
 ]
-const glifosDe = (itens: Item[]) => itens.map(([t, v, s, x, y]) => glifo(t, v, s, x, y))
+export const glifosDe = (itens: Item[]) => itens.map(([t, v, s, x, y]) => glifo(t, v, s, x, y))
 
 /** A Terrasen-style scene of conifers for the readability comparison (same crop size, comparable count, Terrasen's own sizes). */
 function cenaTerrasen(): GlifoBase[] {
@@ -389,7 +389,7 @@ async function folhaLegibilidade(modo: ModoDesenho, base: HTMLCanvasElement, rx:
 }
 
 /** The window (CROP-sized) inside Adarlan with the least water/river (blue pixels) and only land, nearest to Rifthold's area. */
-function acharJanela(cor: HTMLCanvasElement): [number, number] {
+export function acharJanela(cor: HTMLCanvasElement): [number, number] {
   const geo = geometria()
   const d = cor.getContext('2d')!.getImageData(0, 0, W, H).data
   let melhor: [number, number] = [Math.round(0.7 * W), Math.round(0.4 * H)]
