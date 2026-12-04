@@ -7,6 +7,7 @@
  */
 import type { ProtoTerrasen } from '../proto/terrasen'
 import { TERRASEN } from '../proto/terrasen-bioma'
+import { ADARLAN } from './adarlan/adarlan-bioma'
 import { criarPeso } from './amostragem'
 import type { BiomaRefinado, ParteZona, PlanoBioma } from './bioma'
 import { criarOcupacao, type Ocupacao } from './ocupacao'
@@ -16,8 +17,11 @@ import type { EntradaBioma } from './bioma'
 // the registry is the one place that knows every concrete biome; the contract is intentionally loose here
 export type BiomaQualquer = BiomaRefinado<any, any>
 
-/** Production registry: fixed order, Terrasen only. Adarlan is NOT registered. */
-export const BIOMAS_REFINADOS: readonly BiomaQualquer[] = [TERRASEN]
+/**
+ * Production registry, fixed order: Terrasen first (it never sees the later biomes), then Adarlan (prototype P1, ground only,
+ * off by default: only `?adarlan=` activates it).
+ */
+export const BIOMAS_REFINADOS: readonly BiomaQualquer[] = [TERRASEN, ADARLAN]
 
 /** A registered biome together with the configuration it was activated with (the URL parameters, for Terrasen). */
 export interface BiomaAtivo {
@@ -96,7 +100,7 @@ export function emOrdemDeRegistro(ativos: readonly BiomaAtivo[], registro: reado
 /** Applies the palette overrides of the active biomas to the zone list (zones of other biomas are returned untouched). */
 export function aplicarPaletas<T extends { id: string; cor: string; arv?: string; rocha?: string }>(zonas: T[], ativos: readonly BiomaAtivo[]): T[] {
   const paleta: Record<string, ParteZona> = {}
-  for (const a of ativos) Object.assign(paleta, a.bioma.paleta)
+  for (const a of ativos) Object.assign(paleta, a.bioma.paletaDe ? a.bioma.paletaDe(a.config) : a.bioma.paleta)
   return zonas.map((z) => (paleta[z.id] ? { ...z, ...paleta[z.id] } : z))
 }
 
@@ -137,14 +141,17 @@ export function planejarBiomas(ativos: readonly BiomaAtivo[], e: EntradaPlanejam
   return { planos, ocupacao }
 }
 
+/** True when this plan's biome replaces default symbols in the mode (Terrasen: always). */
+const substitui = (p: PlanoDeBioma, modo: ModoDesenho) => p.ativo.bioma.substituiPadrao?.(p.ativo.config, modo) ?? true
+
 /** Drops the map's default symbols that fall where an active biome draws its own (weight above `pesoSubstituicao`). */
-export function filtrarSubstituidos<T extends { x: number; y: number }>(ops: T[], planos: readonly PlanoDeBioma[]): T[] {
-  return ops.filter((o) => !planos.some((p) => p.peso(o.x, o.y) > p.ativo.bioma.pesoSubstituicao))
+export function filtrarSubstituidos<T extends { x: number; y: number }>(ops: T[], planos: readonly PlanoDeBioma[], modo: ModoDesenho = 'cor'): T[] {
+  return ops.filter((o) => !planos.some((p) => substitui(p, modo) && p.peso(o.x, o.y) > p.ativo.bioma.pesoSubstituicao))
 }
 
 /** True where an active biome replaces the default symbols (the sepia painter's `omitir`). */
-export function substituidoEm(x: number, y: number, planos: readonly PlanoDeBioma[]): boolean {
-  return planos.some((p) => p.peso(x, y) > p.ativo.bioma.pesoSubstituicao)
+export function substituidoEm(x: number, y: number, planos: readonly PlanoDeBioma[], modo: ModoDesenho = 'sepia'): boolean {
+  return planos.some((p) => substitui(p, modo) && p.peso(x, y) > p.ativo.bioma.pesoSubstituicao)
 }
 
 /** Paints each active biome's background washes, in registry order. */

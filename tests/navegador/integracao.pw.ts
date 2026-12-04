@@ -99,7 +99,8 @@ test('composição com o bioma sintético: sem duplicação, raster omite exatam
     },
     { W, H },
   )
-  expect(r.producao).toEqual(['terrasen'])
+  // production registry: Terrasen first, then Adarlan (P1, ground only, no symbols, off by default)
+  expect(r.producao).toEqual(['terrasen', 'adarlan'])
   for (const modo of ['cor', 'sepia']) {
     const m = r[modo] as {
       simbolos: { terrasen: number; sintetico: number }
@@ -302,6 +303,11 @@ test('compatibilidade das URLs existentes', async ({ page }) => {
     ['/?livro=7&lang=pt&estilo=classico&terrasen=A&papel=2', { svgs: 1, grupos: 151 }],
     ['/?livro=7&lang=pt&estilo=classico&terrasen=AB&vetor=0', { svgs: 0, grupos: 0 }],
     ['/?livro=7&lang=pt&terrasen=XYZ', { svgs: 0, grupos: 0 }],
+    // Adarlan P1 (ground only): no symbols of its own, so the vector layer is Terrasen's alone
+    ['/?livro=7&lang=pt&adarlan=A2', { svgs: 0, grupos: 0 }],
+    ['/?livro=7&lang=pt&terrasen=AB&adarlan=C3', { svgs: 1, grupos: 151 }],
+    ['/?livro=7&lang=pt&estilo=classico&terrasen=AB&adarlan=B1s', { svgs: 1, grupos: 151 }],
+    ['/?livro=7&lang=pt&adarlan=Z9', { svgs: 0, grupos: 0 }],
   ]
   for (const [url, esperado] of casos) {
     const erros = await abrirApp(page, url)
@@ -314,7 +320,7 @@ test('compatibilidade das URLs existentes', async ({ page }) => {
     // the URL keeps every parameter it was opened with (the app rewrites only what it owns, in the same form)
     const pedidos = new URLSearchParams(url.slice(1))
     const atuais = new URLSearchParams(r.search)
-    for (const [k, v] of pedidos) if (k !== 'terrasen' || ['A', 'B', 'C', 'AB'].includes(v)) expect(atuais.get(k), `${url}: ${k}`).toBe(v)
+    for (const [k, v] of pedidos) if ((k !== 'terrasen' || ['A', 'B', 'C', 'AB'].includes(v)) && (k !== 'adarlan' || /^[ABC][0-3]s?$/.test(v))) expect(atuais.get(k), `${url}: ${k}`).toBe(v)
     if (url.includes('estilo=classico') && esperado.svgs) expect(r.mascara, url).toBe(!url.includes('papel=0'))
     expect(erros, url).toEqual([])
   }

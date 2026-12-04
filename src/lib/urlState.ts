@@ -3,6 +3,7 @@ import type { Router } from 'vue-router'
 import { useAppStore } from '../stores/app'
 import { i18n } from '../i18n'
 import { GEO_PADRAO } from './geografia'
+import { configAdarlan } from './biomas/adarlan/adarlan-bioma'
 
 /** Two-way sync between the URL query (?livro=&lang=&lugar=) and the store. */
 export function useUrlState(router: Router) {
@@ -23,6 +24,8 @@ export function useUrlState(router: Router) {
   store.geo = q.geo === '1' ? 'v1' : q.geo === '2' ? 'v2' : GEO_PADRAO
   store.hidro = q.hidro === 'media' ? 'media' : q.hidro === 'nenhuma' ? 'nenhuma' : 'alta'
   store.terrasen = q.terrasen === 'A' || q.terrasen === 'B' || q.terrasen === 'C' || q.terrasen === 'AB' ? q.terrasen : null
+  // prototype P1 of Adarlan (ground only); invalid values activate nothing
+  store.adarlan = typeof q.adarlan === 'string' && configAdarlan(q.adarlan) ? q.adarlan : null
   store.vetor = q.vetor !== '0'
   // approved finish: B (papel=1) is the default; ?papel=0 (A) and ?papel=2 (C) stay available for comparison
   store.papel = q.papel === '0' ? 0 : q.papel === '2' ? 2 : 1
@@ -45,6 +48,7 @@ export function useUrlState(router: Router) {
       if (store.geo !== GEO_PADRAO) query.geo = store.geo.slice(1)
       if (store.hidro !== 'alta') query.hidro = store.hidro
       if (store.terrasen) query.terrasen = store.terrasen
+      if (store.adarlan) query.adarlan = store.adarlan
       if (store.terrasen && !store.vetor) query.vetor = '0'
       if (store.terrasen && store.vetor && store.papel !== 1) query.papel = String(store.papel)
       router.replace({ query })

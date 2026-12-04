@@ -40,8 +40,12 @@ export interface BiomaRefinado<C = unknown, P extends PlanoBioma = PlanoBioma> {
   zonas: (zonaId: string) => boolean
   /** Palette override; its keys must be zones owned by this biome. */
   paleta: Readonly<Record<string, ParteZona>>
+  /** Palette override that depends on the configuration (Adarlan's candidate palettes); when present it is used instead of `paleta`. */
+  paletaDe?(config: C): Readonly<Record<string, ParteZona>>
   /** Where the weight is above this, the map's default symbols are replaced by this biome's (0.12 for Terrasen). */
   pesoSubstituicao: number
+  /** Whether the default symbols are replaced at all in a mode (absent = always, as for Terrasen). */
+  substituiPadrao?(config: C, modo: ModoDesenho): boolean
   /** Plans the symbols. Deterministic, and it must NOT use the map's shared random stream. */
   planejar(e: EntradaBioma, config: C): P
   /** Soft washes painted under the symbols and over the terrain (optional). */

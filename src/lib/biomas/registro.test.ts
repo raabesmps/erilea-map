@@ -46,8 +46,8 @@ function plano(ativos: BiomaAtivo[], registro: readonly BiomaQualquer[] = [TERRA
 }
 
 describe('registro de biomas refinados', () => {
-  it('o registro de produção tem Terrasen e só Terrasen (Adarlan não está registrado)', () => {
-    expect(BIOMAS_REFINADOS.map((b) => b.id)).toEqual(['terrasen'])
+  it('o registro de produção tem Terrasen PRIMEIRO e depois Adarlan (protótipo P1, desligado por padrão)', () => {
+    expect(BIOMAS_REFINADOS.map((b) => b.id)).toEqual(['terrasen', 'adarlan'])
   })
 
   it('Terrasen planejada pelo registro reproduz o plano mestre da semente 11 (151 símbolos, hash 8a7cb845)', () => {

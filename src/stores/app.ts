@@ -26,6 +26,8 @@ export const useAppStore = defineStore('app', () => {
   const hidro = ref<NivelHidro>('alta')
   /** PROTOTYPE preview (?terrasen=A|B|C|AB). Off by default. */
   const terrasen = ref<VariacaoTerrasen | null>(null)
+  /** PROTOTYPE P1 of Adarlan, ground identity only (?adarlan=A1 … C3, optional s). Off by default. */
+  const adarlan = ref<string | null>(null)
   /** EXPERIMENTAL: with ?terrasen, draw Terrasen symbols as an SVG layer (?vetor=0 keeps them in the raster). */
   const vetor = ref(true)
   /** EXPERIMENTAL: sepia paper integration of the vector symbols, 0 = none (A), 1 = subtle (B, approved default), 2 = a little more (C) (?papel=). */
@@ -75,5 +77,5 @@ export const useAppStore = defineStore('app', () => {
     playRequest.value = { id, n: (playRequest.value?.n ?? 0) + 1 }
   }
 
-  return { book, lang, placeId, style, setStyle, geo, hidro, terrasen, vetor, papel, places, routes, currentPlace, flyRequest, playRequest, setBook, setLang, openPlace, flyTo, play }
+  return { book, lang, placeId, style, setStyle, geo, hidro, terrasen, adarlan, vetor, papel, places, routes, currentPlace, flyRequest, playRequest, setBook, setLang, openPlace, flyTo, play }
 })

@@ -23,7 +23,7 @@ const painting = ref(false)
 const cache: Record<string, string> = {}
 
 /** Active refined biomes for the current state (URL parameters of every registered biome; ?vetor=0 keeps symbols in the raster). */
-const ativosAtuais = (vetor: boolean) => ativosDoEstado({ terrasen: store.terrasen }, { vetor })
+const ativosAtuais = (vetor: boolean) => ativosDoEstado({ terrasen: store.terrasen, adarlan: store.adarlan }, { vetor })
 
 function overlayUrl(style: MapStyle) {
   // single-image path (no vector layer): every active biome draws its symbols in the raster
