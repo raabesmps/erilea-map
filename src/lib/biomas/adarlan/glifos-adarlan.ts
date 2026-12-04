@@ -265,7 +265,7 @@ function desenharArvore(familia: Familia): Desenhista {
     ctx.save()
     ctx.translate(g.x, g.y)
     ctx.rotate(g.rot)
-    if (modo === 'cor' && (estilo === 'B' || estilo === 'C')) pintarArvoreRefinada(ctx, estruturaArvoreRefinada(familia, g.tam, g.v, estilo), g.tam, estilo, g.v)
+    if (modo === 'cor' && (estilo === 'B' || estilo === 'C' || estilo === 'C2')) pintarArvoreRefinada(ctx, estruturaArvoreRefinada(familia, g.tam, g.v, estilo), g.tam, estilo, g.v)
     else pintarArvore(ctx, estruturaArvore(familia, g.tam, g.v), g.tam, cores(modo), modo, g.v)
     ctx.restore()
   }
@@ -275,8 +275,9 @@ function desenharArvore(familia: Familia): Desenhista {
 // A (the P2 drawing above) stays byte-identical as the control. B and C are separate functions: lighter halo and outline,
 // organic lit masses instead of round highlights, crowns merged by bridge masses, tapered trunks with twigs, softer ground shadow,
 // and (alongada) wider proportions. They only apply in colour: sepia is still under evaluation and ignores the finish.
-export type Acabamento = 'A' | 'B' | 'C'
-type Refino = 'B' | 'C'
+/** C2 = C consolidated in P2.2 (ampla identical to C; taller alongada; better integrated irregular). B and C are frozen historical finishes. */
+export type Acabamento = 'A' | 'B' | 'C' | 'C2'
+type Refino = 'B' | 'C' | 'C2'
 
 interface Crescente {
   o: Copa
@@ -291,6 +292,8 @@ interface ArvoreRefinada extends Arvore {
   ramos: [number, number, number, number, number, number][]
   /** Organic light masses following the crown contour on the lit (left / upper) side. */
   crescentes: Crescente[]
+  /** Extra lit masses drawn over the whole crown group (they soften the seams between merged crowns). */
+  uniao: Copa[]
   trincoCurva: number
 }
 
@@ -310,11 +313,21 @@ function crescentesDe(q: Q, o: Copa, n: number, k0: number): Crescente[] {
   return out
 }
 
-/** The geometry of a refined (B or C) broadleaf. Same families, same `v`; independent of the mode. */
+/** Crown height gain of C2 for the alongada (P2.2: between 10% and 15%). */
+export const ALTURA_C2 = 1.12
+/** Stretches crowns vertically about the lowest point of the group (width untouched, bottom edge fixed). */
+function alongarY(cs: Copa[], k: number): Copa[] {
+  const yb = Math.max(...cs.flatMap((o) => [...o.v, ...o.c].map((p) => p[1])))
+  const f = ([x, y]: P): P => [x, yb + (y - yb) * k]
+  return cs.map((o) => ({ cx: o.cx, cy: yb + (o.cy - yb) * k, rx: o.rx, ry: o.ry * k, v: o.v.map(f), c: o.c.map(f) }))
+}
+
+/** The geometry of a refined (B, C or C2) broadleaf. Same families, same `v`; independent of the mode. */
 export function estruturaArvoreRefinada(familia: Familia, s: number, v: number, acab: Refino): ArvoreRefinada {
   const q = sorteio(v)
-  const C = acab === 'C'
+  const C = acab !== 'B'
   const rug = C ? 0.2 : 0.15
+  const uniao: Copa[] = []
   const copas: Copa[] = []
   const pontes: Copa[] = []
   const luzes: Copa[] = []
@@ -358,13 +371,39 @@ export function estruturaArvoreRefinada(familia: Familia, s: number, v: number, 
     const main = gerarCopa(cx, cy, rx, ry, 8 + Math.floor(q(5) * 3), q, 10, 0.2, rug * 0.9)
     const topo = gerarCopa(cx - rx * 0.12, cy - ry * 0.7, rx * 0.5, ry * 0.26, 5, q, 60, 0, rug)
     const lat = gerarCopa(cx + lado * rx * 0.74, cy + ry * (0.02 + 0.2 * q(8)), rx * 0.5, ry * 0.3, 5, q, 100, 0, rug)
-    copas.push(base, lat, main, topo)
-    pontes.push(ponteEntre(q, lat, main, 140), ponteEntre(q, base, main, 146))
-    luzes.push(luzDe(q, base, 0.5, 0.3, 5, 90), luzDe(q, lat, 0.45, 0.2, 4, 95), luzDe(q, main, 0.56, 0.5, 6, 80), luzDe(q, topo, 0.5, 0.1, 4, 99))
-    crescentes.push(...crescentesDe(q, main, C ? 4 : 2, 150))
-    if (C) crescentes.push(...crescentesDe(q, topo, 1, 170))
-    troncos.push([0, s * 0.08, cx * 0.4 + curva, -s * 0.3, cx * 0.6, cy + ry * 0.5])
+    // C2: the crown is 12% taller, same width, same bottom edge (the trunk keeps its length)
+    const peca = acab === 'C2' ? alongarY([base, lat, main, topo], ALTURA_C2) : [base, lat, main, topo]
+    const [base2, lat2, main2, topo2] = peca as [Copa, Copa, Copa, Copa]
+    copas.push(base2, lat2, main2, topo2)
+    pontes.push(ponteEntre(q, lat2, main2, 140), ponteEntre(q, base2, main2, 146))
+    luzes.push(luzDe(q, base2, 0.5, 0.3, 5, 90), luzDe(q, lat2, 0.45, 0.2, 4, 95), luzDe(q, main2, 0.56, 0.5, 6, 80), luzDe(q, topo2, 0.5, 0.1, 4, 99))
+    crescentes.push(...crescentesDe(q, main2, C ? 4 : 2, 150))
+    if (C) crescentes.push(...crescentesDe(q, topo2, 1, 170))
+    troncos.push([0, s * 0.08, cx * 0.4 + curva, -s * 0.3, cx * 0.6, main2.cy + main2.ry * 0.5])
     galho(0.5, -lado, s * (0.3 + 0.15 * q(61)), s * 0.3)
+  } else if (acab === 'C2') {
+    // C2 irregular: the upper mass sits INSIDE the main crown's reach (bigger overlap, big bridges, a shared lit patch). The side of the
+    // asymmetry (dir) and its strength (forca) vary with v. Light is never mirrored: every lit mass stays up-left of its crown.
+    const dir = q(70) < 0.5 ? -1 : 1
+    const forca = 0.65 + 0.7 * q(71)
+    const main = gerarCopa(-s * 0.1 + (q(4) - 0.5) * 0.2 * s, -s * 1.12, s * 0.84 * (0.9 + 0.2 * q(1)), s * 0.7 * (0.9 + 0.2 * q(2)), 9, q, 10, q(6) * 2, rug)
+    const alta = gerarCopa(main.cx + dir * s * (0.14 + 0.16 * forca), main.cy - s * (0.34 + 0.12 * forca), s * (0.58 + 0.1 * q(9)), s * 0.52, 7, q, 40, 0, rug)
+    const baixa = gerarCopa(main.cx - dir * s * (0.5 + 0.2 * q(12)) * (0.8 + 0.3 * forca), s * -(0.8 + 0.15 * q(13)), s * 0.5 * (0.9 + 0.2 * q(14)), s * 0.42, 6, q, 60, 0, rug)
+    const lasca = q(15) > 0.5 ? gerarCopa(alta.cx + dir * s * 0.1 * (q(16) - 0.2), alta.cy - alta.ry * 1.05, s * 0.3, s * 0.25, 5, q, 120, 0, rug) : null
+    copas.push(baixa, main, alta)
+    if (lasca) copas.push(lasca)
+    const ponteGrande = (a: Copa, b: Copa, t: number, k0: number): Copa => {
+      const rx = Math.max(a.rx, b.rx) * 0.9
+      return gerarCopa(a.cx + (b.cx - a.cx) * t, a.cy + (b.cy - a.cy) * t, rx, rx * 0.82, 7, q, k0, 0.3, 0.1)
+    }
+    pontes.push(ponteGrande(main, alta, 0.45, 130), ponteGrande(main, alta, 0.7, 133), ponteEntre(q, main, baixa, 136))
+    for (const c of copas) luzes.push(luzDe(q, c, c === main ? 0.58 : 0.55, 0.3, 5, 90 + copas.indexOf(c) * 7))
+    crescentes.push(...crescentesDe(q, main, 4, 150), ...crescentesDe(q, alta, 2, 165))
+    uniao.push(gerarCopa((main.cx + alta.cx) / 2 - alta.rx * 0.3, (main.cy + alta.cy) / 2 - alta.ry * 0.25, alta.rx * 0.62, alta.ry * 0.5, 6, q, 180, 0.2))
+    troncos.push([0, s * 0.08, -s * 0.06 + curva, -s * 0.3, main.cx * 0.7, main.cy + main.ry * 0.5])
+    troncos.push([main.cx * 0.5, -s * 0.5, (main.cx + alta.cx) * 0.3, -s * 0.9, alta.cx, alta.cy + alta.ry * 0.6])
+    troncos.push([main.cx * 0.5, -s * 0.45, baixa.cx * 0.6, -s * 0.5, baixa.cx, baixa.cy + baixa.ry * 0.5])
+    galho(0.3, -dir, s * 0.32, s * 0.28)
   } else {
     const main = gerarCopa(-s * 0.1 + (q(4) - 0.5) * 0.2 * s, -s * 1.12, s * 0.84 * (0.9 + 0.2 * q(1)), s * 0.7 * (0.9 + 0.2 * q(2)), 9, q, 10, q(6) * 2, rug)
     const alta = gerarCopa(-s * (0.46 + 0.3 * q(7)), -s * (1.66 + 0.18 * q(8)), s * 0.56 * (0.9 + 0.25 * q(9)), s * 0.5, 6, q, 40, 0, rug)
@@ -380,7 +419,7 @@ export function estruturaArvoreRefinada(familia: Familia, s: number, v: number, 
     troncos.push([main.cx * 0.5, -s * 0.45, baixa.cx * 0.6, -s * 0.5, baixa.cx, baixa.cy + baixa.ry * 0.5])
     galho(0.3, -lado, s * 0.32, s * 0.28)
   }
-  return { troncos, espessura: Math.max(1.3, s * 0.2), copas, luzes, brilhos: [], sombras: [], pontes, ramos, crescentes, trincoCurva: curva }
+  return { troncos, espessura: Math.max(1.3, s * 0.2), copas, luzes, brilhos: [], sombras: [], pontes, ramos, crescentes, uniao, trincoCurva: curva }
 }
 
 function tracarCrescente(ctx: Ctx, c: Crescente) {
@@ -411,9 +450,9 @@ function tracarSombraDoContorno(ctx: Ctx, o: Copa) {
   }
 }
 
-function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refino, v: number) {
+function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refino, v: number, semSolo = false) {
   const c = cores('cor')
-  const C = acab === 'C'
+  const C = acab !== 'B'
   const q = sorteio(v)
   ctx.lineJoin = 'round'
   ctx.lineCap = 'round'
@@ -428,7 +467,9 @@ function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refi
     ctx.stroke()
   }
   // soft ground shadow: lower alpha, C layers two feathered blobs
-  if (C) {
+  if (semSolo) {
+    // inside a grove the group casts one shadow (drawn by the grove), so shadows do not stack
+  } else if (C) {
     sombraNoSolo(ctx, s * 0.55, s * 0.13, s * 1.05, s * 0.3, 'rgba(14,26,18,0.07)', q)
     sombraNoSolo(ctx, s * 0.5, s * 0.12, s * 0.7, s * 0.18, 'rgba(14,26,18,0.11)', q)
   } else sombraNoSolo(ctx, s * 0.55, s * 0.12, s * 0.85, s * 0.2, 'rgba(14,26,18,0.15)', q)
@@ -497,6 +538,8 @@ function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refi
       ctx.stroke()
     }
   })
+  ctx.fillStyle = 'rgba(76,128,64,0.5)'
+  for (const o of a.uniao) preencher(ctx, o, 'rgba(76,128,64,0.5)')
 }
 
 // ---- grove: a small cluster of broadleaves, no mirror symmetry, one dominant tree ------------------------------------------------
@@ -533,17 +576,23 @@ export function estruturaBosque(s: number, v: number): Membro[] {
   return out.sort((a, b) => a.y - b.y)
 }
 
-function desenharBosque(ctx: Ctx, g: GlifoBase, _estilo: string, modo: ModoDesenho) {
+/** Style C2 (colour only) draws the grove with the consolidated C broadleaves; anything else keeps the P2 trees (control). */
+function desenharBosque(ctx: Ctx, g: GlifoBase, estilo: string, modo: ModoDesenho) {
   const c = cores(modo)
   const q = sorteio(g.v)
+  const refinado = modo === 'cor' && estilo === 'C2'
   ctx.save()
   ctx.translate(g.x, g.y)
   ctx.rotate(g.rot)
-  sombraNoSolo(ctx, g.tam * 0.45, g.tam * 0.2, g.tam * 2.5, g.tam * 0.8, c.solo, q)
+  if (refinado) {
+    sombraNoSolo(ctx, g.tam * 0.45, g.tam * 0.2, g.tam * 2.7, g.tam * 0.95, 'rgba(14,26,18,0.07)', q)
+    sombraNoSolo(ctx, g.tam * 0.4, g.tam * 0.18, g.tam * 2.1, g.tam * 0.6, 'rgba(14,26,18,0.1)', q)
+  } else sombraNoSolo(ctx, g.tam * 0.45, g.tam * 0.2, g.tam * 2.5, g.tam * 0.8, c.solo, q)
   for (const m of estruturaBosque(g.tam, g.v)) {
     ctx.save()
     ctx.translate(m.x, m.y)
-    pintarArvore(ctx, estruturaArvore(m.familia, m.s, m.v), m.s, c, modo, m.v)
+    if (refinado) pintarArvoreRefinada(ctx, estruturaArvoreRefinada(m.familia, m.s, m.v, 'C2'), m.s, 'C2', m.v, true)
+    else pintarArvore(ctx, estruturaArvore(m.familia, m.s, m.v), m.s, c, modo, m.v)
     ctx.restore()
   }
   ctx.restore()

@@ -1,0 +1,409 @@
+{
+ "porGlifo": {
+  "folhosa-ampla/A/cor": {
+   "caminhos": {
+    "min": 18,
+    "media": 21,
+    "max": 24
+   },
+   "bytes": {
+    "min": 3971,
+    "media": 4842.9,
+    "max": 5734
+   }
+  },
+  "folhosa-ampla/A/sepia": {
+   "caminhos": {
+    "min": 27,
+    "media": 32.3,
+    "max": 38
+   },
+   "bytes": {
+    "min": 5519,
+    "media": 6755.6,
+    "max": 8093
+   }
+  },
+  "folhosa-ampla/B/cor": {
+   "caminhos": {
+    "min": 22,
+    "media": 28.1,
+    "max": 34
+   },
+   "bytes": {
+    "min": 4926,
+    "media": 6377.9,
+    "max": 7783
+   }
+  },
+  "folhosa-ampla/C/cor": {
+   "caminhos": {
+    "min": 29,
+    "media": 36.1,
+    "max": 43
+   },
+   "bytes": {
+    "min": 6110,
+    "media": 7773,
+    "max": 9409
+   }
+  },
+  "folhosa-ampla/C2/cor": {
+   "caminhos": {
+    "min": 29,
+    "media": 36.1,
+    "max": 43
+   },
+   "bytes": {
+    "min": 6110,
+    "media": 7773,
+    "max": 9409
+   }
+  },
+  "folhosa-alongada/A/cor": {
+   "caminhos": {
+    "min": 24,
+    "media": 24,
+    "max": 24
+   },
+   "bytes": {
+    "min": 5022,
+    "media": 5098.7,
+    "max": 5160
+   }
+  },
+  "folhosa-alongada/A/sepia": {
+   "caminhos": {
+    "min": 36,
+    "media": 37.3,
+    "max": 38
+   },
+   "bytes": {
+    "min": 7214,
+    "media": 7357.1,
+    "max": 7533
+   }
+  },
+  "folhosa-alongada/B/cor": {
+   "caminhos": {
+    "min": 39,
+    "media": 39,
+    "max": 39
+   },
+   "bytes": {
+    "min": 8308,
+    "media": 8546.7,
+    "max": 8731
+   }
+  },
+  "folhosa-alongada/C/cor": {
+   "caminhos": {
+    "min": 48,
+    "media": 48,
+    "max": 48
+   },
+   "bytes": {
+    "min": 9990,
+    "media": 10214.5,
+    "max": 10397
+   }
+  },
+  "folhosa-alongada/C2/cor": {
+   "caminhos": {
+    "min": 48,
+    "media": 48,
+    "max": 48
+   },
+   "bytes": {
+    "min": 10026,
+    "media": 10257.3,
+    "max": 10480
+   }
+  },
+  "folhosa-irregular/A/cor": {
+   "caminhos": {
+    "min": 26,
+    "media": 28.7,
+    "max": 32
+   },
+   "bytes": {
+    "min": 5451,
+    "media": 6049.2,
+    "max": 6759
+   }
+  },
+  "folhosa-irregular/A/sepia": {
+   "caminhos": {
+    "min": 39,
+    "media": 44.1,
+    "max": 50
+   },
+   "bytes": {
+    "min": 7689,
+    "media": 8676.3,
+    "max": 9806
+   }
+  },
+  "folhosa-irregular/B/cor": {
+   "caminhos": {
+    "min": 36,
+    "media": 38.7,
+    "max": 42
+   },
+   "bytes": {
+    "min": 7635,
+    "media": 8265,
+    "max": 9002
+   }
+  },
+  "folhosa-irregular/C/cor": {
+   "caminhos": {
+    "min": 44,
+    "media": 47.2,
+    "max": 51
+   },
+   "bytes": {
+    "min": 9034,
+    "media": 9772.1,
+    "max": 10647
+   }
+  },
+  "folhosa-irregular/C2/cor": {
+   "caminhos": {
+    "min": 50,
+    "media": 53.2,
+    "max": 57
+   },
+   "bytes": {
+    "min": 10769,
+    "media": 11539.8,
+    "max": 12432
+   }
+  },
+  "bosque/A/cor": {
+   "caminhos": {
+    "min": 63,
+    "media": 120.4,
+    "max": 169
+   },
+   "bytes": {
+    "min": 14581,
+    "media": 26186.1,
+    "max": 36587
+   }
+  },
+  "bosque/A/sepia": {
+   "caminhos": {
+    "min": 93,
+    "media": 180.4,
+    "max": 255
+   },
+   "bytes": {
+    "min": 19808,
+    "media": 36500.7,
+    "max": 51412
+   }
+  },
+  "bosque/C2/cor": {
+   "caminhos": {
+    "min": 106,
+    "media": 210.3,
+    "max": 295
+   },
+   "bytes": {
+    "min": 23781,
+    "media": 45108.7,
+    "max": 63932
+   }
+  },
+  "colina-suave/A/cor": {
+   "caminhos": {
+    "min": 6,
+    "media": 8.4,
+    "max": 9
+   },
+   "bytes": {
+    "min": 770,
+    "media": 1090.7,
+    "max": 1179
+   }
+  },
+  "colina-suave/A/sepia": {
+   "caminhos": {
+    "min": 14,
+    "media": 19.6,
+    "max": 21
+   },
+   "bytes": {
+    "min": 1925,
+    "media": 2712.1,
+    "max": 2920
+   }
+  },
+  "junco/A/cor": {
+   "caminhos": {
+    "min": 13,
+    "media": 18.5,
+    "max": 24
+   },
+   "bytes": {
+    "min": 1923,
+    "media": 2721.1,
+    "max": 3536
+   }
+  },
+  "junco/A/sepia": {
+   "caminhos": {
+    "min": 13,
+    "media": 18.5,
+    "max": 24
+   },
+   "bytes": {
+    "min": 2016,
+    "media": 2865,
+    "max": 3737
+   }
+  },
+  "rasteira/A/cor": {
+   "caminhos": {
+    "min": 24,
+    "media": 32.4,
+    "max": 36
+   },
+   "bytes": {
+    "min": 4601,
+    "media": 6454.9,
+    "max": 7358
+   }
+  },
+  "rasteira/A/sepia": {
+   "caminhos": {
+    "min": 24,
+    "media": 32.4,
+    "max": 36
+   },
+   "bytes": {
+    "min": 4805,
+    "media": 6726.1,
+    "max": 7658
+   }
+  }
+ },
+ "porComposicao": {
+  "cena-A/A/cor": {
+   "glifos": 9,
+   "caminhos": 536,
+   "bytes": 122991
+  },
+  "cena-A/A/sepia": {
+   "glifos": 9,
+   "caminhos": 761,
+   "bytes": 163165
+  },
+  "cena-A/C2/cor": {
+   "glifos": 9,
+   "caminhos": 870,
+   "bytes": 195378
+  },
+  "cena-B/A/cor": {
+   "glifos": 7,
+   "caminhos": 279,
+   "bytes": 62616
+  },
+  "cena-B/A/sepia": {
+   "glifos": 7,
+   "caminhos": 395,
+   "bytes": 83350
+  },
+  "cena-B/C2/cor": {
+   "glifos": 7,
+   "caminhos": 453,
+   "bytes": 101471
+  },
+  "cena-C/A/cor": {
+   "glifos": 9,
+   "caminhos": 278,
+   "bytes": 58685
+  },
+  "cena-C/A/sepia": {
+   "glifos": 9,
+   "caminhos": 394,
+   "bytes": 78971
+  },
+  "cena-C/C2/cor": {
+   "glifos": 9,
+   "caminhos": 413,
+   "bytes": 89938
+  },
+  "cena-D/A/cor": {
+   "glifos": 9,
+   "caminhos": 200,
+   "bytes": 43176
+  },
+  "cena-D/A/sepia": {
+   "glifos": 9,
+   "caminhos": 271,
+   "bytes": 55849
+  },
+  "cena-D/C2/cor": {
+   "glifos": 9,
+   "caminhos": 297,
+   "bytes": 64168
+  }
+ },
+ "bosques": {
+  "bosque v0.12/A/cor": {
+   "caminhos": 155,
+   "bytes": 32391
+  },
+  "bosque v0.12/C2/cor": {
+   "caminhos": 274,
+   "bytes": 56496
+  },
+  "bosque v0.31/A/cor": {
+   "caminhos": 81,
+   "bytes": 16727
+  },
+  "bosque v0.31/C2/cor": {
+   "caminhos": 144,
+   "bytes": 29886
+  },
+  "bosque v0.52/A/cor": {
+   "caminhos": 99,
+   "bytes": 21595
+  },
+  "bosque v0.52/C2/cor": {
+   "caminhos": 166,
+   "bytes": 34909
+  },
+  "bosque v0.74/A/cor": {
+   "caminhos": 69,
+   "bytes": 14933
+  },
+  "bosque v0.74/C2/cor": {
+   "caminhos": 118,
+   "bytes": 24958
+  },
+  "bosque v0.9/A/cor": {
+   "caminhos": 117,
+   "bytes": 25610
+  },
+  "bosque v0.9/C2/cor": {
+   "caminhos": 199,
+   "bytes": 42299
+  }
+ },
+ "referenciaTerrasen": {
+  "Terrasen conifera (A, cor)": {
+   "min": 16,
+   "media": 16,
+   "max": 16
+  },
+  "Terrasen montanha (A, cor)": {
+   "min": 6,
+   "media": 6,
+   "max": 6
+  }
+ },
+ "nota": "diagnóstico: caminhos = elementos <path> gravados; bytes = comprimento do texto SVG; tamanho 9, 20 valores de v; nada foi otimizado"
+}

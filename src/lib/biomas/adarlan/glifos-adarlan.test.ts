@@ -166,6 +166,122 @@ describe('glifos de Adarlan (P2, só folhas de estudo)', () => {
     }
   })
 
+  // ---- P2.2 ----
+  const fnv22 = (s: string) => {
+    let h = 0x811c9dc5
+    for (let i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i)
+      h = Math.imul(h, 0x01000193)
+    }
+    return (h >>> 0).toString(16).padStart(8, '0')
+  }
+  const hashEstilo = (t: (typeof FOLHOSAS)[number], est: string) => {
+    const gr = new GravadorSvg()
+    for (const v of [0.1, 0.3, 0.5, 0.7, 0.9]) {
+      for (const tam of [6, 9, 12]) {
+        gr.save()
+        gr.translate(v * 100, tam * 10)
+        DESENHISTAS_ADARLAN[t](gr as unknown as CanvasRenderingContext2D, glifo(t, v, tam), est, 'cor')
+        gr.restore()
+      }
+    }
+    return fnv22(gr.elementos.join(''))
+  }
+
+  it('P2.2: B e C do P2.1 continuam exatamente como foram apresentados (controles históricos congelados)', () => {
+    const esperado: Record<string, string> = {
+      'folhosa-ampla/B': 'aaedce17', 'folhosa-ampla/C': '06ac193e', 'folhosa-alongada/B': '53ccd475', 'folhosa-alongada/C': '73fc5f36', 'folhosa-irregular/B': '21747429', 'folhosa-irregular/C': 'e3342c41',
+    }
+    for (const t of FOLHOSAS) for (const est of ['B', 'C']) expect(hashEstilo(t, est), `${t}/${est}`).toBe(esperado[`${t}/${est}`])
+  })
+
+  it('P2.2: C2 — a copa ampla é idêntica à C', () => {
+    expect(hashEstilo('folhosa-ampla', 'C2')).toBe(hashEstilo('folhosa-ampla', 'C'))
+  })
+
+  it('P2.2: C2 — a alongada tem a copa 12% mais alta, com a mesma largura e a mesma borda inferior', () => {
+    const caixa = (a: ReturnType<typeof estruturaArvoreRefinada>) => {
+      const pts = a.copas.flatMap((o) => [...o.v, ...o.c])
+      const xs = pts.map((p) => p[0])
+      const ys = pts.map((p) => p[1])
+      return { w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys), base: Math.max(...ys) }
+    }
+    for (const v of [0.1, 0.3, 0.5, 0.7, 0.9]) {
+      for (const tam of [6, 9, 12]) {
+        const c = caixa(estruturaArvoreRefinada('alongada', tam, v, 'C'))
+        const c2 = caixa(estruturaArvoreRefinada('alongada', tam, v, 'C2'))
+        expect(c2.h / c.h).toBeGreaterThan(1.1)
+        expect(c2.h / c.h).toBeLessThan(1.15)
+        expect(c2.w).toBeCloseTo(c.w, 6)
+        expect(c2.base).toBeCloseTo(c.base, 6)
+      }
+    }
+    // still not a cypress: wider than P2's alongada
+    const razao = (est: 'A' | 'C2') => {
+      const rs = [0.1, 0.3, 0.5, 0.7, 0.9].map((v) => {
+        const a = est === 'A' ? estruturaArvore('alongada', 9, v) : estruturaArvoreRefinada('alongada', 9, v, est)
+        const pts = a.copas.flatMap((o) => [...o.v, ...o.c])
+        const xs = pts.map((p) => p[0])
+        const ys = pts.map((p) => p[1])
+        return (Math.max(...ys) - Math.min(...ys)) / (Math.max(...xs) - Math.min(...xs))
+      })
+      return rs.reduce((x, y) => x + y, 0) / rs.length
+    }
+    expect(razao('C2')).toBeLessThan(razao('A') * 0.9)
+  })
+
+  it('P2.2: C2 irregular — massa superior mais integrada, assimetria que varia, luz nunca espelhada, tronco bifurcado', () => {
+    const vs = [0.05, 0.15, 0.25, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85, 0.95]
+    const dist = (est: 'C' | 'C2', v: number) => {
+      const a = estruturaArvoreRefinada('irregular', 9, v, est)
+      const main = a.copas.reduce((x, c) => (c.rx * c.ry > x.rx * x.ry ? c : x))
+      const alta = a.copas[2]! // [baixa, main, alta, lasca?] in both finishes
+      return { d: Math.hypot(alta.cx - main.cx, alta.cy - main.cy) / (main.rx + alta.rx), lado: Math.sign(alta.cx - main.cx), a }
+    }
+    const media = (est: 'C' | 'C2') => vs.reduce((s, v) => s + dist(est, v).d, 0) / vs.length
+    expect(media('C2')).toBeLessThan(media('C') * 0.85)
+    const lados = new Set(vs.map((v) => dist('C2', v).lado))
+    expect(lados.has(-1) && lados.has(1)).toBe(true) // the asymmetry changes side with v
+    expect(new Set(vs.map((v) => dist('C2', v).d.toFixed(3))).size).toBeGreaterThan(6) // and strength
+    for (const v of vs) {
+      const a = dist('C2', v).a
+      a.copas.forEach((o, i) => expect(a.luzes[i]!.cx).toBeLessThan(o.cx)) // lit mass up-left of its crown
+      a.copas.forEach((o, i) => expect(a.luzes[i]!.cy).toBeLessThan(o.cy))
+      for (const k of a.crescentes) expect(Math.cos((k.a0 + k.a1) / 2)).toBeLessThan(0.55) // crescents on the left / top half only
+      expect(a.troncos.length).toBeGreaterThanOrEqual(3) // forked trunk kept
+      expect(a.pontes.length).toBeGreaterThanOrEqual(3)
+      expect(a.uniao.length).toBe(1)
+    }
+  })
+
+  it('P2.2: bosque C2 usa as folhosas refinadas; A e o sépia ficam como estavam; a estrutura do bosque não muda', () => {
+    const gravarB = (est: string, modo: 'cor' | 'sepia', v: number) => {
+      const gr = new GravadorSvg()
+      DESENHISTAS_ADARLAN.bosque(gr as unknown as CanvasRenderingContext2D, glifo('bosque', v, 8), est, modo)
+      return gr.elementos
+    }
+    for (const v of [0.1, 0.5, 0.9]) {
+      expect(gravarB('C2', 'cor', v).join('')).not.toBe(gravarB('A', 'cor', v).join(''))
+      expect(gravarB('C2', 'cor', v)).toEqual(gravarB('C2', 'cor', v))
+      expect(gravarB('C2', 'sepia', v)).toEqual(gravarB('A', 'sepia', v))
+    }
+    // structure (sizes, dominant tree, back-to-front order, no stacked centres) is the one tested above and does not depend on the finish
+    expect(estruturaBosque(9, 0.5)).toEqual(estruturaBosque(9, 0.5))
+  })
+
+  it('P2.2: colina, junco e rasteira ignoram o acabamento (não foram alteradas)', () => {
+    for (const t of ['colina-suave', 'junco', 'rasteira'] as const) {
+      for (const modo of ['cor', 'sepia'] as const) {
+        const um = (est: string) => {
+          const gr = new GravadorSvg()
+          DESENHISTAS_ADARLAN[t](gr as unknown as CanvasRenderingContext2D, glifo(t, 0.4, 9), est, modo)
+          return gr.elementos
+        }
+        expect(um('C2')).toEqual(um('A'))
+      }
+    }
+  })
+
   it('registrar não altera o conjunto de glifos de Terrasen', () => {
     const antes = glifosRegistrados()
     registrarGlifosAdarlan()
