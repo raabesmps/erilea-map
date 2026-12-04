@@ -25,7 +25,7 @@ Direção inicial aprovada para orientar o trabalho, **sem substituir a avaliaç
 | Rifthold | mantém **apenas o marcador** |
 | Carvalhal | aceitar **temporariamente** a diferença de linguagem visual |
 | Estilos | **A em cor e B em sépia** como direção inicial |
-| Paleta | **A selecionada provisoriamente** (chão `#95994A`, campos `#A5936B`, copa `#244E2D`); **B e C permanecem documentadas como alternativas** (seção 4.1). A aprovação definitiva vem **depois da comparação visual no mapa renderizado**; nenhuma delas está implementada |
+| Paleta | **A aprovada no P1 (2026-12-04), com a textura M2 no colorido e S3 no sépia** (chão `#95994A`, campos `#A5936B`, copa `#244E2D`); **B e C, M1 e M3, S1 e S2 ficam documentadas como alternativas estudadas** (seção 4.1 e [P1](p1/P1-IDENTIDADE-DO-CHAO.md)). Justificativa: chão distinto dos vizinhos (ΔE ≈ 10 a 12) e textura natural, sem parcelas. A intensidade da M2 e dos traços da S3 será reavaliada com os novos glifos. O chão está implementado **só atrás de `?adarlan=`** (desligado por padrão) |
 | Transição com Terrasen | **não pode remover, deslocar ou redesenhar** símbolos aprovados; Adarlan complementa a vegetação **somente dentro da faixa autorizada** |
 | Metas quantitativas | são **critérios auxiliares**, não substitutos da avaliação artística |
 

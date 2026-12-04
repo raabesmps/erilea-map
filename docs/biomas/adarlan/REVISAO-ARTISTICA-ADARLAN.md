@@ -245,4 +245,6 @@ Calculadas **separadamente** por sub-área (bosques, campos abertos, corredores,
 1. **R-2 recebida** (conferência canônica, 2026-11-27). **R-1** continua bloqueante para o P3 e para o relevo; **R-3** antes do P2.
 2. Ecótono T1 × T2: **no P3**, por comparação visual.
 3. Ordem **P1 → P2 → P3 → P4** com parada entre eles: aprovada.
-4. **P1 autorizado** (2026-11-27), com texturas revisadas M1–M3; **entregue para avaliação visual**: [P1-IDENTIDADE-DO-CHAO.md](p1/P1-IDENTIDADE-DO-CHAO.md). Nenhuma combinação escolhida.
+4. **P1 autorizado** (2026-11-27), com texturas revisadas M1–M3; entregue e **aprovado em 2026-12-04**: colorido **A + M2**, sépia **S3**; B, C, M1, M3, S1 e S2 ficam como alternativas estudadas; **não retomar a predominância agrícola**; sem nova etapa de refinamento só do chão (intensidade reavaliada com os glifos). Rastreabilidade das métricas confirmada (18 imagens idênticas byte a byte em `e99271a`). Detalhes: [P1-IDENTIDADE-DO-CHAO.md](p1/P1-IDENTIDADE-DO-CHAO.md).
+5. **P2 autorizado** (2026-12-04): folhas de símbolos para avaliação, **sem distribuição no mapa**; entregue para avaliação visual: [P2-NOVOS-GLIFOS.md](p2/P2-NOVOS-GLIFOS.md). Nenhuma proposta escolhida. **R-3 continua pendente** (os desenhos são propostas, não estão consolidados).
+6. O R4 é **evidência indireta** de que o gerador aleatório compartilhado não foi consumido, não prova isolada (ver o documento do P1). O teste R4 permanece no portão.

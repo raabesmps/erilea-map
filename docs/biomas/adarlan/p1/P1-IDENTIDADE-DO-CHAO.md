@@ -1,6 +1,21 @@
 # Adarlan · P1 · identidade do chão (para avaliação visual)
 
-**Status:** protótipo **desligado por padrão**, só acessível pelo parâmetro experimental `?adarlan=`. **Nenhuma combinação foi escolhida**: a decisão é sua, depois de comparar as alternativas renderizadas. Sem glifos novos, sem distribuição espacial, sem ecótono, sem remoção de montanhas, sem otimizações; demo não atualizada; sem merge.
+**Status:** **P1 aprovado técnica e artisticamente (2026-12-04)**. Protótipo **desligado por padrão**, só acessível pelo parâmetro experimental `?adarlan=`. Sem glifos novos neste protótipo, sem distribuição espacial, sem ecótono, sem remoção de montanhas, sem otimizações; demo não atualizada; sem merge.
+
+## Decisão de 2026-12-04 (responsável pelo projeto)
+
+| Modo | Escolha | `?adarlan=` | Justificativa registrada |
+|---|---|---|---|
+| Colorido | **paleta A + textura M2** (manchas orgânicas de vegetação e campos abertos naturais) | `A2` | chão distinto dos vizinhos (ΔE ≈ 10 a 12 contra 3,7 a 5,2 antes); a M2 é a de maior variação de dispersão sem divisões, sem leitura de parcelas e sem grade; dá a direção de **planícies naturais temperadas, com vegetação irregular, áreas abertas intencionais e identidade própria** |
+| Sépia | **textura S3** (relevo natural e traços delicados) | `A3` (a paleta não age no sépia) | traços finos de tinta sépia, no idioma do pergaminho, sem alterar o tom médio |
+
+**Alternativas estudadas e mantidas documentadas** (não implementadas como padrão): paletas **B** e **C**; texturas **M1** e **M3**; **S1** e **S2**. **Não retomar a hipótese de predominância agrícola.** Não haverá nova etapa de refinamento exclusivo do chão: a intensidade da M2 e dos traços da S3 será **reavaliada quando os novos glifos estiverem presentes** (P2/P3).
+
+## Rastreabilidade das métricas e das pranchas
+
+`metricas-p1.json` foi gerada em 2026-11-27 (21:31, hora local) com o `HEAD` em `cd7dd41` **mais as alterações de P1 ainda não commitadas** (o campo `commit` do arquivo original aponta `cd7dd41` por isso; `cd7dd41` só tinha documentação). O código do P1 entrou em `3ff684f` e as pranchas em `e99271a`.
+
+Verificação feita em 2026-12-04: nenhum arquivo de `src/`, `scripts/` ou de configuração foi modificado depois da geração (só `tests/navegador/integracao.pw.ts`, que não participa da renderização, e `src/` é idêntico entre `3ff684f` e `e99271a`). Como prova direta, o gerador foi **reexecutado em `e99271a`**: as **18 imagens ficaram idênticas byte a byte** às commitadas e as métricas mudaram **apenas** em `geradoEm` e `commit` (agora `e99271a`). Conclusão: **nenhuma renderização relevante mudou entre `cd7dd41` e `e99271a`; nenhuma prancha ou métrica precisou ser refeita**, e os valores mestre não foram tocados.
 
 ## Como ver no app
 
@@ -53,7 +68,9 @@ Todas com semente 11, geo v3, hidrografia alta, **Terrasen ligada como aprovada*
 
 **Por que o chão não usa a sobreposição de zona:** o campo de cor mistura as zonas até `d < 1,25`, e a elipse de `r05-adarlan` entra no interior de `r03-terrasen`. Trocar a cor da zona mudaria pixels dentro de Terrasen. O chão é repintado num passo próprio que reproduz exatamente a mudança da sobreposição, multiplicada por uma **máscara de proteção** (0 onde `d_Terrasen ≤ 1`, subindo até 1 em `d = 1,12`). Só a cor da **copa** dos símbolos padrão de Adarlan usa a sobreposição de zona. O R4 mostra que a proteção funciona: nenhum pixel alterado tem `d_Terrasen ≤ 1`.
 
-**Gerador aleatório compartilhado:** o chão usa só o hash próprio (`h2`) e o ruído do mapa. Se algum passo consumisse o gerador compartilhado, os símbolos padrão do resto do mapa se deslocariam e o R4 acusaria pixels fora do alcance; acusou **0**.
+**Gerador aleatório compartilhado:** o chão usa só o hash próprio (`h2`) e o ruído do mapa, por construção. O R4 é uma **evidência indireta** da preservação do gerador compartilhado, **não uma prova isolada** de que ele não é consumido: se algum passo o consumisse de modo a deslocar os símbolos padrão do resto do mapa, esses símbolos apareceriam como pixels fora do alcance declarado, e o R4 acusou **0**. Um consumo que não alterasse nenhum pixel (por exemplo, depois do último desenho que usa o gerador) **não seria detectado** pelo R4. A garantia vem da combinação: construção (só `h2` e ruído do mapa), o R4 e os testes unitários de determinismo.
+
+**R4 no portão:** `tests/navegador/adarlan-r4.pw.ts` (4 testes) continua na etapa `navegador` do portão e foi preservado sem alterações.
 
 ## Métricas de cor (colorido, chão sem os símbolos padrão)
 
