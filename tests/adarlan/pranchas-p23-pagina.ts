@@ -13,7 +13,7 @@ import { TERRASEN } from '../../src/lib/proto/terrasen-bioma'
 import type { GlifoBase, ModoDesenho } from '../../src/lib/biomas/tipos'
 import { CELULA, CROP, M, PIV, SUAVE, TEXTO, W, H, ZM, acharJanela, ampliar, folha, glifo, legenda, mediana, png, recortar, render, tile } from './pranchas-p2-pagina'
 
-type Variante = 'orig' | 'ref'
+type Variante = 'orig' | 'ref' | 'origC2'
 const VS = [0.1, 0.3, 0.5, 0.7, 0.9]
 const COMPLEMENTARES = ['colina-suave', 'junco', 'rasteira']
 const ehArvore = (t: string) => t.startsWith('folhosa') || t === 'bosque'
@@ -26,6 +26,7 @@ const ehArvore = (t: string) => t.startsWith('folhosa') || t === 'bosque'
 function estiloPara(g: GlifoBase, v: Variante, modo: ModoDesenho): string {
   if (g.tipo === 'conifera' || g.tipo === 'colina' || g.tipo === 'montanha') return modo === 'cor' ? 'A' : 'B'
   if (v === 'orig') return 'A'
+  if (v === 'origC2') return COMPLEMENTARES.includes(g.tipo) ? 'A' : modo === 'cor' && ehArvore(g.tipo) ? 'C2' : 'A'
   if (COMPLEMENTARES.includes(g.tipo)) return 'R'
   return modo === 'cor' && ehArvore(g.tipo) ? 'C2' : 'A'
 }
@@ -150,10 +151,10 @@ async function folhaComposicoes(modo: ModoDesenho, base: HTMLCanvasElement, rx: 
     for (const [ci, v] of [[0, 'orig'], [1, 'ref']] as [number, Variante][]) {
       const crop = recortar(base, rx, ry, CROP.w, CROP.h)
       // the trees follow the same rule in both columns: the control keeps the P2 trees everywhere
-      raster(crop.getContext('2d')!, gs, v === 'orig' ? 'orig' : 'ref', modo)
+      raster(crop.getContext('2d')!, gs, v === 'orig' ? 'origC2' : 'ref', modo)
       c.drawImage(crop, M + ci * (CROP.w + 10), y)
       c.drawImage(ampliar(recortar(base, rx, ry, CROP.w, CROP.h), ZM), M + 2 * (CROP.w + 10) + ci * (zw + 10), y)
-      c.drawImage(await vetorial(gs, v, modo, CROP.w, CROP.h, ZM), M + 2 * (CROP.w + 10) + ci * (zw + 10), y)
+      c.drawImage(await vetorial(gs, v === 'orig' ? 'origC2' : v, modo, CROP.w, CROP.h, ZM), M + 2 * (CROP.w + 10) + ci * (zw + 10), y)
     }
     legenda(c, CENAS[i]!.nome, M, y + zh + 24, TEXTO, 16)
   }
