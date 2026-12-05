@@ -1,0 +1,338 @@
+{
+ "folhosa-ampla · P2 (controle) · cor": {
+  "caminhos": {
+   "min": 18,
+   "media": 21,
+   "max": 24
+  },
+  "kb": {
+   "min": 3.9,
+   "media": 4.7,
+   "max": 5.6
+  }
+ },
+ "folhosa-ampla · P2 (controle) · sepia": {
+  "caminhos": {
+   "min": 27,
+   "media": 32.3,
+   "max": 38
+  },
+  "kb": {
+   "min": 5.4,
+   "media": 6.6,
+   "max": 7.9
+  }
+ },
+ "folhosa-ampla · C2 · cor": {
+  "caminhos": {
+   "min": 29,
+   "media": 36.1,
+   "max": 43
+  },
+  "kb": {
+   "min": 6,
+   "media": 7.6,
+   "max": 9.2
+  }
+ },
+ "folhosa-ampla · C2 · sepia": {
+  "caminhos": {
+   "min": 38,
+   "media": 47.3,
+   "max": 57
+  },
+  "kb": {
+   "min": 7.5,
+   "media": 9.5,
+   "max": 11.4
+  }
+ },
+ "folhosa-alongada · P2 (controle) · cor": {
+  "caminhos": {
+   "min": 24,
+   "media": 24,
+   "max": 24
+  },
+  "kb": {
+   "min": 4.9,
+   "media": 5,
+   "max": 5
+  }
+ },
+ "folhosa-alongada · P2 (controle) · sepia": {
+  "caminhos": {
+   "min": 36,
+   "media": 37.3,
+   "max": 38
+  },
+  "kb": {
+   "min": 7,
+   "media": 7.2,
+   "max": 7.4
+  }
+ },
+ "folhosa-alongada · C2 · cor": {
+  "caminhos": {
+   "min": 48,
+   "media": 48,
+   "max": 48
+  },
+  "kb": {
+   "min": 9.8,
+   "media": 10,
+   "max": 10.2
+  }
+ },
+ "folhosa-alongada · C2 · sepia": {
+  "caminhos": {
+   "min": 66,
+   "media": 66,
+   "max": 66
+  },
+  "kb": {
+   "min": 12.8,
+   "media": 13,
+   "max": 13.2
+  }
+ },
+ "folhosa-irregular · P2 (controle) · cor": {
+  "caminhos": {
+   "min": 26,
+   "media": 28.7,
+   "max": 32
+  },
+  "kb": {
+   "min": 5.3,
+   "media": 5.9,
+   "max": 6.6
+  }
+ },
+ "folhosa-irregular · P2 (controle) · sepia": {
+  "caminhos": {
+   "min": 39,
+   "media": 44.1,
+   "max": 50
+  },
+  "kb": {
+   "min": 7.5,
+   "media": 8.5,
+   "max": 9.6
+  }
+ },
+ "folhosa-irregular · C2 · cor": {
+  "caminhos": {
+   "min": 50,
+   "media": 53.2,
+   "max": 57
+  },
+  "kb": {
+   "min": 10.5,
+   "media": 11.3,
+   "max": 12.1
+  }
+ },
+ "folhosa-irregular · C2 · sepia": {
+  "caminhos": {
+   "min": 64,
+   "media": 69,
+   "max": 75
+  },
+  "kb": {
+   "min": 12.9,
+   "media": 13.9,
+   "max": 15.2
+  }
+ },
+ "bosque · P2 (controle) · cor": {
+  "caminhos": {
+   "min": 63,
+   "media": 120.4,
+   "max": 169
+  },
+  "kb": {
+   "min": 14.2,
+   "media": 25.6,
+   "max": 35.7
+  }
+ },
+ "bosque · P2 (controle) · sepia": {
+  "caminhos": {
+   "min": 93,
+   "media": 180.4,
+   "max": 255
+  },
+  "kb": {
+   "min": 19.3,
+   "media": 35.6,
+   "max": 50.2
+  }
+ },
+ "bosque · C2 · cor": {
+  "caminhos": {
+   "min": 106,
+   "media": 210.3,
+   "max": 295
+  },
+  "kb": {
+   "min": 23.2,
+   "media": 44.1,
+   "max": 62.4
+  }
+ },
+ "bosque · C2 · sepia": {
+  "caminhos": {
+   "min": 112,
+   "media": 225.8,
+   "max": 314
+  },
+  "kb": {
+   "min": 21.7,
+   "media": 42.1,
+   "max": 59.2
+  }
+ },
+ "colina-suave · P2 (controle) · cor": {
+  "caminhos": {
+   "min": 6,
+   "media": 8.4,
+   "max": 9
+  },
+  "kb": {
+   "min": 0.8,
+   "media": 1.1,
+   "max": 1.2
+  }
+ },
+ "colina-suave · P2 (controle) · sepia": {
+  "caminhos": {
+   "min": 14,
+   "media": 19.6,
+   "max": 21
+  },
+  "kb": {
+   "min": 1.9,
+   "media": 2.6,
+   "max": 2.9
+  }
+ },
+ "colina-suave · R · cor": {
+  "caminhos": {
+   "min": 12,
+   "media": 17.1,
+   "max": 18
+  },
+  "kb": {
+   "min": 2.6,
+   "media": 3.7,
+   "max": 3.9
+  }
+ },
+ "colina-suave · R · sepia": {
+  "caminhos": {
+   "min": 18,
+   "media": 25.6,
+   "max": 29
+  },
+  "kb": {
+   "min": 3.5,
+   "media": 5,
+   "max": 5.5
+  }
+ },
+ "junco · P2 (controle) · cor": {
+  "caminhos": {
+   "min": 13,
+   "media": 18.5,
+   "max": 24
+  },
+  "kb": {
+   "min": 1.9,
+   "media": 2.7,
+   "max": 3.5
+  }
+ },
+ "junco · P2 (controle) · sepia": {
+  "caminhos": {
+   "min": 13,
+   "media": 18.5,
+   "max": 24
+  },
+  "kb": {
+   "min": 2,
+   "media": 2.8,
+   "max": 3.6
+  }
+ },
+ "junco · R · cor": {
+  "caminhos": {
+   "min": 11,
+   "media": 19.4,
+   "max": 29
+  },
+  "kb": {
+   "min": 2,
+   "media": 3.5,
+   "max": 5.2
+  }
+ },
+ "junco · R · sepia": {
+  "caminhos": {
+   "min": 11,
+   "media": 19.4,
+   "max": 29
+  },
+  "kb": {
+   "min": 2.1,
+   "media": 3.6,
+   "max": 5.3
+  }
+ },
+ "rasteira · P2 (controle) · cor": {
+  "caminhos": {
+   "min": 24,
+   "media": 32.4,
+   "max": 36
+  },
+  "kb": {
+   "min": 4.5,
+   "media": 6.3,
+   "max": 7.2
+  }
+ },
+ "rasteira · P2 (controle) · sepia": {
+  "caminhos": {
+   "min": 24,
+   "media": 32.4,
+   "max": 36
+  },
+  "kb": {
+   "min": 4.7,
+   "media": 6.6,
+   "max": 7.5
+  }
+ },
+ "rasteira · R · cor": {
+  "caminhos": {
+   "min": 29,
+   "media": 41.8,
+   "max": 56
+  },
+  "kb": {
+   "min": 3.8,
+   "media": 5.5,
+   "max": 7.3
+  }
+ },
+ "rasteira · R · sepia": {
+  "caminhos": {
+   "min": 29,
+   "media": 41.8,
+   "max": 56
+  },
+  "kb": {
+   "min": 4.2,
+   "media": 5.9,
+   "max": 8
+  }
+ }
+}

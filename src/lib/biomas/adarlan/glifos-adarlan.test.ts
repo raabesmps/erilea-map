@@ -254,7 +254,7 @@ describe('glifos de Adarlan (P2, só folhas de estudo)', () => {
     }
   })
 
-  it('P2.2: bosque C2 usa as folhosas refinadas; A e o sépia ficam como estavam; a estrutura do bosque não muda', () => {
+  it('P2.2: bosque C2 usa as folhosas refinadas; A fica como estava; a estrutura do bosque não muda', () => {
     const gravarB = (est: string, modo: 'cor' | 'sepia', v: number) => {
       const gr = new GravadorSvg()
       DESENHISTAS_ADARLAN.bosque(gr as unknown as CanvasRenderingContext2D, glifo('bosque', v, 8), est, modo)
@@ -263,7 +263,7 @@ describe('glifos de Adarlan (P2, só folhas de estudo)', () => {
     for (const v of [0.1, 0.5, 0.9]) {
       expect(gravarB('C2', 'cor', v).join('')).not.toBe(gravarB('A', 'cor', v).join(''))
       expect(gravarB('C2', 'cor', v)).toEqual(gravarB('C2', 'cor', v))
-      expect(gravarB('C2', 'sepia', v)).toEqual(gravarB('A', 'sepia', v))
+      expect(gravarB('B', 'sepia', v)).toEqual(gravarB('A', 'sepia', v)) // B/C stay ignored in sepia; C2 is the P2.4 sepia finish
     }
     // structure (sizes, dominant tree, back-to-front order, no stacked centres) is the one tested above and does not depend on the finish
     expect(estruturaBosque(9, 0.5)).toEqual(estruturaBosque(9, 0.5))
@@ -362,5 +362,55 @@ describe("P2.3: colinas, juncos e vegetação rasteira refinados (estilo 'R')", 
   it("o junco original continua com a estrutura do P2", () => {
     expect(estruturaJunco(9, 0.4).length).toBeGreaterThan(0)
     expect(estruturaColina(9, 0.4).length).toBeGreaterThan(0)
+  })
+})
+
+describe('P2.4: sépia das folhosas e dos bosques com a geometria C2', () => {
+  const FOL = ['folhosa-ampla', 'folhosa-alongada', 'folhosa-irregular', 'bosque'] as const
+  const VS4 = [0.05, 0.3, 0.55, 0.8, 0.97]
+  const um = (t: (typeof FOL)[number], est: string, modo: 'cor' | 'sepia', v: number, tam = 9) => {
+    const gr = new GravadorSvg()
+    DESENHISTAS_ADARLAN[t](gr as unknown as CanvasRenderingContext2D, glifo(t, v, tam), est, modo)
+    return gr.elementos
+  }
+
+  it('usa a MESMA geometria C2 do colorido: toda forma do colorido existe no sépia', () => {
+    for (const t of FOL) for (const v of VS4) for (const d of ds(um(t, 'C2', 'cor', v))) expect(ds(um(t, 'C2', 'sepia', v)).has(d)).toBe(true)
+  })
+
+  it('é gravável, determinístico e diferente do sépia original do P2 (controle intacto)', () => {
+    for (const t of FOL) {
+      for (const v of VS4) {
+        expect(um(t, 'C2', 'sepia', v).length).toBeGreaterThan(8)
+        expect(um(t, 'C2', 'sepia', v)).toEqual(um(t, 'C2', 'sepia', v))
+        expect(um(t, 'C2', 'sepia', v)).not.toEqual(um(t, 'A', 'sepia', v))
+      }
+    }
+  })
+
+  it('o colorido C2 não mudou (valores congelados do P2.2: ampla, alongada, irregular e bosque, 3 tamanhos × 5 variações)', () => {
+    const h = (t: (typeof FOL)[number]) => {
+      const gr = new GravadorSvg()
+      for (const tam of [6, 9, 12]) for (const v of [0.1, 0.3, 0.5, 0.7, 0.9]) DESENHISTAS_ADARLAN[t](gr as unknown as CanvasRenderingContext2D, glifo(t, v, tam), 'C2', 'cor')
+      let x = 2166136261
+      for (const ch of gr.elementos.join('')) x = Math.imul(x ^ ch.charCodeAt(0), 16777619) >>> 0
+      return x.toString(16)
+    }
+    expect({ a: h('folhosa-ampla'), l: h('folhosa-alongada'), i: h('folhosa-irregular'), b: h('bosque') }).toEqual({ a: '9e6d30b8', l: '68d32521', i: '59707221', b: 'af5ba119' })
+  })
+
+  it('halo claro reduzido: nenhum contorno claro de 2,6 px; dentro do bosque não há halo claro nenhum', () => {
+    const claros = (els: string[]) => els.filter((e) => e.includes('stroke="rgba(238,226,190') || e.includes("stroke='rgba(238,226,190"))
+    for (const v of VS4) {
+      expect(claros(um('bosque', 'C2', 'sepia', v)).length).toBe(0)
+      expect(claros(um('bosque', 'A', 'sepia', v)).length).toBeGreaterThan(0)
+      const largura = (els: string[]) => Math.max(0, ...claros(els).map((e) => Number(/stroke-width="([0-9.]+)"/.exec(e)?.[1] ?? 0)))
+      expect(largura(um('folhosa-ampla', 'A', 'sepia', v))).toBeCloseTo(2.6, 1)
+      expect(largura(um('folhosa-ampla', 'C2', 'sepia', v))).toBeLessThan(1)
+    }
+  })
+
+  it('B e C continuam ignorados no sépia', () => {
+    for (const t of FOL) for (const e of ['B', 'C']) expect(um(t, e, 'sepia', 0.4)).toEqual(um(t, 'A', 'sepia', 0.4))
   })
 })

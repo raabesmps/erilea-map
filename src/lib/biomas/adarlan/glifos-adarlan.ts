@@ -265,7 +265,7 @@ function desenharArvore(familia: Familia): Desenhista {
     ctx.save()
     ctx.translate(g.x, g.y)
     ctx.rotate(g.rot)
-    if (modo === 'cor' && (estilo === 'B' || estilo === 'C' || estilo === 'C2')) pintarArvoreRefinada(ctx, estruturaArvoreRefinada(familia, g.tam, g.v, estilo), g.tam, estilo, g.v)
+    if ((modo === 'cor' && (estilo === 'B' || estilo === 'C' || estilo === 'C2')) || (modo === 'sepia' && estilo === 'C2')) pintarArvoreRefinada(ctx, estruturaArvoreRefinada(familia, g.tam, g.v, estilo as Refino), g.tam, estilo as Refino, g.v, false, modo)
     else pintarArvore(ctx, estruturaArvore(familia, g.tam, g.v), g.tam, cores(modo), modo, g.v)
     ctx.restore()
   }
@@ -450,25 +450,34 @@ function tracarSombraDoContorno(ctx: Ctx, o: Copa) {
   }
 }
 
-function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refino, v: number, semSolo = false) {
-  const c = cores('cor')
+function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refino, v: number, semSolo = false, modo: ModoDesenho = 'cor') {
+  const c = cores(modo)
+  // P2.4: in sepia the SAME C2 geometry is finished as pen and ink on parchment (no pale sticker halo, soft lit masses, hatching on the shaded side)
+  const S = modo === 'sepia'
   const C = acab !== 'B'
   const q = sorteio(v)
   ctx.lineJoin = 'round'
   ctx.lineCap = 'round'
   const silhueta = [...a.copas, ...a.pontes]
   // light halo only: it keeps the crown readable on the ground without a dark sticker edge
-  ctx.strokeStyle = C ? 'rgba(14,30,18,0.26)' : 'rgba(14,30,18,0.38)'
-  ctx.fillStyle = C ? 'rgba(14,30,18,0.26)' : 'rgba(14,30,18,0.38)'
-  ctx.lineWidth = C ? 1.1 : 1.7
-  for (const o of silhueta) {
-    tracar(ctx, o)
-    ctx.fill()
-    ctx.stroke()
+  const halo = S ? 'rgba(238,226,190,0.26)' : C ? 'rgba(14,30,18,0.26)' : 'rgba(14,30,18,0.38)'
+  ctx.strokeStyle = halo
+  ctx.fillStyle = halo
+  ctx.lineWidth = S ? 0.8 : C ? 1.1 : 1.7
+  // sepia: no halo at all inside a grove, where the pale edges of neighbours would pile up into light seams
+  if (!(S && semSolo)) {
+    for (const o of silhueta) {
+      tracar(ctx, o)
+      ctx.fill()
+      ctx.stroke()
+    }
   }
   // soft ground shadow: lower alpha, C layers two feathered blobs
   if (semSolo) {
     // inside a grove the group casts one shadow (drawn by the grove), so shadows do not stack
+  } else if (S) {
+    sombraNoSolo(ctx, s * 0.55, s * 0.13, s * 1.05, s * 0.3, 'rgba(62,44,28,0.06)', q)
+    sombraNoSolo(ctx, s * 0.5, s * 0.12, s * 0.7, s * 0.18, 'rgba(62,44,28,0.09)', q)
   } else if (C) {
     sombraNoSolo(ctx, s * 0.55, s * 0.13, s * 1.05, s * 0.3, 'rgba(14,26,18,0.07)', q)
     sombraNoSolo(ctx, s * 0.5, s * 0.12, s * 0.7, s * 0.18, 'rgba(14,26,18,0.11)', q)
@@ -510,8 +519,8 @@ function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refi
     ctx.stroke()
   }
   // one thin ink underlay for the merged silhouette; the fills below cover its inner half and every inner seam
-  ctx.strokeStyle = C ? 'rgba(40,42,30,0.55)' : 'rgba(38,40,28,0.75)'
-  ctx.lineWidth = C ? 1.2 : 1.5
+  ctx.strokeStyle = S ? 'rgba(62,44,28,0.66)' : C ? 'rgba(40,42,30,0.55)' : 'rgba(38,40,28,0.75)'
+  ctx.lineWidth = S ? 1 : C ? 1.2 : 1.5
   for (const o of silhueta) {
     tracar(ctx, o)
     ctx.stroke()
@@ -525,7 +534,7 @@ function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refi
     preencher(ctx, o, c.sombra)
     preencher(ctx, derivar(o, 0.92, -o.rx * 0.04, -o.ry * 0.05), c.medio)
     preencher(ctx, a.luzes[i]!, c.luz)
-    ctx.fillStyle = C ? 'rgba(126,168,90,0.5)' : 'rgba(126,168,90,0.55)'
+    ctx.fillStyle = S ? 'rgba(238,226,190,0.3)' : C ? 'rgba(126,168,90,0.5)' : 'rgba(126,168,90,0.55)'
     for (const k of dasCrescentes(o)) {
       tracarCrescente(ctx, k)
       ctx.fill()
@@ -533,13 +542,14 @@ function pintarArvoreRefinada(ctx: Ctx, a: ArvoreRefinada, s: number, acab: Refi
     // C: a slightly heavier ink accent on the shaded side only, like a pen that presses harder away from the light
     if (C) {
       tracarSombraDoContorno(ctx, o)
-      ctx.strokeStyle = 'rgba(30,34,22,0.7)'
+      ctx.strokeStyle = S ? 'rgba(52,38,24,0.82)' : 'rgba(30,34,22,0.7)'
       ctx.lineWidth = 1.1
       ctx.stroke()
     }
   })
-  ctx.fillStyle = 'rgba(76,128,64,0.5)'
-  for (const o of a.uniao) preencher(ctx, o, 'rgba(76,128,64,0.5)')
+  ctx.fillStyle = S ? 'rgba(212,192,148,0.34)' : 'rgba(76,128,64,0.5)'
+  for (const o of a.uniao) preencher(ctx, o, S ? 'rgba(212,192,148,0.34)' : 'rgba(76,128,64,0.5)')
+  if (S) for (const o of a.copas) hachurar(ctx, o, c)
 }
 
 // ---- grove: a small cluster of broadleaves, no mirror symmetry, one dominant tree ------------------------------------------------
@@ -580,18 +590,19 @@ export function estruturaBosque(s: number, v: number): Membro[] {
 function desenharBosque(ctx: Ctx, g: GlifoBase, estilo: string, modo: ModoDesenho) {
   const c = cores(modo)
   const q = sorteio(g.v)
-  const refinado = modo === 'cor' && estilo === 'C2'
+  const refinado = estilo === 'C2'
   ctx.save()
   ctx.translate(g.x, g.y)
   ctx.rotate(g.rot)
   if (refinado) {
-    sombraNoSolo(ctx, g.tam * 0.45, g.tam * 0.2, g.tam * 2.7, g.tam * 0.95, 'rgba(14,26,18,0.07)', q)
-    sombraNoSolo(ctx, g.tam * 0.4, g.tam * 0.18, g.tam * 2.1, g.tam * 0.6, 'rgba(14,26,18,0.1)', q)
+    const sepia = modo === 'sepia'
+    sombraNoSolo(ctx, g.tam * 0.45, g.tam * 0.2, g.tam * 2.7, g.tam * 0.95, sepia ? 'rgba(62,44,28,0.06)' : 'rgba(14,26,18,0.07)', q)
+    sombraNoSolo(ctx, g.tam * 0.4, g.tam * 0.18, g.tam * 2.1, g.tam * 0.6, sepia ? 'rgba(62,44,28,0.09)' : 'rgba(14,26,18,0.1)', q)
   } else sombraNoSolo(ctx, g.tam * 0.45, g.tam * 0.2, g.tam * 2.5, g.tam * 0.8, c.solo, q)
   for (const m of estruturaBosque(g.tam, g.v)) {
     ctx.save()
     ctx.translate(m.x, m.y)
-    if (refinado) pintarArvoreRefinada(ctx, estruturaArvoreRefinada(m.familia, m.s, m.v, 'C2'), m.s, 'C2', m.v, true)
+    if (refinado) pintarArvoreRefinada(ctx, estruturaArvoreRefinada(m.familia, m.s, m.v, 'C2'), m.s, 'C2', m.v, true, modo)
     else pintarArvore(ctx, estruturaArvore(m.familia, m.s, m.v), m.s, c, modo, m.v)
     ctx.restore()
   }
