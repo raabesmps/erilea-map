@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { GravadorSvg } from '../gravador-svg'
 import { glifosRegistrados } from '../glifos'
 import type { GlifoBase } from '../tipos'
-import { DESENHISTAS_ADARLAN, TIPOS_ADARLAN, estruturaArvore, estruturaArvoreRefinada, estruturaBosque, estruturaColina, estruturaJunco, registrarGlifosAdarlan } from './glifos-adarlan'
+import { DESENHISTAS_ADARLAN, TIPOS_ADARLAN, estruturaArvore, estruturaArvoreRefinada, estruturaBosque, estruturaColina, estruturaColinaR, estruturaJunco, estruturaJuncoR, estruturaRasteiraR, registrarGlifosAdarlan } from './glifos-adarlan'
 
 const glifo = (tipo: string, v: number, tam = 9): GlifoBase => ({ x: 0, y: 0, tipo, tam, neve: false, rot: 0, v })
 const gravar = (tipo: (typeof TIPOS_ADARLAN)[number], v: number, modo: 'cor' | 'sepia', tam = 9) => {
@@ -292,3 +292,75 @@ describe('glifos de Adarlan (P2, só folhas de estudo)', () => {
   })
 })
 
+
+describe("P2.3: colinas, juncos e vegetação rasteira refinados (estilo 'R')", () => {
+  const FAM = ["colina-suave", "junco", "rasteira"] as const
+  const VS = [0.05, 0.2, 0.4, 0.6, 0.8, 0.95]
+  const um = (t: (typeof FAM)[number], est: string, modo: "cor" | "sepia", v = 0.4) => {
+    const gr = new GravadorSvg()
+    DESENHISTAS_ADARLAN[t](gr as unknown as CanvasRenderingContext2D, glifo(t, v, 9), est, modo)
+    return gr.elementos
+  }
+
+  it("é gravável em SVG, determinístico e varia com v, nos dois modos", () => {
+    for (const t of FAM) {
+      for (const modo of ["cor", "sepia"] as const) {
+        expect(um(t, "R", modo).length).toBeGreaterThan(3)
+        expect(um(t, "R", modo, 0.42)).toEqual(um(t, "R", modo, 0.42))
+        expect(new Set(VS.map((v) => um(t, "R", modo, v).join(""))).size).toBe(VS.length)
+      }
+    }
+  })
+
+  it("mesma geometria nos dois modos: tudo do colorido existe no sépia", () => {
+    for (const t of FAM) for (const v of VS) for (const d of ds(um(t, "R", "cor", v))) expect(ds(um(t, "R", "sepia", v)).has(d)).toBe(true)
+  })
+
+  it("os controles do P2 continuam intactos: qualquer outro estilo desenha o original", () => {
+    for (const t of FAM) for (const modo of ["cor", "sepia"] as const) for (const e of ["A", "B", "C", "C2"]) expect(um(t, e, modo)).toEqual(um(t, "A", modo))
+    for (const t of FAM) expect(um(t, "R", "cor")).not.toEqual(um(t, "A", "cor"))
+  })
+
+  it("colinas: baixas e alongadas, cumes arredondados, alturas e larguras variam", () => {
+    const alturas = new Set<number>()
+    for (const v of VS) {
+      const domos = estruturaColinaR(9, v)
+      expect(domos.length).toBeGreaterThanOrEqual(2)
+      for (const d of domos) {
+        expect(d.h / (d.x1 - d.x0)).toBeLessThan(0.32)
+        expect(d.h / (d.x1 - d.x0)).toBeGreaterThan(0.1)
+        // rounded crest: the three samples around the crest are all close to the top (no apex)
+        const i = d.topo
+        expect(d.perfil[i]![1]).toBeLessThanOrEqual(d.perfil[i - 1]![1])
+        expect(Math.abs(d.perfil[i - 1]![1] / d.perfil[i]![1])).toBeGreaterThan(0.55)
+        alturas.add(Math.round(d.h * 100))
+      }
+    }
+    expect(alturas.size).toBeGreaterThan(8)
+  })
+
+  it("juncos: 4 a 10 hastes finas, alturas e inclinações variadas, sem tubos retos idênticos", () => {
+    for (const v of VS) {
+      const hs = estruturaJuncoR(9, v)
+      expect(hs.length).toBeGreaterThanOrEqual(4)
+      expect(hs.length).toBeLessThanOrEqual(10)
+      for (const h of hs) expect(h.w).toBeLessThan(2.2)
+      expect(new Set(hs.map((h) => Math.round(h.tip[1] * 10))).size).toBeGreaterThan(2)
+      expect(new Set(hs.map((h) => Math.round((h.tip[0] - h.x) * 10))).size).toBeGreaterThan(2)
+      expect(hs.some((h) => Math.abs(h.meio[0] - (h.x + h.tip[0]) / 2) > 0.1)).toBe(true) // curved
+    }
+  })
+
+  it("vegetação rasteira: tufos de folhas e hastes, não pedras arredondadas", () => {
+    for (const v of VS) {
+      const tufos = estruturaRasteiraR(9, v)
+      expect(tufos.length).toBeGreaterThanOrEqual(2)
+      expect(tufos.reduce((n, t) => n + t.folhas.length, 0)).toBeGreaterThanOrEqual(12)
+    }
+  })
+
+  it("o junco original continua com a estrutura do P2", () => {
+    expect(estruturaJunco(9, 0.4).length).toBeGreaterThan(0)
+    expect(estruturaColina(9, 0.4).length).toBeGreaterThan(0)
+  })
+})

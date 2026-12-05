@@ -785,14 +785,304 @@ function desenharRasteira(ctx: Ctx, g: GlifoBase, _estilo: string, modo: ModoDes
   ctx.restore()
 }
 
+// ---- P2.3: refined complementary families (style 'R'): rounded low hills, fine curved reeds, leafy low vegetation -----------------------
+// The P2 drawings above stay as the historical controls (any style other than 'R'). Same geometry in colour and sepia: the modes only
+// differ in the finish. Nothing here places or distributes anything on the map.
+const sub = (a: P, b: P): P => [a[0] - b[0], a[1] - b[1]]
+const ptMedio = (a: P, b: P): P => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]
+
+/** A tapered blade (leaf or reed): base width `w`, pointed tip, bending through `ctrl`. */
+function lamina(ctx: Ctx, base: P, tip: P, ctrl: P, w: number) {
+  const d = sub(tip, base)
+  const n = Math.hypot(d[0], d[1]) || 1
+  const nx = -d[1] / n
+  const ny = d[0] / n
+  ctx.beginPath()
+  ctx.moveTo(base[0] + (nx * w) / 2, base[1] + (ny * w) / 2)
+  ctx.quadraticCurveTo(ctrl[0] + nx * w * 0.35, ctrl[1] + ny * w * 0.35, tip[0], tip[1])
+  ctx.quadraticCurveTo(ctrl[0] - nx * w * 0.35, ctrl[1] - ny * w * 0.35, base[0] - (nx * w) / 2, base[1] - (ny * w) / 2)
+  ctx.closePath()
+}
+
+/** An S-curved blade: two quadratic segments through `meio`, so reeds bend organically instead of leaning straight. */
+function laminaS(ctx: Ctx, base: P, c1: P, meio: P, c2: P, tip: P, w: number) {
+  const d = sub(tip, base)
+  const n = Math.hypot(d[0], d[1]) || 1
+  const nx = -d[1] / n
+  const ny = d[0] / n
+  ctx.beginPath()
+  ctx.moveTo(base[0] + (nx * w) / 2, base[1] + (ny * w) / 2)
+  ctx.quadraticCurveTo(c1[0] + nx * w * 0.3, c1[1] + ny * w * 0.3, meio[0] + nx * w * 0.2, meio[1] + ny * w * 0.2)
+  ctx.quadraticCurveTo(c2[0] + nx * w * 0.1, c2[1] + ny * w * 0.1, tip[0], tip[1])
+  ctx.quadraticCurveTo(c2[0] - nx * w * 0.1, c2[1] - ny * w * 0.1, meio[0] - nx * w * 0.2, meio[1] - ny * w * 0.2)
+  ctx.quadraticCurveTo(c1[0] - nx * w * 0.3, c1[1] - ny * w * 0.3, base[0] - (nx * w) / 2, base[1] - (ny * w) / 2)
+  ctx.closePath()
+}
+
+/** Rounded polygon through the points (midpoint quadratics): no corner, so no triangular apex. */
+function tracarArredondado(ctx: Ctx, pts: P[], fechar: boolean) {
+  ctx.beginPath()
+  ctx.moveTo(pts[0]![0], pts[0]![1])
+  for (let i = 1; i < pts.length - 1; i++) {
+    const m = ptMedio(pts[i]!, pts[i + 1]!)
+    ctx.quadraticCurveTo(pts[i]![0], pts[i]![1], i === pts.length - 2 ? pts[pts.length - 1]![0] : m[0], i === pts.length - 2 ? pts[pts.length - 1]![1] : m[1])
+  }
+  if (fechar) ctx.closePath()
+}
+
+interface DomoR {
+  x0: number
+  x1: number
+  /** Crest height. */
+  h: number
+  /** Profile from the left foot to the right foot (rounded crest, soft feet). */
+  perfil: P[]
+  /** Index of the crest sample. */
+  topo: number
+}
+
+/** The geometry of one refined hill group: 2 to 3 low, long, rounded domes, heights and widths varying with v. */
+export function estruturaColinaR(s: number, v: number): DomoR[] {
+  const q = sorteio(v)
+  const n = 2 + (q(1) > 0.35 ? 1 : 0)
+  const out: DomoR[] = []
+  let x = -s * 1.6
+  for (let i = 0; i < n; i++) {
+    const w = s * (1.25 + 0.8 * q(2 + i))
+    const h = w * (0.17 + 0.13 * q(6 + i))
+    const tc = 0.36 + 0.28 * q(10 + i) // crest position along the width (asymmetry)
+    const ts = [0, 0.1, 0.22, 0.36, 0.5, 0.64, 0.78, 0.9, 1]
+    const perfil: P[] = ts.map((t) => {
+      const u = t < tc ? (0.5 * t) / tc : 0.5 + (0.5 * (t - tc)) / (1 - tc)
+      return [x + w * t, -h * Math.pow(Math.sin(Math.PI * u), 1.5)]
+    })
+    // the sample nearest to the crest is the crest
+    const topo = perfil.reduce((b, p, k) => (p[1] < perfil[b]![1] ? k : b), 0)
+    out.push({ x0: x, x1: x + w, h, perfil, topo })
+    x += w * (0.5 + 0.15 * q(14 + i))
+  }
+  return out.sort((a, b) => a.h - b.h) // the tallest in front
+}
+
+function desenharColinaR(ctx: Ctx, g: GlifoBase, _estilo: string, modo: ModoDesenho) {
+  const c = cores(modo)
+  const q = sorteio(g.v)
+  ctx.save()
+  ctx.translate(g.x, g.y)
+  ctx.rotate(g.rot)
+  ctx.lineJoin = 'round'
+  ctx.lineCap = 'round'
+  for (const d of estruturaColinaR(g.tam, g.v)) {
+    const p = d.perfil
+    tracarArredondado(ctx, p, true)
+    ctx.fillStyle = c.colina
+    ctx.fill()
+    // light from the left: a faint lit wash on the left half, a soft shaded flank on the right half
+    const esq = p.slice(0, d.topo + 1)
+    const dir = p.slice(d.topo)
+    tracarArredondado(ctx, [...esq.map((a): P => a), ...esq.map((a): P => [a[0], a[1] * 0.45]).reverse(), esq[0]!], true)
+    ctx.fillStyle = modo === 'cor' ? 'rgba(206,212,128,0.3)' : 'rgba(248,238,206,0.55)'
+    ctx.fill()
+    tracarArredondado(ctx, [...dir, ...dir.map((a): P => [a[0], a[1] * 0.4]).reverse(), dir[0]!], true)
+    ctx.fillStyle = c.colinaSombra
+    ctx.fill()
+    if (modo === 'sepia') {
+      // engraving: short curved strokes down the shaded flank, same flank as the colour wash
+      ctx.strokeStyle = c.hachura
+      ctx.lineWidth = 0.7
+      for (let j = 1; j < dir.length - 1; j++) {
+        const a = dir[j]!
+        ctx.beginPath()
+        ctx.moveTo(a[0], a[1])
+        ctx.quadraticCurveTo(a[0] + d.h * 0.1, a[1] * 0.7, a[0] + d.h * 0.22, a[1] * 0.35)
+        ctx.stroke()
+      }
+    }
+    // a couple of grass ticks on the lit slope: it reads as a grassy swell, not a rock
+    ctx.strokeStyle = modo === 'cor' ? 'rgba(80,96,40,0.6)' : c.tinta
+    ctx.lineWidth = 0.6
+    for (let j = 0; j < 2; j++) {
+      const a = esq[Math.min(esq.length - 1, 1 + Math.floor(q(30 + j) * Math.max(1, esq.length - 2)))]!
+      ctx.beginPath()
+      ctx.moveTo(a[0] - 0.8, a[1] * 0.55)
+      ctx.lineTo(a[0], a[1] * 0.55 - 1.6)
+      ctx.lineTo(a[0] + 0.8, a[1] * 0.55)
+      ctx.stroke()
+    }
+    // soft crest rim only (never the base line)
+    tracarArredondado(ctx, p, false)
+    ctx.strokeStyle = modo === 'cor' ? 'rgba(70,62,38,0.45)' : c.tinta
+    ctx.lineWidth = modo === 'cor' ? 0.8 : 0.9
+    ctx.stroke()
+  }
+  ctx.restore()
+}
+
+interface HasteR {
+  x: number
+  tip: P
+  c1: P
+  meio: P
+  c2: P
+  w: number
+  espiga: boolean
+  luz: boolean
+}
+/** The geometry of one refined reed clump: 2 or 3 sub-tufts with gaps, stems of different heights, leans and curves. */
+export function estruturaJuncoR(s: number, v: number): HasteR[] {
+  const q = sorteio(v)
+  const nT = 2 + (q(1) > 0.4 ? 1 : 0)
+  const out: HasteR[] = []
+  for (let t = 0; t < nT; t++) {
+    const cx = (t - (nT - 1) / 2) * s * (0.75 + 0.5 * q(2 + t)) + (q(5 + t) - 0.5) * s * 0.3
+    const lean = (q(8 + t) - 0.5) * s * 0.55
+    const m = 2 + Math.floor(q(11 + t) * 3)
+    for (let k = 0; k < m; k++) {
+      const key = 20 + t * 17 + k * 3
+      const x = cx + (q(key) - 0.5) * s * 0.35
+      const alt = s * (0.8 + 1.8 * q(key + 1)) * (k === 0 ? 1 : 0.8)
+      const tipx = x + lean + (q(key + 2) - 0.5) * s * 0.5
+      const bend = (q(key + 2) < 0.5 ? -1 : 1) * s * (0.05 + 0.11 * q(key + 1))
+      const meio: P = [x + (tipx - x) * 0.45 + bend, -alt * 0.52]
+      out.push({
+        x,
+        tip: [tipx, -alt],
+        c1: [x + (tipx - x) * 0.1 + bend * 0.6, -alt * 0.25],
+        meio,
+        c2: [meio[0] + (tipx - meio[0]) * 0.3 - bend * 0.5, -alt * 0.78],
+        w: Math.max(0.9, s * (0.12 + 0.05 * q(key + 1))),
+        espiga: q(key + 2) > 0.78,
+        luz: q(key) > 0.5,
+      })
+    }
+  }
+  return out.sort((a, b) => a.x - b.x)
+}
+
+function desenharJuncoR(ctx: Ctx, g: GlifoBase, _estilo: string, modo: ModoDesenho) {
+  const c = cores(modo)
+  const q = sorteio(g.v)
+  ctx.save()
+  ctx.translate(g.x, g.y)
+  ctx.rotate(g.rot)
+  ctx.lineJoin = 'round'
+  ctx.lineCap = 'round'
+  const hastes = estruturaJuncoR(g.tam, g.v)
+  sombraNoSolo(ctx, g.tam * 0.1, g.tam * 0.08, g.tam * 1.0, g.tam * 0.16, modo === 'cor' ? 'rgba(14,26,18,0.12)' : 'rgba(62,44,28,0.1)', q)
+  const escuro = modo === 'cor' ? '#56682F' : 'rgba(92,72,46,0.9)'
+  const claro = modo === 'cor' ? '#8DA35A' : 'rgba(138,114,76,0.9)'
+  for (const h of hastes) {
+    laminaS(ctx, [h.x, 0], h.c1, h.meio, h.c2, h.tip, h.w)
+    if (modo === 'cor') {
+      ctx.strokeStyle = 'rgba(20,30,16,0.28)'
+      ctx.lineWidth = 0.7
+      ctx.stroke()
+    }
+    ctx.fillStyle = h.luz ? claro : escuro
+    ctx.fill()
+    if (modo === 'sepia') {
+      ctx.strokeStyle = c.tinta
+      ctx.lineWidth = 0.5
+      ctx.stroke()
+    }
+    if (h.espiga) {
+      // slim cattail head near the tip
+      const e = qpt(h.meio, h.c2, h.tip, 0.7)
+      const sp = gerarCopa(e[0], e[1], g.tam * 0.07 + 0.4, g.tam * 0.17 + 0.7, 4, q, 300 + Math.round(h.x * 10), 0, 0.04)
+      preencher(ctx, sp, c.espiga)
+    }
+  }
+  ctx.restore()
+}
+
+interface FolhaR {
+  base: P
+  tip: P
+  ctrl: P
+  w: number
+  luz: boolean
+}
+interface TufoR {
+  folhas: FolhaR[]
+  /** Optional low shrub mass behind the leaves. */
+  moita: Copa | null
+}
+/** The geometry of one refined low-vegetation clump: 2 or 3 leafy tufts, leaves fanning out, a few loose blades. */
+export function estruturaRasteiraR(s: number, v: number): TufoR[] {
+  const q = sorteio(v)
+  const nT = 2 + (q(1) > 0.55 ? 1 : 0)
+  const out: TufoR[] = []
+  for (let t = 0; t < nT; t++) {
+    const bx = (t - (nT - 1) / 2) * s * (0.7 + 0.4 * q(2 + t)) + (q(6 + t) - 0.5) * s * 0.3
+    const by = (q(9 + t) - 0.5) * s * 0.18
+    const n = 6 + Math.floor(q(12 + t) * 4)
+    const folhas: FolhaR[] = []
+    for (let k = 0; k < n; k++) {
+      const key = 30 + t * 23 + k * 3
+      const f = n === 1 ? 0 : k / (n - 1)
+      const ang = (-1.15 + 2.3 * f + (q(key) - 0.5) * 0.3) // radians from vertical, left to right
+      const central = 1 - Math.abs(f - 0.5) * 1.1
+      const L = s * (0.36 + 0.5 * q(key + 1)) * (0.65 + 0.5 * central)
+      const tip: P = [bx + Math.sin(ang) * L, by - Math.cos(ang) * L]
+      const bend = (q(key + 2) - 0.5) * L * 0.5
+      folhas.push({
+        base: [bx + (q(key + 2) - 0.5) * s * 0.12, by],
+        tip,
+        ctrl: [(bx + tip[0]) / 2 + bend, (by + tip[1]) / 2 - L * 0.08],
+        w: Math.max(0.7, s * (0.09 + 0.06 * q(key + 1))),
+        luz: ang < 0.1,
+      })
+    }
+    const moita = q(15 + t) > 0.55 ? gerarCopa(bx, by - s * 0.14, s * 0.3, s * 0.2, 5, q, 400 + t * 9, 0.2, 0.18) : null
+    out.push({ folhas, moita })
+  }
+  return out
+}
+
+function desenharRasteiraR(ctx: Ctx, g: GlifoBase, _estilo: string, modo: ModoDesenho) {
+  const c = cores(modo)
+  const q = sorteio(g.v)
+  const s = g.tam
+  ctx.save()
+  ctx.translate(g.x, g.y)
+  ctx.rotate(g.rot)
+  ctx.lineJoin = 'round'
+  ctx.lineCap = 'round'
+  sombraNoSolo(ctx, s * 0.1, s * 0.08, s * 1.0, s * 0.15, modo === 'cor' ? 'rgba(14,26,18,0.1)' : 'rgba(62,44,28,0.08)', q)
+  const escuro = modo === 'cor' ? '#2E6234' : 'rgba(110,88,56,0.9)'
+  const claro = modo === 'cor' ? '#4C8040' : 'rgba(160,136,96,0.9)'
+  const sombra = modo === 'cor' ? '#1F4A28' : 'rgba(84,64,40,0.95)'
+  for (const tufo of estruturaRasteiraR(s, g.v)) {
+    if (tufo.moita) {
+      preencher(ctx, tufo.moita, modo === 'cor' ? 'rgba(38,84,44,0.8)' : 'rgba(120,98,64,0.55)')
+    }
+    for (const f of tufo.folhas) {
+      lamina(ctx, f.base, f.tip, f.ctrl, f.w)
+      ctx.fillStyle = f.luz ? claro : escuro
+      ctx.fill()
+      if (modo === 'cor') {
+        ctx.strokeStyle = sombra
+        ctx.lineWidth = 0.4
+        ctx.stroke()
+      } else {
+        ctx.strokeStyle = c.tinta
+        ctx.lineWidth = 0.45
+        ctx.stroke()
+      }
+    }
+  }
+  ctx.restore()
+}
+
 export const DESENHISTAS_ADARLAN: Readonly<Record<TipoAdarlan, Desenhista>> = {
   'folhosa-ampla': desenharArvore('ampla'),
   'folhosa-alongada': desenharArvore('alongada'),
   'folhosa-irregular': desenharArvore('irregular'),
   bosque: desenharBosque,
-  'colina-suave': desenharColina,
-  junco: desenharJunco,
-  rasteira: desenharRasteira,
+  // style 'R' (P2.3) selects the refined complementary families; any other style keeps the P2 drawing (historical control)
+  'colina-suave': (ctx, g, e, m) => (e === 'R' ? desenharColinaR(ctx, g, e, m) : desenharColina(ctx, g, e, m)),
+  junco: (ctx, g, e, m) => (e === 'R' ? desenharJuncoR(ctx, g, e, m) : desenharJunco(ctx, g, e, m)),
+  rasteira: (ctx, g, e, m) => (e === 'R' ? desenharRasteiraR(ctx, g, e, m) : desenharRasteira(ctx, g, e, m)),
 }
 
 /** Registers the P2 study glyphs in the glyph registry. NOT called by the application: only the study-sheet generator does. */
