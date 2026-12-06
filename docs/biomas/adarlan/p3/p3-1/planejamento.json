@@ -1,0 +1,369 @@
+{
+ "mapa": {
+  "W": 2400,
+  "H": 1680,
+  "semente": 11,
+  "recorte": {
+   "x": 1480,
+   "y": 300,
+   "w": 740,
+   "h": 760
+  }
+ },
+ "areaAceitavelPx": 165104,
+ "motivosDeRecusaPctDaPegada": {
+  "livre": 78,
+  "icone": 9.6,
+  "agua": 5.5,
+  "rota": 6.8,
+  "ocupacaoTerrasen": 0
+ },
+ "simbolosTerrasen": 151,
+ "margemDeAguaNaPegada": {
+  "bandaAte90pxPx2": 55408,
+  "faixaDeJuncoBaixaPx2": 6768
+ },
+ "orcamento": {
+  "caminhosPorModo": 30000,
+  "bytesPorModo": 4194304,
+  "unidade": "bytes = 4 MiB (4 × 1024²)"
+ },
+ "custoMedioPorGlifo": {
+  "cor": {
+   "iso": {
+    "p": 44.205,
+    "kib": 9.31
+   },
+   "bosque": {
+    "p": 210.3,
+    "kib": 44.1
+   },
+   "rast": {
+    "p": 41.8,
+    "kib": 5.5
+   },
+   "junco": {
+    "p": 19.4,
+    "kib": 3.5
+   }
+  },
+  "sepia": {
+   "iso": {
+    "p": 58.485,
+    "kib": 11.695
+   },
+   "bosque": {
+    "p": 225.8,
+    "kib": 42.1
+   },
+   "rast": {
+    "p": 41.8,
+    "kib": 5.9
+   },
+   "junco": {
+    "p": 19.4,
+    "kib": 3.6
+   }
+  }
+ },
+ "propostas": {
+  "D1": {
+   "nome": "Planícies abertas",
+   "alvos": {
+    "isoladas": 36,
+    "bosques": 4,
+    "rasteiras": 14,
+    "juncos": 3,
+    "colinas": 0
+   },
+   "alcancavel": {
+    "isoladas": true,
+    "bosques": true,
+    "rasteiras": true,
+    "juncos": true
+   },
+   "picoPor10k": {
+    "isoladas": 6.84,
+    "bosques": 1.44,
+    "rasteiras": 1.87,
+    "juncos": 7.27
+   },
+   "integraisEsperadas": {
+    "isoladas": 36,
+    "bosques": 4,
+    "rasteiras": 14,
+    "juncos": 3
+   },
+   "massaRecusadaPelosFiltrosDurosPct": {
+    "isoladas": 17.4,
+    "bosques": 12.9,
+    "rasteiras": 19.3,
+    "juncos": 10.9
+   },
+   "arvoresEfetivas": 54,
+   "porFamilia": {
+    "folhosa-ampla": 24.9,
+    "folhosa-alongada": 13.7,
+    "folhosa-irregular": 15.5,
+    "bosque": 4,
+    "rasteira": 14,
+    "junco": 3,
+    "colina-suave": 0
+   },
+   "glifosTotais": 57,
+   "massaPerto90pxDaAguaPct": 23,
+   "areaLivrePct": 57.1,
+   "densidadeCopaPor10k": {
+    "NO": 4.27,
+    "NE": 3.83,
+    "SO": 3,
+    "SE": 2.41
+   },
+   "projecao": {
+    "cor": {
+     "caminhosAdarlan": 3076,
+     "kibAdarlan": 599.1,
+     "caminhosTotal": 5096,
+     "kibTotal": 842.3,
+     "miBTotal": 0.82,
+     "pctCaminhos": 17,
+     "pctBytes": 20.6
+    },
+    "sepia": {
+     "caminhosAdarlan": 3652,
+     "kibAdarlan": 682.8,
+     "caminhosTotal": 5390,
+     "kibTotal": 925,
+     "miBTotal": 0.9,
+     "pctCaminhos": 18,
+     "pctBytes": 22.6
+    }
+   },
+   "parametros": {
+    "árvores isoladas": 36,
+    "bosques": 4,
+    "rasteiras": 14,
+    "juncos": 3,
+    "colinas": 0,
+    "isoladas seguem a mancha do chão acima do percentil": 40,
+    "bosques só acima do percentil": 62,
+    "redução no sub-aberto aprovado": "85%"
+   }
+  },
+  "D2": {
+   "nome": "Mosaico temperado",
+   "alvos": {
+    "isoladas": 50,
+    "bosques": 10,
+    "rasteiras": 22,
+    "juncos": 6,
+    "colinas": 0
+   },
+   "alcancavel": {
+    "isoladas": true,
+    "bosques": true,
+    "rasteiras": true,
+    "juncos": true
+   },
+   "picoPor10k": {
+    "isoladas": 8.99,
+    "bosques": 1.6,
+    "rasteiras": 3.98,
+    "juncos": 12.96
+   },
+   "integraisEsperadas": {
+    "isoladas": 50,
+    "bosques": 10,
+    "rasteiras": 22,
+    "juncos": 6
+   },
+   "massaRecusadaPelosFiltrosDurosPct": {
+    "isoladas": 26.8,
+    "bosques": 26.4,
+    "rasteiras": 19.7,
+    "juncos": 10.9
+   },
+   "arvoresEfetivas": 95,
+   "porFamilia": {
+    "folhosa-ampla": 44.2,
+    "folhosa-alongada": 24.2,
+    "folhosa-irregular": 26.7,
+    "bosque": 10,
+    "rasteira": 22,
+    "junco": 6,
+    "colina-suave": 0
+   },
+   "glifosTotais": 88,
+   "massaPerto90pxDaAguaPct": 25.4,
+   "areaLivrePct": 28.4,
+   "densidadeCopaPor10k": {
+    "NO": 6.81,
+    "NE": 3.03,
+    "SO": 6.27,
+    "SE": 5.29
+   },
+   "projecao": {
+    "cor": {
+     "caminhosAdarlan": 5349,
+     "kibAdarlan": 1048.5,
+     "caminhosTotal": 7369,
+     "kibTotal": 1291.7,
+     "miBTotal": 1.26,
+     "pctCaminhos": 24.6,
+     "pctBytes": 31.5
+    },
+    "sepia": {
+     "caminhosAdarlan": 6218,
+     "kibAdarlan": 1157.1,
+     "caminhosTotal": 7956,
+     "kibTotal": 1399.4,
+     "miBTotal": 1.37,
+     "pctCaminhos": 26.5,
+     "pctBytes": 34.2
+    }
+   },
+   "parametros": {
+    "árvores isoladas": 50,
+    "bosques": 10,
+    "rasteiras": 22,
+    "juncos": 6,
+    "colinas": 0,
+    "escala do regime regional (px)": 260,
+    "limiar do bosque (regime)": "0,10 a 0,50",
+    "clareiras naturais": "8 a 12, raio 42 a 78 px, sem grade",
+    "redução no sub-aberto aprovado": "70%"
+   },
+   "clareiras": [
+    {
+     "x": 1763,
+     "y": 513,
+     "r": 43
+    },
+    {
+     "x": 1811,
+     "y": 700,
+     "r": 52
+    },
+    {
+     "x": 1881,
+     "y": 865,
+     "r": 63
+    },
+    {
+     "x": 1714,
+     "y": 836,
+     "r": 66
+    },
+    {
+     "x": 1905,
+     "y": 415,
+     "r": 76
+    },
+    {
+     "x": 1924,
+     "y": 616,
+     "r": 76
+    },
+    {
+     "x": 2020,
+     "y": 846,
+     "r": 49
+    },
+    {
+     "x": 1691,
+     "y": 668,
+     "r": 45
+    },
+    {
+     "x": 1791,
+     "y": 939,
+     "r": 52
+    }
+   ]
+  },
+  "D3": {
+   "nome": "Corredores fluviais",
+   "alvos": {
+    "isoladas": 26,
+    "bosques": 6,
+    "rasteiras": 14,
+    "juncos": 10,
+    "colinas": 0
+   },
+   "alcancavel": {
+    "isoladas": true,
+    "bosques": true,
+    "rasteiras": true,
+    "juncos": true
+   },
+   "picoPor10k": {
+    "isoladas": 8.71,
+    "bosques": 1.6,
+    "rasteiras": 3.93,
+    "juncos": 16
+   },
+   "integraisEsperadas": {
+    "isoladas": 26,
+    "bosques": 6,
+    "rasteiras": 14,
+    "juncos": 10
+   },
+   "massaRecusadaPelosFiltrosDurosPct": {
+    "isoladas": 26,
+    "bosques": 32.7,
+    "rasteiras": 24.9,
+    "juncos": 11.7
+   },
+   "arvoresEfetivas": 53,
+   "porFamilia": {
+    "folhosa-ampla": 24.7,
+    "folhosa-alongada": 13.5,
+    "folhosa-irregular": 14.8,
+    "bosque": 6,
+    "rasteira": 14,
+    "junco": 10,
+    "colina-suave": 0
+   },
+   "glifosTotais": 56,
+   "massaPerto90pxDaAguaPct": 60.2,
+   "areaLivrePct": 33.6,
+   "densidadeCopaPor10k": {
+    "NO": 3.58,
+    "NE": 4.36,
+    "SO": 4.33,
+    "SE": 1.9
+   },
+   "projecao": {
+    "cor": {
+     "caminhosAdarlan": 3190,
+     "kibAdarlan": 618.7,
+     "caminhosTotal": 5210,
+     "kibTotal": 861.9,
+     "miBTotal": 0.84,
+     "pctCaminhos": 17.4,
+     "pctBytes": 21
+    },
+    "sepia": {
+     "caminhosAdarlan": 3655,
+     "kibAdarlan": 675.3,
+     "caminhosTotal": 5393,
+     "kibTotal": 917.5,
+     "miBTotal": 0.9,
+     "pctCaminhos": 18,
+     "pctBytes": 22.4
+    }
+   },
+   "parametros": {
+    "árvores isoladas": 26,
+    "bosques": 6,
+    "rasteiras": 14,
+    "juncos": 10,
+    "colinas": 0,
+    "pico do corredor (px da água)": 26,
+    "largura do corredor (σ, px)": 34,
+    "piso do interior (fração do pico do corredor)": "6% das isoladas, 1,5% dos bosques",
+    "interrupções do corredor": "ruído de 140 px, 45% de modulação"
+   }
+  }
+ }
+}
