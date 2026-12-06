@@ -1,7 +1,8 @@
 /**
  * Adarlan, prototype P2: NEW GLYPHS for artistic evaluation (docs/biomas/adarlan/REVISAO-ARTISTICA-ADARLAN.md, section 8).
- * Study sheets only: nothing here is distributed on the map, `registrarGlifosAdarlan` is NOT called by the application
- * (the sheet generator calls it) and the Adarlan biome still plans zero glyphs.
+ * Adarlan is OFF by default. `registrarGlifosAdarlan` is called by the Adarlan biome (adarlan-bioma.ts) and by the sheet
+ * generators; glyphs reach the map only when a distribution (D1/D2/D3, P3.2) is explicitly enabled. The 'P3' style maps
+ * broadleaves/grove to C2 and hills/reeds/low vegetation to R; every historical control stays reachable.
  *
  * Types: three broadleaf silhouettes (`folhosa-ampla`, `folhosa-alongada`, `folhosa-irregular`), a grove (`bosque`: a small
  * cluster of broadleaves), a soft rolling hill (`colina-suave`: a glyph study, no canonical location is implied), reeds
@@ -1085,7 +1086,22 @@ function desenharRasteiraR(ctx: Ctx, g: GlifoBase, _estilo: string, modo: ModoDe
   ctx.restore()
 }
 
-export const DESENHISTAS_ADARLAN: Readonly<Record<TipoAdarlan, Desenhista>> = {
+/**
+ * Style 'P3' (P3.2): the consolidated finish of every family in ONE argument. Broadleaves and groves use C2, the complementary
+ * families use R, in both modes. Every other style keeps its historical meaning (controls A, B, C, C2, R untouched).
+ */
+export const ESTILO_P3: Readonly<Record<TipoAdarlan, string>> = {
+  'folhosa-ampla': 'C2',
+  'folhosa-alongada': 'C2',
+  'folhosa-irregular': 'C2',
+  bosque: 'C2',
+  'colina-suave': 'R',
+  junco: 'R',
+  rasteira: 'R',
+}
+const comP3 = (tipo: TipoAdarlan, d: Desenhista): Desenhista => (ctx, g, e, m) => d(ctx, g, e === 'P3' ? ESTILO_P3[tipo] : e, m)
+
+const DESENHISTAS_BASE: Readonly<Record<TipoAdarlan, Desenhista>> = {
   'folhosa-ampla': desenharArvore('ampla'),
   'folhosa-alongada': desenharArvore('alongada'),
   'folhosa-irregular': desenharArvore('irregular'),
@@ -1096,7 +1112,9 @@ export const DESENHISTAS_ADARLAN: Readonly<Record<TipoAdarlan, Desenhista>> = {
   rasteira: (ctx, g, e, m) => (e === 'R' ? desenharRasteiraR(ctx, g, e, m) : desenharRasteira(ctx, g, e, m)),
 }
 
-/** Registers the P2 study glyphs in the glyph registry. NOT called by the application: only the study-sheet generator does. */
+export const DESENHISTAS_ADARLAN: Readonly<Record<TipoAdarlan, Desenhista>> = Object.fromEntries(TIPOS_ADARLAN.map((t) => [t, comP3(t, DESENHISTAS_BASE[t])])) as Record<TipoAdarlan, Desenhista>
+
+/** Registers the Adarlan glyph types in the glyph registry (idempotent). The Adarlan biome calls it; planning nothing means drawing nothing. */
 export function registrarGlifosAdarlan(): void {
   for (const t of TIPOS_ADARLAN) registrarGlifo(t, DESENHISTAS_ADARLAN[t])
 }

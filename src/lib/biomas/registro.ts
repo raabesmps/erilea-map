@@ -63,6 +63,16 @@ export interface OpcoesBiomas {
   registro?: readonly BiomaQualquer[]
   /** Receives the plans of every active biome, once per render (the vector layer is built from them). */
   aoPlanejar?: (planos: PlanoDeBioma[]) => void
+  /** Observes the map's DEFAULT symbols (before any replacement) of the mode being drawn: diagnostics only, it cannot change anything. */
+  aoPlanejarPadrao?: (itens: SimboloPadrao[], modo: ModoDesenho) => void
+}
+
+/** A default symbol as the diagnostics see it: position, type and size parameter. */
+export interface SimboloPadrao {
+  x: number
+  y: number
+  tipo: string
+  tam: number
 }
 
 /** Accepts the historical `ProtoTerrasen` parameter or the generic options. */
@@ -142,16 +152,16 @@ export function planejarBiomas(ativos: readonly BiomaAtivo[], e: EntradaPlanejam
 }
 
 /** True when this plan's biome replaces default symbols in the mode (Terrasen: always). */
-const substitui = (p: PlanoDeBioma, modo: ModoDesenho) => p.ativo.bioma.substituiPadrao?.(p.ativo.config, modo) ?? true
+const substitui = (p: PlanoDeBioma, modo: ModoDesenho, tipo?: string) => (p.ativo.bioma.substituiPadrao?.(p.ativo.config, modo) ?? true) && (tipo === undefined || (p.ativo.bioma.substituiTipo?.(p.ativo.config, tipo) ?? true))
 
 /** Drops the map's default symbols that fall where an active biome draws its own (weight above `pesoSubstituicao`). */
-export function filtrarSubstituidos<T extends { x: number; y: number }>(ops: T[], planos: readonly PlanoDeBioma[], modo: ModoDesenho = 'cor'): T[] {
-  return ops.filter((o) => !planos.some((p) => substitui(p, modo) && p.peso(o.x, o.y) > p.ativo.bioma.pesoSubstituicao))
+export function filtrarSubstituidos<T extends { x: number; y: number; tipo?: string }>(ops: T[], planos: readonly PlanoDeBioma[], modo: ModoDesenho = 'cor'): T[] {
+  return ops.filter((o) => !planos.some((p) => substitui(p, modo, o.tipo) && p.peso(o.x, o.y) > p.ativo.bioma.pesoSubstituicao))
 }
 
 /** True where an active biome replaces the default symbols (the sepia painter's `omitir`). */
-export function substituidoEm(x: number, y: number, planos: readonly PlanoDeBioma[], modo: ModoDesenho = 'sepia'): boolean {
-  return planos.some((p) => substitui(p, modo) && p.peso(x, y) > p.ativo.bioma.pesoSubstituicao)
+export function substituidoEm(x: number, y: number, planos: readonly PlanoDeBioma[], modo: ModoDesenho = 'sepia', tipo?: string): boolean {
+  return planos.some((p) => substitui(p, modo, tipo) && p.peso(x, y) > p.ativo.bioma.pesoSubstituicao)
 }
 
 /** Paints each active biome's background washes, in registry order. */

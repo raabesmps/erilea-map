@@ -46,6 +46,8 @@ export interface BiomaRefinado<C = unknown, P extends PlanoBioma = PlanoBioma> {
   pesoSubstituicao: number
   /** Whether the default symbols are replaced at all in a mode (absent = always, as for Terrasen). */
   substituiPadrao?(config: C, modo: ModoDesenho): boolean
+  /** Which DEFAULT symbol types (`montanha`, `arvore`, `colina`, …) this biome replaces where it draws its own; absent = every type. Terrasen replaces all of them. */
+  substituiTipo?(config: C, tipo: string): boolean
   /** Plans the symbols. Deterministic, and it must NOT use the map's shared random stream. */
   planejar(e: EntradaBioma, config: C): P
   /** Soft washes painted under the symbols and over the terrain (optional). */

@@ -110,7 +110,7 @@ export function renderTerrain(W = MAP_W, H = MAP_H, seed = 11, style: MapStyle =
   if (pr) biomas.aoPlanejar?.(pr)
   if (pr) desenharFundos(ctx, pr, 'sepia')
   desenharHidroClassico(ctx, lagos, rios)
-  drawGlyphs(ctx, W, H, at, rnd, n2, obst, pr ? (x, y) => substituidoEm(x, y, pr) : undefined)
+  drawGlyphs(ctx, W, H, at, rnd, n2, obst, pr ? (x, y, tipo) => substituidoEm(x, y, pr, 'sepia', tipo) : undefined, biomas.aoPlanejarPadrao ? (itens) => biomas.aoPlanejarPadrao!(itens, 'sepia') : undefined)
   if (pr) {
     for (const pl of pr) {
       const b = pl.ativo.bioma
@@ -134,8 +134,11 @@ function drawGlyphs(
   rnd: () => number,
   noise: (x: number, y: number) => number,
   obst?: Obstaculos,
-  omitir?: (x: number, y: number) => boolean,
+  omitir?: (x: number, y: number, tipo: string) => boolean,
+  /** Diagnostics only: receives every default symbol that is not blocked by water, before any biome replacement. */
+  coletar?: (itens: { x: number; y: number; tipo: string; tam: number }[]) => void,
 ) {
+  const vistos: { x: number; y: number; tipo: string; tam: number }[] = []
   ctx.lineJoin = 'round'
   ctx.lineCap = 'round'
   const step = 26
@@ -149,19 +152,26 @@ function drawGlyphs(
       const range = noise((x / W) * 5 + 30, (y / W) * 5 + 30)
       const wood = noise((x / W) * 6 + 60, (y / W) * 6)
       // same random draws as always; glyphs touching water (or replaced by the prototype) are skipped only at draw time
-      const bloq = (m: number) => obst?.perto(x, y, m) || omitir?.(x, y)
+      // a symbol is observed when water does not block it (whatever a biome later replaces) and drawn when nothing blocks it
+      const emite = (tipo: string, s: number, desenha: () => void) => {
+        const agua = obst?.perto(x, y, 6 + s * 0.8)
+        if (!agua) vistos.push({ x, y, tipo, tam: s })
+        if (agua || omitir?.(x, y, tipo)) return
+        desenha()
+      }
       if (range > 0.28 && e > 0.18 && rnd() < 0.65) {
         const s = 12 + rnd() * 10
-        if (!bloq(6 + s * 0.8)) mountain(ctx, x, y, s)
+        emite('montanha', s, () => mountain(ctx, x, y, s))
       } else if (wood > 0.12 && e > 0.1 && rnd() < 0.55) {
         const s = 6 + rnd() * 4
-        if (!bloq(6 + s * 0.8)) tree(ctx, x, y, s)
+        emite('arvore', s, () => tree(ctx, x, y, s))
       } else if (rnd() < 0.025) {
         const s = 10 + rnd() * 6
-        if (!bloq(6 + s * 0.8)) hill(ctx, x, y, s)
+        emite('colina', s, () => hill(ctx, x, y, s))
       }
     }
   }
+  coletar?.(vistos)
 }
 
 function mountain(ctx: CanvasRenderingContext2D, x: number, y: number, s: number) {

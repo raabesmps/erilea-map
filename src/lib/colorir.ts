@@ -571,8 +571,9 @@ function drawGlyphs(p: PaintCtx, field: Field, obst: Obstaculos | undefined, zon
   const { ctx } = p
   ctx.lineJoin = 'round'
   ctx.lineCap = 'round'
-  type Item = { x: number; y: number; draw: () => void }
+  type Item = { x: number; y: number; tipo: string; tam: number; draw: () => void }
   let itens: Item[] = planejarGlifos(p, field, obst, zonas)
+  p.biomas?.aoPlanejarPadrao?.(itens.map(({ x, y, tipo, tam }) => ({ x, y, tipo, tam })), 'cor')
   if (planos) {
     // where a refined biome draws its own symbols, the default ones are dropped
     itens = filtrarSubstituidos(itens, planos)
