@@ -2,7 +2,7 @@
  * Adarlan P3.2: the procedural distribution. Everything here runs on the approved seed-11 terrain without a browser
  * (tests/fixtures/planejamento.ts plans exactly the way the painters do).
  */
-import { readFileSync } from 'node:fs'
+import fonte from './distribuicao.ts?raw'
 import { describe, expect, it, beforeEach } from 'vitest'
 import mestre from '../../../../tests/navegador/mestre.json'
 import { at as atMapa, obst as obstMapa, planejarTeste } from '../../../../tests/fixtures/planejamento'
@@ -50,7 +50,6 @@ describe('P3.2 configuração e sementes', () => {
     const valores = Object.values(SEMENTES)
     expect(valores.every((v) => v >= 500)).toBe(true)
     expect(new Set(valores).size).toBe(valores.length)
-    const fonte = readFileSync(new URL('./distribuicao.ts', import.meta.url), 'utf8')
     expect(fonte).not.toMatch(/Math\.random|mulberry32|\brnd\b/)
   })
 })

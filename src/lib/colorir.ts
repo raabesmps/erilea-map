@@ -582,7 +582,7 @@ function drawGlyphs(p: PaintCtx, field: Field, obst: Obstaculos | undefined, zon
       // vector mode: these symbols live in the SVG layer, so the raster must not draw them twice
       if (b.vetorial(pl.ativo.config)) continue
       const estilo = b.estilo('cor', pl.ativo.config)
-      itens = [...itens, ...pl.plano.glifos.map((g) => ({ x: g.x, y: g.y, draw: () => desenharGlifo(ctx, g, estilo, 'cor') }))]
+      itens = [...itens, ...pl.plano.glifos.map((g) => ({ x: g.x, y: g.y, tipo: g.tipo, tam: 0, draw: () => desenharGlifo(ctx, g, estilo, 'cor') }))]
     }
   }
   // far-to-near so nearer glyphs overlap the ones behind them

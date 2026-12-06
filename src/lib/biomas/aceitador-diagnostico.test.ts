@@ -93,7 +93,7 @@ describe('aceitador de diagnóstico: mesma regra do aceitador real', () => {
   })
 
   it('equivalência em massa: mesmas decisões, mesma lista de aceitos e mesma ocupação que o aceitador real', () => {
-    const entrada = { ...base, at: (x: number, y: number) => 0.3 + 0.7 * Math.sin(x / 90) * Math.cos(y / 70), peso: (x: number) => (x > 1300 ? 1 : 0.05), obst: { perto: (x: number, y: number, m: number) => Math.abs(y - 800) < m + 6 } as unknown as Obstaculos }
+    const entrada = { ...base, at: (x: number, y: number) => 0.3 + 0.7 * Math.sin(x / 90) * Math.cos(y / 70), peso: (_x: number) => (_x > 1300 ? 1 : 0.05), obst: { perto: (_x: number, y: number, m: number) => Math.abs(y - 800) < m + 6 } as unknown as Obstaculos }
     const real = criarAceitador<G>(entrada)
     const diag = criarAceitadorDiagnostico<G>({ ...entrada, ocupacao: criarOcupacao() })
     let aceitos = 0
