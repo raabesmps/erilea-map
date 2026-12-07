@@ -1,6 +1,7 @@
 import biomasData from '../data/biomas.json'
 import { desenharVinheta, GRAO_PIXEL } from './envelhecimento'
 import { desenharGlifo } from './biomas/glifos'
+import type { EntradaBioma } from './biomas/bioma'
 import { aplicarPaletas, desenharFundos, filtrarSubstituidos, planejarBiomas, type BiomaAtivo, type BiomaQualquer, type OpcoesBiomas, type PlanoDeBioma } from './biomas/registro'
 import { ativos, catmullRom, criarObstaculos, dentroDoPoligono, lagoPoligono, rioPontos, type HidroAtiva, type Obstaculos } from './hidrografia'
 
@@ -242,7 +243,7 @@ export function paintColorido(p: PaintCtx) {
   const lagos = hidro.lagos.map((l) => lagoPoligono(l, W, H))
   const rios = [...tracarRios(p, hidro.substituidos).map((r) => r.pts), ...hidro.rios.map((r) => rioPontos(r, W, H, at))]
   const obst = criarObstaculos(lagos, rios)
-  const planos = biomasAtivos.length ? planejarBiomas(biomasAtivos, { W, H, at, noise, obst, field, zonas: zonasUsadas }, p.biomas?.registro).planos : undefined
+  const planos = biomasAtivos.length ? planejarBiomas(biomasAtivos, { W, H, at, noise, obst, field, zonas: zonasUsadas, relevoPadrao: p.biomas?.relevoPadrao }, p.biomas?.registro).planos : undefined
   if (planos) p.biomas?.aoPlanejar?.(planos)
   drawWaves(p)
   if (planos) desenharFundos(ctx, planos, 'cor')
@@ -561,10 +562,10 @@ export function planejarGlifos(
 }
 
 /** Sepia path: the same biomes, planned over a field built from the default zones (with the biomes' palettes). */
-export function planejarClassico(p: Pick<PaintCtx, 'W' | 'H' | 'at' | 'noise'>, ativos: readonly BiomaAtivo[], obst?: Obstaculos, registro?: readonly BiomaQualquer[]): PlanoDeBioma[] {
+export function planejarClassico(p: Pick<PaintCtx, 'W' | 'H' | 'at' | 'noise'>, ativos: readonly BiomaAtivo[], obst?: Obstaculos, registro?: readonly BiomaQualquer[], relevoPadrao?: EntradaBioma['relevoPadrao']): PlanoDeBioma[] {
   const zonas = aplicarPaletas(B.zonas, ativos)
   const field = buildField(p.W, p.H, p.noise, zonas)
-  return planejarBiomas(ativos, { W: p.W, H: p.H, at: p.at, noise: p.noise, obst, field, zonas }, registro).planos
+  return planejarBiomas(ativos, { W: p.W, H: p.H, at: p.at, noise: p.noise, obst, field, zonas, relevoPadrao }, registro).planos
 }
 
 function drawGlyphs(p: PaintCtx, field: Field, obst: Obstaculos | undefined, zonas: Zona[], planos?: PlanoDeBioma[]) {

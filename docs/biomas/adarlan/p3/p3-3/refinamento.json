@@ -1,0 +1,3025 @@
+{
+ "tempoDeRenderMs": 37025,
+ "sondagemDoRelevo": {
+  "simbolosNaUniao": 1149,
+  "tempoDeUmaSondagemMs": 0,
+  "relevoReal_cor": 485,
+  "todoRelevoRealEstaNaSondagem_cor": true,
+  "relevoReal_sepia": 664,
+  "todoRelevoRealEstaNaSondagem_sepia": true,
+  "uniaoIgualAosDoisModos": true,
+  "relevoSoNoColorido": 485,
+  "relevoSoNoSepia": 664
+ },
+ "mudancas": {
+  "D3o→D3 (atenuação original → refinada), plano inteiro": {
+   "antes": 56,
+   "depois": 56,
+   "iguais": 46,
+   "deslocados": 1,
+   "deslocamentoMedioPx": 22.4,
+   "adicionados": 9,
+   "deixaramDeSerAceitos": 9
+  },
+  "D3o→D3 só no ecótono (peso < 0,65)": {
+   "antes": 15,
+   "depois": 13,
+   "iguais": 10,
+   "deslocados": 0,
+   "deslocamentoMedioPx": 0,
+   "adicionados": 3,
+   "deixaramDeSerAceitos": 5
+  },
+  "D3o→D3r, plano inteiro": {
+   "antes": 56,
+   "depois": 56,
+   "iguais": 25,
+   "deslocados": 8,
+   "deslocamentoMedioPx": 23.5,
+   "adicionados": 23,
+   "deixaramDeSerAceitos": 23
+  },
+  "D3o→D3r só no ecótono (peso < 0,65)": {
+   "antes": 15,
+   "depois": 12,
+   "iguais": 8,
+   "deslocados": 1,
+   "deslocamentoMedioPx": 5.3,
+   "adicionados": 3,
+   "deixaramDeSerAceitos": 6
+  },
+  "D3→D3a, plano inteiro": {
+   "antes": 56,
+   "depois": 56,
+   "iguais": 25,
+   "deslocados": 8,
+   "deslocamentoMedioPx": 22,
+   "adicionados": 23,
+   "deixaramDeSerAceitos": 23
+  },
+  "D3a→D3r, plano inteiro": {
+   "antes": 56,
+   "depois": 56,
+   "iguais": 50,
+   "deslocados": 1,
+   "deslocamentoMedioPx": 32.6,
+   "adicionados": 5,
+   "deixaramDeSerAceitos": 5
+  },
+  "D3→D3r, plano inteiro": {
+   "antes": 56,
+   "depois": 56,
+   "iguais": 26,
+   "deslocados": 8,
+   "deslocamentoMedioPx": 22,
+   "adicionados": 22,
+   "deixaramDeSerAceitos": 22
+  }
+ },
+ "porProposta": {
+  "D3o": {
+   "planoIgualNosDoisModos": true,
+   "relevoConsiderado": {
+    "considerado": false,
+    "simbolos": 0
+   },
+   "relatorio": {
+    "bosques": {
+     "alvo": 6,
+     "colocados": 6,
+     "deficit": 0,
+     "candidatosValidos": 1201,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 1
+     }
+    },
+    "isoladas": {
+     "alvo": 26,
+     "colocados": 26,
+     "deficit": 0,
+     "candidatosValidos": 2427,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 1,
+      "bioma": 0,
+      "lugar": 1,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 12
+     }
+    },
+    "rasteiras": {
+     "alvo": 14,
+     "colocados": 14,
+     "deficit": 0,
+     "candidatosValidos": 2629,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 1,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 4
+     }
+    },
+    "juncos": {
+     "alvo": 10,
+     "colocados": 10,
+     "deficit": 0,
+     "candidatosValidos": 327,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 1,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 1,
+      "rota": 0,
+      "espacamento": 28
+     }
+    },
+    "colinas": {
+     "alvo": 0,
+     "colocados": 0,
+     "deficit": 0,
+     "candidatosValidos": 0,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 0
+     }
+    }
+   },
+   "cor": {
+    "glifosPorTipo": {
+     "junco": 10,
+     "folhosa-alongada": 8,
+     "rasteira": 14,
+     "folhosa-irregular": 7,
+     "bosque": 6,
+     "folhosa-ampla": 11
+    },
+    "folhosasIncluindoInternas": {
+     "folhosa-ampla": 23,
+     "folhosa-alongada": 13,
+     "folhosa-irregular": 12
+    },
+    "glifosTotais": 56,
+    "arvoresEfetivas": 48,
+    "relatorio": {
+     "bosques": {
+      "alvo": 6,
+      "colocados": 6,
+      "deficit": 0,
+      "candidatosValidos": 1201,
+      "esgotada": false,
+      "tentativas": 7,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 1
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "isoladas": {
+      "alvo": 26,
+      "colocados": 26,
+      "deficit": 0,
+      "candidatosValidos": 2427,
+      "esgotada": false,
+      "tentativas": 40,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 12
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "rasteiras": {
+      "alvo": 14,
+      "colocados": 14,
+      "deficit": 0,
+      "candidatosValidos": 2629,
+      "esgotada": false,
+      "tentativas": 19,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 4
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "juncos": {
+      "alvo": 10,
+      "colocados": 10,
+      "deficit": 0,
+      "candidatosValidos": 327,
+      "esgotada": false,
+      "tentativas": 40,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 1,
+       "rota": 0,
+       "espacamento": 28
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "colinas": {
+      "alvo": 0,
+      "colocados": 0,
+      "deficit": 0,
+      "candidatosValidos": 0,
+      "esgotada": false,
+      "tentativas": 0,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 0
+      },
+      "recusasComVariosMotivos": 0
+     }
+    },
+    "densidadeRegionalCopasPor10k": {
+     "NO": 5.14,
+     "NE": 2.42,
+     "SO": 3.34,
+     "SE": 0.86
+    },
+    "pegadaPx2": 165708,
+    "restritoPct": 22.1,
+    "cobertoPct": 35.3,
+    "abertoNaturalPct": 42.6,
+    "soloLivreEntrePlantavelPct": 54.7,
+    "maiorCirculoAbertoNaturalDiametroPx": 101,
+    "clarkEvans": 1.2,
+    "varianciaSobreMedia": 1.09,
+    "cvTamanhoIsoladas": 0.18,
+    "svg": {
+     "terrasen": {
+      "caminhos": 2020,
+      "bytes": 248866,
+      "simbolos": 151
+     },
+     "adarlan": {
+      "caminhos": 2704,
+      "bytes": 615303,
+      "simbolos": 56
+     },
+     "totalCaminhos": 4724,
+     "totalKiB": 843.9,
+     "totalMiB": 0.82,
+     "pctCaminhos": 15.7,
+     "pctBytes": 20.6,
+     "adarlanKiB": 600.9
+    },
+    "colisoes": {
+     "paresPorCaixa": 18,
+     "efetivas": 10,
+     "leves": 3,
+     "soCaixa": 5,
+     "glifosComColisaoEfetiva": 9,
+     "tintaForaDoModeloPct": {
+      "juncos": 0.7,
+      "isoladas": 3.6,
+      "rasteiras": 0.5,
+      "bosques": 2
+     }
+    },
+    "colisoesContraRelevoDoOutroModo": {
+     "paresPorCaixa": 21,
+     "efetivas": 9,
+     "leves": 0,
+     "soCaixa": 12,
+     "glifosComColisaoEfetiva": 8,
+     "tintaForaDoModeloPct": {
+      "juncos": 0.7,
+      "isoladas": 3.6,
+      "rasteiras": 0.5,
+      "bosques": 2
+     }
+    }
+   },
+   "sepia": {
+    "glifosPorTipo": {
+     "junco": 10,
+     "folhosa-alongada": 8,
+     "rasteira": 14,
+     "folhosa-irregular": 7,
+     "bosque": 6,
+     "folhosa-ampla": 11
+    },
+    "folhosasIncluindoInternas": {
+     "folhosa-ampla": 23,
+     "folhosa-alongada": 13,
+     "folhosa-irregular": 12
+    },
+    "glifosTotais": 56,
+    "arvoresEfetivas": 48,
+    "relatorio": {
+     "bosques": {
+      "alvo": 6,
+      "colocados": 6,
+      "deficit": 0,
+      "candidatosValidos": 1201,
+      "esgotada": false,
+      "tentativas": 7,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 1
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "isoladas": {
+      "alvo": 26,
+      "colocados": 26,
+      "deficit": 0,
+      "candidatosValidos": 2427,
+      "esgotada": false,
+      "tentativas": 40,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 12
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "rasteiras": {
+      "alvo": 14,
+      "colocados": 14,
+      "deficit": 0,
+      "candidatosValidos": 2629,
+      "esgotada": false,
+      "tentativas": 19,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 4
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "juncos": {
+      "alvo": 10,
+      "colocados": 10,
+      "deficit": 0,
+      "candidatosValidos": 327,
+      "esgotada": false,
+      "tentativas": 40,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 1,
+       "rota": 0,
+       "espacamento": 28
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "colinas": {
+      "alvo": 0,
+      "colocados": 0,
+      "deficit": 0,
+      "candidatosValidos": 0,
+      "esgotada": false,
+      "tentativas": 0,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 0
+      },
+      "recusasComVariosMotivos": 0
+     }
+    },
+    "densidadeRegionalCopasPor10k": {
+     "NO": 5.14,
+     "NE": 2.42,
+     "SO": 3.34,
+     "SE": 0.86
+    },
+    "pegadaPx2": 165708,
+    "restritoPct": 22.1,
+    "cobertoPct": 35.3,
+    "abertoNaturalPct": 42.6,
+    "soloLivreEntrePlantavelPct": 54.7,
+    "maiorCirculoAbertoNaturalDiametroPx": 101,
+    "clarkEvans": 1.2,
+    "varianciaSobreMedia": 1.09,
+    "cvTamanhoIsoladas": 0.18,
+    "svg": {
+     "terrasen": {
+      "caminhos": 1738,
+      "bytes": 247827,
+      "simbolos": 151
+     },
+     "adarlan": {
+      "caminhos": 3130,
+      "bytes": 674178,
+      "simbolos": 56
+     },
+     "totalCaminhos": 4868,
+     "totalKiB": 900.4,
+     "totalMiB": 0.88,
+     "pctCaminhos": 16.2,
+     "pctBytes": 22,
+     "adarlanKiB": 658.4
+    },
+    "colisoes": {
+     "paresPorCaixa": 21,
+     "efetivas": 9,
+     "leves": 0,
+     "soCaixa": 12,
+     "glifosComColisaoEfetiva": 8,
+     "tintaForaDoModeloPct": {
+      "juncos": 2.5,
+      "isoladas": 2.5,
+      "rasteiras": 0.6,
+      "bosques": 1.2
+     }
+    },
+    "colisoesContraRelevoDoOutroModo": {
+     "paresPorCaixa": 18,
+     "efetivas": 11,
+     "leves": 2,
+     "soCaixa": 5,
+     "glifosComColisaoEfetiva": 10,
+     "tintaForaDoModeloPct": {
+      "juncos": 2.5,
+      "isoladas": 2.5,
+      "rasteiras": 0.6,
+      "bosques": 1.2
+     }
+    }
+   },
+   "alinhamentoRiparioEEcotono": {
+    "alinhamento": {
+     "glifosRiparios": 16,
+     "desvioDaDistanciaAgua": 10.7,
+     "cvVizinhoMaisProximo": 0.43,
+     "fracaoAlinhados": 0.13,
+     "maiorComponente": {
+      "glifos": 4,
+      "comprimentoPx": 77,
+      "alongamento": 3.3
+     }
+    },
+    "perfilEcotono": [
+     {
+      "pesoDe": 0.12,
+      "pesoAte": 0.2,
+      "areaPx2": 8388,
+      "alvoIsoladas": 0,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.2,
+      "pesoAte": 0.3,
+      "areaPx2": 6336,
+      "alvoIsoladas": 0,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.3,
+      "pesoAte": 0.4,
+      "areaPx2": 9756,
+      "alvoIsoladas": 0.12,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0.05,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0.18,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.4,
+      "pesoAte": 0.5,
+      "areaPx2": 4644,
+      "alvoIsoladas": 1,
+      "realizadasIsoladas": 2,
+      "alvoBosques": 0.3,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 4.31,
+      "alvoUnidadesPor10k": 2.8,
+      "realizadasUnidadesPor10k": 4.31
+     },
+     {
+      "pesoDe": 0.5,
+      "pesoAte": 0.6,
+      "areaPx2": 6192,
+      "alvoIsoladas": 1.9,
+      "realizadasIsoladas": 4,
+      "alvoBosques": 0.42,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 6.46,
+      "alvoUnidadesPor10k": 3.76,
+      "realizadasUnidadesPor10k": 6.46
+     },
+     {
+      "pesoDe": 0.6,
+      "pesoAte": 0.7,
+      "areaPx2": 10512,
+      "alvoIsoladas": 3.25,
+      "realizadasIsoladas": 2,
+      "alvoBosques": 0.71,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 1.9,
+      "alvoUnidadesPor10k": 3.76,
+      "realizadasUnidadesPor10k": 1.9
+     },
+     {
+      "pesoDe": 0.7,
+      "pesoAte": 0.85,
+      "areaPx2": 9324,
+      "alvoIsoladas": 2.88,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.67,
+      "realizadosBosques": 1,
+      "copasRealizadasPor10k": 4.29,
+      "alvoUnidadesPor10k": 3.81,
+      "realizadasUnidadesPor10k": 2.15
+     },
+     {
+      "pesoDe": 0.85,
+      "pesoAte": 1.01,
+      "areaPx2": 110556,
+      "alvoIsoladas": 16.84,
+      "realizadasIsoladas": 17,
+      "alvoBosques": 3.84,
+      "realizadosBosques": 5,
+      "copasRealizadasPor10k": 3.26,
+      "alvoUnidadesPor10k": 1.87,
+      "realizadasUnidadesPor10k": 1.99
+     }
+    ]
+   },
+   "solo": {
+    "pegadaPx2": 165708,
+    "restritoPorRegraPct": 22.1,
+    "restritoSoPeloRelevoPct": 0,
+    "cobertoPct": 35.3,
+    "abertoNaturalPct": 42.6,
+    "maiorCirculoAbertoNaturalDiametroPx": 101,
+    "maiorCirculoAbertoComRelevoComoSoloPx": 101,
+    "maiorVazioPorRelevoDiametroPx": 0,
+    "massaDeDensidadeDeslocadaPct": 0,
+    "clareiras": 0
+   },
+   "vaziosPorRelevo": {
+    "celulasExcluidas": 0,
+    "areaPx2": 0,
+    "pctDaPegada": 0
+   }
+  },
+  "D3": {
+   "planoIgualNosDoisModos": true,
+   "relevoConsiderado": {
+    "considerado": false,
+    "simbolos": 0
+   },
+   "relatorio": {
+    "bosques": {
+     "alvo": 6,
+     "colocados": 6,
+     "deficit": 0,
+     "candidatosValidos": 1237,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 1
+     }
+    },
+    "isoladas": {
+     "alvo": 26,
+     "colocados": 26,
+     "deficit": 0,
+     "candidatosValidos": 2503,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 1,
+      "bioma": 0,
+      "lugar": 1,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 18
+     }
+    },
+    "rasteiras": {
+     "alvo": 14,
+     "colocados": 14,
+     "deficit": 0,
+     "candidatosValidos": 2629,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 1,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 8
+     }
+    },
+    "juncos": {
+     "alvo": 10,
+     "colocados": 10,
+     "deficit": 0,
+     "candidatosValidos": 327,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 1,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 2,
+      "rota": 0,
+      "espacamento": 36
+     }
+    },
+    "colinas": {
+     "alvo": 0,
+     "colocados": 0,
+     "deficit": 0,
+     "candidatosValidos": 0,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 0
+     }
+    }
+   },
+   "cor": {
+    "glifosPorTipo": {
+     "junco": 10,
+     "folhosa-alongada": 9,
+     "rasteira": 14,
+     "folhosa-irregular": 6,
+     "bosque": 6,
+     "folhosa-ampla": 11
+    },
+    "folhosasIncluindoInternas": {
+     "folhosa-ampla": 23,
+     "folhosa-alongada": 14,
+     "folhosa-irregular": 11
+    },
+    "glifosTotais": 56,
+    "arvoresEfetivas": 48,
+    "relatorio": {
+     "bosques": {
+      "alvo": 6,
+      "colocados": 6,
+      "deficit": 0,
+      "candidatosValidos": 1237,
+      "esgotada": false,
+      "tentativas": 7,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 1
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "isoladas": {
+      "alvo": 26,
+      "colocados": 26,
+      "deficit": 0,
+      "candidatosValidos": 2503,
+      "esgotada": false,
+      "tentativas": 46,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 18
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "rasteiras": {
+      "alvo": 14,
+      "colocados": 14,
+      "deficit": 0,
+      "candidatosValidos": 2629,
+      "esgotada": false,
+      "tentativas": 23,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 8
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "juncos": {
+      "alvo": 10,
+      "colocados": 10,
+      "deficit": 0,
+      "candidatosValidos": 327,
+      "esgotada": false,
+      "tentativas": 49,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 2,
+       "rota": 0,
+       "espacamento": 36
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "colinas": {
+      "alvo": 0,
+      "colocados": 0,
+      "deficit": 0,
+      "candidatosValidos": 0,
+      "esgotada": false,
+      "tentativas": 0,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 0
+      },
+      "recusasComVariosMotivos": 0
+     }
+    },
+    "densidadeRegionalCopasPor10k": {
+     "NO": 5.59,
+     "NE": 1.93,
+     "SO": 3.34,
+     "SE": 1.29
+    },
+    "pegadaPx2": 165708,
+    "restritoPct": 22.1,
+    "cobertoPct": 34.3,
+    "abertoNaturalPct": 43.6,
+    "soloLivreEntrePlantavelPct": 56,
+    "maiorCirculoAbertoNaturalDiametroPx": 101,
+    "clarkEvans": 1.02,
+    "varianciaSobreMedia": 1.19,
+    "cvTamanhoIsoladas": 0.18,
+    "svg": {
+     "terrasen": {
+      "caminhos": 2020,
+      "bytes": 248866,
+      "simbolos": 151
+     },
+     "adarlan": {
+      "caminhos": 2690,
+      "bytes": 610009,
+      "simbolos": 56
+     },
+     "totalCaminhos": 4710,
+     "totalKiB": 838.7,
+     "totalMiB": 0.82,
+     "pctCaminhos": 15.7,
+     "pctBytes": 20.5,
+     "adarlanKiB": 595.7
+    },
+    "colisoes": {
+     "paresPorCaixa": 19,
+     "efetivas": 10,
+     "leves": 3,
+     "soCaixa": 6,
+     "glifosComColisaoEfetiva": 9,
+     "tintaForaDoModeloPct": {
+      "juncos": 1.3,
+      "isoladas": 3.5,
+      "rasteiras": 0.9,
+      "bosques": 2
+     }
+    },
+    "colisoesContraRelevoDoOutroModo": {
+     "paresPorCaixa": 21,
+     "efetivas": 10,
+     "leves": 0,
+     "soCaixa": 11,
+     "glifosComColisaoEfetiva": 9,
+     "tintaForaDoModeloPct": {
+      "juncos": 1.3,
+      "isoladas": 3.5,
+      "rasteiras": 0.9,
+      "bosques": 2
+     }
+    }
+   },
+   "sepia": {
+    "glifosPorTipo": {
+     "junco": 10,
+     "folhosa-alongada": 9,
+     "rasteira": 14,
+     "folhosa-irregular": 6,
+     "bosque": 6,
+     "folhosa-ampla": 11
+    },
+    "folhosasIncluindoInternas": {
+     "folhosa-ampla": 23,
+     "folhosa-alongada": 14,
+     "folhosa-irregular": 11
+    },
+    "glifosTotais": 56,
+    "arvoresEfetivas": 48,
+    "relatorio": {
+     "bosques": {
+      "alvo": 6,
+      "colocados": 6,
+      "deficit": 0,
+      "candidatosValidos": 1237,
+      "esgotada": false,
+      "tentativas": 7,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 1
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "isoladas": {
+      "alvo": 26,
+      "colocados": 26,
+      "deficit": 0,
+      "candidatosValidos": 2503,
+      "esgotada": false,
+      "tentativas": 46,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 18
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "rasteiras": {
+      "alvo": 14,
+      "colocados": 14,
+      "deficit": 0,
+      "candidatosValidos": 2629,
+      "esgotada": false,
+      "tentativas": 23,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 8
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "juncos": {
+      "alvo": 10,
+      "colocados": 10,
+      "deficit": 0,
+      "candidatosValidos": 327,
+      "esgotada": false,
+      "tentativas": 49,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 2,
+       "rota": 0,
+       "espacamento": 36
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "colinas": {
+      "alvo": 0,
+      "colocados": 0,
+      "deficit": 0,
+      "candidatosValidos": 0,
+      "esgotada": false,
+      "tentativas": 0,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 0
+      },
+      "recusasComVariosMotivos": 0
+     }
+    },
+    "densidadeRegionalCopasPor10k": {
+     "NO": 5.59,
+     "NE": 1.93,
+     "SO": 3.34,
+     "SE": 1.29
+    },
+    "pegadaPx2": 165708,
+    "restritoPct": 22.1,
+    "cobertoPct": 34.3,
+    "abertoNaturalPct": 43.6,
+    "soloLivreEntrePlantavelPct": 56,
+    "maiorCirculoAbertoNaturalDiametroPx": 101,
+    "clarkEvans": 1.02,
+    "varianciaSobreMedia": 1.19,
+    "cvTamanhoIsoladas": 0.18,
+    "svg": {
+     "terrasen": {
+      "caminhos": 1738,
+      "bytes": 247827,
+      "simbolos": 151
+     },
+     "adarlan": {
+      "caminhos": 3111,
+      "bytes": 668032,
+      "simbolos": 56
+     },
+     "totalCaminhos": 4849,
+     "totalKiB": 894.4,
+     "totalMiB": 0.87,
+     "pctCaminhos": 16.2,
+     "pctBytes": 21.8,
+     "adarlanKiB": 652.4
+    },
+    "colisoes": {
+     "paresPorCaixa": 21,
+     "efetivas": 10,
+     "leves": 0,
+     "soCaixa": 11,
+     "glifosComColisaoEfetiva": 9,
+     "tintaForaDoModeloPct": {
+      "juncos": 3.3,
+      "isoladas": 2.4,
+      "rasteiras": 0.9,
+      "bosques": 1.2
+     }
+    },
+    "colisoesContraRelevoDoOutroModo": {
+     "paresPorCaixa": 19,
+     "efetivas": 11,
+     "leves": 2,
+     "soCaixa": 6,
+     "glifosComColisaoEfetiva": 10,
+     "tintaForaDoModeloPct": {
+      "juncos": 3.3,
+      "isoladas": 2.4,
+      "rasteiras": 0.9,
+      "bosques": 1.2
+     }
+    }
+   },
+   "alinhamentoRiparioEEcotono": {
+    "alinhamento": {
+     "glifosRiparios": 15,
+     "desvioDaDistanciaAgua": 10.7,
+     "cvVizinhoMaisProximo": 0.43,
+     "fracaoAlinhados": 0.07,
+     "maiorComponente": {
+      "glifos": 5,
+      "comprimentoPx": 222,
+      "alongamento": 14.5
+     }
+    },
+    "perfilEcotono": [
+     {
+      "pesoDe": 0.12,
+      "pesoAte": 0.2,
+      "areaPx2": 8388,
+      "alvoIsoladas": 0,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.2,
+      "pesoAte": 0.3,
+      "areaPx2": 6336,
+      "alvoIsoladas": 0,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.3,
+      "pesoAte": 0.4,
+      "areaPx2": 9756,
+      "alvoIsoladas": 0.07,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0.03,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0.11,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.4,
+      "pesoAte": 0.5,
+      "areaPx2": 4644,
+      "alvoIsoladas": 0.43,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0.18,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 1.33,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.5,
+      "pesoAte": 0.6,
+      "areaPx2": 6192,
+      "alvoIsoladas": 1.06,
+      "realizadasIsoladas": 3,
+      "alvoBosques": 0.31,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 4.84,
+      "alvoUnidadesPor10k": 2.22,
+      "realizadasUnidadesPor10k": 4.84
+     },
+     {
+      "pesoDe": 0.6,
+      "pesoAte": 0.7,
+      "areaPx2": 10512,
+      "alvoIsoladas": 2.36,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0.59,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 2.81,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.7,
+      "pesoAte": 0.85,
+      "areaPx2": 9324,
+      "alvoIsoladas": 2.68,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.64,
+      "realizadosBosques": 1,
+      "copasRealizadasPor10k": 4.29,
+      "alvoUnidadesPor10k": 3.56,
+      "realizadasUnidadesPor10k": 2.15
+     },
+     {
+      "pesoDe": 0.85,
+      "pesoAte": 1.01,
+      "areaPx2": 110556,
+      "alvoIsoladas": 19.39,
+      "realizadasIsoladas": 22,
+      "alvoBosques": 4.25,
+      "realizadosBosques": 5,
+      "copasRealizadasPor10k": 3.71,
+      "alvoUnidadesPor10k": 2.14,
+      "realizadasUnidadesPor10k": 2.44
+     }
+    ]
+   },
+   "solo": {
+    "pegadaPx2": 165708,
+    "restritoPorRegraPct": 22.1,
+    "restritoSoPeloRelevoPct": 0,
+    "cobertoPct": 34.3,
+    "abertoNaturalPct": 43.6,
+    "maiorCirculoAbertoNaturalDiametroPx": 101,
+    "maiorCirculoAbertoComRelevoComoSoloPx": 101,
+    "maiorVazioPorRelevoDiametroPx": 0,
+    "massaDeDensidadeDeslocadaPct": 0,
+    "clareiras": 0
+   },
+   "vaziosPorRelevo": {
+    "celulasExcluidas": 0,
+    "areaPx2": 0,
+    "pctDaPegada": 0
+   }
+  },
+  "D3a": {
+   "planoIgualNosDoisModos": true,
+   "relevoConsiderado": {
+    "considerado": true,
+    "simbolos": 1149
+   },
+   "relatorio": {
+    "bosques": {
+     "alvo": 6,
+     "colocados": 6,
+     "deficit": 0,
+     "candidatosValidos": 600,
+     "esgotada": false,
+     "recusasPorRelevo": 4,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 2
+     }
+    },
+    "isoladas": {
+     "alvo": 26,
+     "colocados": 26,
+     "deficit": 0,
+     "candidatosValidos": 1183,
+     "esgotada": false,
+     "recusasPorRelevo": 1,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 1,
+      "bioma": 0,
+      "lugar": 1,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 13
+     }
+    },
+    "rasteiras": {
+     "alvo": 14,
+     "colocados": 14,
+     "deficit": 0,
+     "candidatosValidos": 1609,
+     "esgotada": false,
+     "recusasPorRelevo": 1,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 1,
+      "espacamento": 16
+     }
+    },
+    "juncos": {
+     "alvo": 10,
+     "colocados": 10,
+     "deficit": 0,
+     "candidatosValidos": 296,
+     "esgotada": false,
+     "recusasPorRelevo": 1,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 1,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 3,
+      "rota": 0,
+      "espacamento": 34
+     }
+    },
+    "colinas": {
+     "alvo": 0,
+     "colocados": 0,
+     "deficit": 0,
+     "candidatosValidos": 0,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 0
+     }
+    }
+   },
+   "cor": {
+    "glifosPorTipo": {
+     "junco": 10,
+     "bosque": 6,
+     "folhosa-ampla": 13,
+     "rasteira": 14,
+     "folhosa-irregular": 4,
+     "folhosa-alongada": 9
+    },
+    "folhosasIncluindoInternas": {
+     "folhosa-ampla": 24,
+     "folhosa-alongada": 16,
+     "folhosa-irregular": 9
+    },
+    "glifosTotais": 56,
+    "arvoresEfetivas": 49,
+    "relatorio": {
+     "bosques": {
+      "alvo": 6,
+      "colocados": 6,
+      "deficit": 0,
+      "candidatosValidos": 600,
+      "esgotada": false,
+      "tentativas": 8,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 2
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "isoladas": {
+      "alvo": 26,
+      "colocados": 26,
+      "deficit": 0,
+      "candidatosValidos": 1183,
+      "esgotada": false,
+      "tentativas": 41,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 13
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "rasteiras": {
+      "alvo": 14,
+      "colocados": 14,
+      "deficit": 0,
+      "candidatosValidos": 1609,
+      "esgotada": false,
+      "tentativas": 31,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 1,
+       "espacamento": 16
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "juncos": {
+      "alvo": 10,
+      "colocados": 10,
+      "deficit": 0,
+      "candidatosValidos": 296,
+      "esgotada": false,
+      "tentativas": 48,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 3,
+       "rota": 0,
+       "espacamento": 34
+      },
+      "recusasComVariosMotivos": 2
+     },
+     "colinas": {
+      "alvo": 0,
+      "colocados": 0,
+      "deficit": 0,
+      "candidatosValidos": 0,
+      "esgotada": false,
+      "tentativas": 0,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 0
+      },
+      "recusasComVariosMotivos": 0
+     }
+    },
+    "densidadeRegionalCopasPor10k": {
+     "NO": 3.8,
+     "NE": 3.86,
+     "SO": 3.55,
+     "SE": 2.16
+    },
+    "pegadaPx2": 165708,
+    "restritoPct": 62.6,
+    "cobertoPct": 24.9,
+    "abertoNaturalPct": 12.5,
+    "soloLivreEntrePlantavelPct": 33.4,
+    "maiorCirculoAbertoNaturalDiametroPx": 36,
+    "clarkEvans": 1.77,
+    "varianciaSobreMedia": 0.39,
+    "cvTamanhoIsoladas": 0.19,
+    "svg": {
+     "terrasen": {
+      "caminhos": 2020,
+      "bytes": 248866,
+      "simbolos": 151
+     },
+     "adarlan": {
+      "caminhos": 2666,
+      "bytes": 607521,
+      "simbolos": 56
+     },
+     "totalCaminhos": 4686,
+     "totalKiB": 836.3,
+     "totalMiB": 0.82,
+     "pctCaminhos": 15.6,
+     "pctBytes": 20.4,
+     "adarlanKiB": 593.3
+    },
+    "colisoes": {
+     "paresPorCaixa": 1,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 1,
+     "glifosComColisaoEfetiva": 0,
+     "tintaForaDoModeloPct": {
+      "juncos": 0.5,
+      "bosques": 1.4,
+      "isoladas": 3.7,
+      "rasteiras": 0.4
+     }
+    },
+    "colisoesContraRelevoDoOutroModo": {
+     "paresPorCaixa": 3,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 3,
+     "glifosComColisaoEfetiva": 0,
+     "tintaForaDoModeloPct": {
+      "juncos": 0.5,
+      "bosques": 1.4,
+      "isoladas": 3.7,
+      "rasteiras": 0.4
+     }
+    }
+   },
+   "sepia": {
+    "glifosPorTipo": {
+     "junco": 10,
+     "bosque": 6,
+     "folhosa-ampla": 13,
+     "rasteira": 14,
+     "folhosa-irregular": 4,
+     "folhosa-alongada": 9
+    },
+    "folhosasIncluindoInternas": {
+     "folhosa-ampla": 24,
+     "folhosa-alongada": 16,
+     "folhosa-irregular": 9
+    },
+    "glifosTotais": 56,
+    "arvoresEfetivas": 49,
+    "relatorio": {
+     "bosques": {
+      "alvo": 6,
+      "colocados": 6,
+      "deficit": 0,
+      "candidatosValidos": 600,
+      "esgotada": false,
+      "tentativas": 8,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 2
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "isoladas": {
+      "alvo": 26,
+      "colocados": 26,
+      "deficit": 0,
+      "candidatosValidos": 1183,
+      "esgotada": false,
+      "tentativas": 41,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 13
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "rasteiras": {
+      "alvo": 14,
+      "colocados": 14,
+      "deficit": 0,
+      "candidatosValidos": 1609,
+      "esgotada": false,
+      "tentativas": 31,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 1,
+       "espacamento": 16
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "juncos": {
+      "alvo": 10,
+      "colocados": 10,
+      "deficit": 0,
+      "candidatosValidos": 296,
+      "esgotada": false,
+      "tentativas": 48,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 3,
+       "rota": 0,
+       "espacamento": 34
+      },
+      "recusasComVariosMotivos": 2
+     },
+     "colinas": {
+      "alvo": 0,
+      "colocados": 0,
+      "deficit": 0,
+      "candidatosValidos": 0,
+      "esgotada": false,
+      "tentativas": 0,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 0
+      },
+      "recusasComVariosMotivos": 0
+     }
+    },
+    "densidadeRegionalCopasPor10k": {
+     "NO": 3.8,
+     "NE": 3.86,
+     "SO": 3.55,
+     "SE": 2.16
+    },
+    "pegadaPx2": 165708,
+    "restritoPct": 62.6,
+    "cobertoPct": 24.9,
+    "abertoNaturalPct": 12.5,
+    "soloLivreEntrePlantavelPct": 33.4,
+    "maiorCirculoAbertoNaturalDiametroPx": 36,
+    "clarkEvans": 1.77,
+    "varianciaSobreMedia": 0.39,
+    "cvTamanhoIsoladas": 0.19,
+    "svg": {
+     "terrasen": {
+      "caminhos": 1738,
+      "bytes": 247827,
+      "simbolos": 151
+     },
+     "adarlan": {
+      "caminhos": 3084,
+      "bytes": 662897,
+      "simbolos": 56
+     },
+     "totalCaminhos": 4822,
+     "totalKiB": 889.4,
+     "totalMiB": 0.87,
+     "pctCaminhos": 16.1,
+     "pctBytes": 21.7,
+     "adarlanKiB": 647.4
+    },
+    "colisoes": {
+     "paresPorCaixa": 3,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 3,
+     "glifosComColisaoEfetiva": 0,
+     "tintaForaDoModeloPct": {
+      "juncos": 2.5,
+      "bosques": 0.8,
+      "isoladas": 2.5,
+      "rasteiras": 0.4
+     }
+    },
+    "colisoesContraRelevoDoOutroModo": {
+     "paresPorCaixa": 1,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 1,
+     "glifosComColisaoEfetiva": 0,
+     "tintaForaDoModeloPct": {
+      "juncos": 2.5,
+      "bosques": 0.8,
+      "isoladas": 2.5,
+      "rasteiras": 0.4
+     }
+    }
+   },
+   "alinhamentoRiparioEEcotono": {
+    "alinhamento": {
+     "glifosRiparios": 11,
+     "desvioDaDistanciaAgua": 11,
+     "cvVizinhoMaisProximo": 0.47,
+     "fracaoAlinhados": 0,
+     "maiorComponente": {
+      "glifos": 4,
+      "comprimentoPx": 122,
+      "alongamento": 5.1
+     }
+    },
+    "perfilEcotono": [
+     {
+      "pesoDe": 0.12,
+      "pesoAte": 0.2,
+      "areaPx2": 8388,
+      "alvoIsoladas": 0,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.2,
+      "pesoAte": 0.3,
+      "areaPx2": 6336,
+      "alvoIsoladas": 0,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0.01,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.3,
+      "pesoAte": 0.4,
+      "areaPx2": 9756,
+      "alvoIsoladas": 0.12,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.06,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 1.03,
+      "alvoUnidadesPor10k": 0.18,
+      "realizadasUnidadesPor10k": 1.03
+     },
+     {
+      "pesoDe": 0.4,
+      "pesoAte": 0.5,
+      "areaPx2": 4644,
+      "alvoIsoladas": 0.57,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.21,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 2.15,
+      "alvoUnidadesPor10k": 1.67,
+      "realizadasUnidadesPor10k": 2.15
+     },
+     {
+      "pesoDe": 0.5,
+      "pesoAte": 0.6,
+      "areaPx2": 6192,
+      "alvoIsoladas": 1.02,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.26,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 1.61,
+      "alvoUnidadesPor10k": 2.08,
+      "realizadasUnidadesPor10k": 1.61
+     },
+     {
+      "pesoDe": 0.6,
+      "pesoAte": 0.7,
+      "areaPx2": 10512,
+      "alvoIsoladas": 2.26,
+      "realizadasIsoladas": 2,
+      "alvoBosques": 0.53,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 1.9,
+      "alvoUnidadesPor10k": 2.65,
+      "realizadasUnidadesPor10k": 1.9
+     },
+     {
+      "pesoDe": 0.7,
+      "pesoAte": 0.85,
+      "areaPx2": 9324,
+      "alvoIsoladas": 2.92,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.63,
+      "realizadosBosques": 1,
+      "copasRealizadasPor10k": 4.29,
+      "alvoUnidadesPor10k": 3.81,
+      "realizadasUnidadesPor10k": 2.15
+     },
+     {
+      "pesoDe": 0.85,
+      "pesoAte": 1.01,
+      "areaPx2": 110556,
+      "alvoIsoladas": 19.1,
+      "realizadasIsoladas": 20,
+      "alvoBosques": 4.32,
+      "realizadosBosques": 5,
+      "copasRealizadasPor10k": 3.62,
+      "alvoUnidadesPor10k": 2.12,
+      "realizadasUnidadesPor10k": 2.26
+     }
+    ]
+   },
+   "solo": {
+    "pegadaPx2": 165708,
+    "restritoPorRegraPct": 22,
+    "restritoSoPeloRelevoPct": 41.1,
+    "cobertoPct": 24.7,
+    "abertoNaturalPct": 12.3,
+    "maiorCirculoAbertoNaturalDiametroPx": 36,
+    "maiorCirculoAbertoComRelevoComoSoloPx": 152,
+    "maiorVazioPorRelevoDiametroPx": 148,
+    "massaDeDensidadeDeslocadaPct": 48.3,
+    "clareiras": 0
+   },
+   "vaziosPorRelevo": {
+    "celulasExcluidas": 1892,
+    "areaPx2": 68112,
+    "pctDaPegada": 41.1
+   }
+  },
+  "D3r": {
+   "planoIgualNosDoisModos": true,
+   "relevoConsiderado": {
+    "considerado": true,
+    "simbolos": 1149
+   },
+   "relatorio": {
+    "bosques": {
+     "alvo": 6,
+     "colocados": 6,
+     "deficit": 0,
+     "candidatosValidos": 600,
+     "esgotada": false,
+     "recusasPorRelevo": 6,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 2
+     }
+    },
+    "isoladas": {
+     "alvo": 26,
+     "colocados": 26,
+     "deficit": 0,
+     "candidatosValidos": 1183,
+     "esgotada": false,
+     "recusasPorRelevo": 1,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 1,
+      "bioma": 0,
+      "lugar": 1,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 12
+     }
+    },
+    "rasteiras": {
+     "alvo": 14,
+     "colocados": 14,
+     "deficit": 0,
+     "candidatosValidos": 1609,
+     "esgotada": false,
+     "recusasPorRelevo": 1,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 13
+     }
+    },
+    "juncos": {
+     "alvo": 10,
+     "colocados": 10,
+     "deficit": 0,
+     "candidatosValidos": 296,
+     "esgotada": false,
+     "recusasPorRelevo": 1,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 1,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 3,
+      "rota": 0,
+      "espacamento": 34
+     }
+    },
+    "colinas": {
+     "alvo": 0,
+     "colocados": 0,
+     "deficit": 0,
+     "candidatosValidos": 0,
+     "esgotada": false,
+     "recusasPorRelevo": 0,
+     "recusasPorPrimeiroMotivo": {
+      "mapa": 0,
+      "terra": 0,
+      "bioma": 0,
+      "lugar": 0,
+      "agua": 0,
+      "rota": 0,
+      "espacamento": 0
+     }
+    }
+   },
+   "cor": {
+    "glifosPorTipo": {
+     "junco": 10,
+     "bosque": 6,
+     "rasteira": 14,
+     "folhosa-irregular": 5,
+     "folhosa-ampla": 12,
+     "folhosa-alongada": 9
+    },
+    "folhosasIncluindoInternas": {
+     "folhosa-ampla": 24,
+     "folhosa-alongada": 14,
+     "folhosa-irregular": 9
+    },
+    "glifosTotais": 56,
+    "arvoresEfetivas": 47,
+    "relatorio": {
+     "bosques": {
+      "alvo": 6,
+      "colocados": 6,
+      "deficit": 0,
+      "candidatosValidos": 600,
+      "esgotada": false,
+      "tentativas": 8,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 2
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "isoladas": {
+      "alvo": 26,
+      "colocados": 26,
+      "deficit": 0,
+      "candidatosValidos": 1183,
+      "esgotada": false,
+      "tentativas": 40,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 12
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "rasteiras": {
+      "alvo": 14,
+      "colocados": 14,
+      "deficit": 0,
+      "candidatosValidos": 1609,
+      "esgotada": false,
+      "tentativas": 27,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 13
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "juncos": {
+      "alvo": 10,
+      "colocados": 10,
+      "deficit": 0,
+      "candidatosValidos": 296,
+      "esgotada": false,
+      "tentativas": 48,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 3,
+       "rota": 0,
+       "espacamento": 34
+      },
+      "recusasComVariosMotivos": 2
+     },
+     "colinas": {
+      "alvo": 0,
+      "colocados": 0,
+      "deficit": 0,
+      "candidatosValidos": 0,
+      "esgotada": false,
+      "tentativas": 0,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 0
+      },
+      "recusasComVariosMotivos": 0
+     }
+    },
+    "densidadeRegionalCopasPor10k": {
+     "NO": 3.35,
+     "NE": 3.86,
+     "SO": 3.34,
+     "SE": 2.59
+    },
+    "pegadaPx2": 165708,
+    "restritoPct": 62.6,
+    "cobertoPct": 24,
+    "abertoNaturalPct": 13.4,
+    "soloLivreEntrePlantavelPct": 35.9,
+    "maiorCirculoAbertoNaturalDiametroPx": 48,
+    "clarkEvans": 1.76,
+    "varianciaSobreMedia": 0.17,
+    "cvTamanhoIsoladas": 0.19,
+    "svg": {
+     "terrasen": {
+      "caminhos": 2020,
+      "bytes": 248866,
+      "simbolos": 151
+     },
+     "adarlan": {
+      "caminhos": 2572,
+      "bytes": 584362,
+      "simbolos": 56
+     },
+     "totalCaminhos": 4592,
+     "totalKiB": 813.7,
+     "totalMiB": 0.79,
+     "pctCaminhos": 15.3,
+     "pctBytes": 19.9,
+     "adarlanKiB": 570.7
+    },
+    "colisoes": {
+     "paresPorCaixa": 1,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 1,
+     "glifosComColisaoEfetiva": 0,
+     "tintaForaDoModeloPct": {
+      "juncos": 0.5,
+      "bosques": 1.7,
+      "rasteiras": 0.4,
+      "isoladas": 3.8
+     }
+    },
+    "colisoesContraRelevoDoOutroModo": {
+     "paresPorCaixa": 3,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 3,
+     "glifosComColisaoEfetiva": 0,
+     "tintaForaDoModeloPct": {
+      "juncos": 0.5,
+      "bosques": 1.7,
+      "rasteiras": 0.4,
+      "isoladas": 3.8
+     }
+    }
+   },
+   "sepia": {
+    "glifosPorTipo": {
+     "junco": 10,
+     "bosque": 6,
+     "rasteira": 14,
+     "folhosa-irregular": 5,
+     "folhosa-ampla": 12,
+     "folhosa-alongada": 9
+    },
+    "folhosasIncluindoInternas": {
+     "folhosa-ampla": 24,
+     "folhosa-alongada": 14,
+     "folhosa-irregular": 9
+    },
+    "glifosTotais": 56,
+    "arvoresEfetivas": 47,
+    "relatorio": {
+     "bosques": {
+      "alvo": 6,
+      "colocados": 6,
+      "deficit": 0,
+      "candidatosValidos": 600,
+      "esgotada": false,
+      "tentativas": 8,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 2
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "isoladas": {
+      "alvo": 26,
+      "colocados": 26,
+      "deficit": 0,
+      "candidatosValidos": 1183,
+      "esgotada": false,
+      "tentativas": 40,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 1,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 12
+      },
+      "recusasComVariosMotivos": 1
+     },
+     "rasteiras": {
+      "alvo": 14,
+      "colocados": 14,
+      "deficit": 0,
+      "candidatosValidos": 1609,
+      "esgotada": false,
+      "tentativas": 27,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 13
+      },
+      "recusasComVariosMotivos": 0
+     },
+     "juncos": {
+      "alvo": 10,
+      "colocados": 10,
+      "deficit": 0,
+      "candidatosValidos": 296,
+      "esgotada": false,
+      "tentativas": 48,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 1,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 3,
+       "rota": 0,
+       "espacamento": 34
+      },
+      "recusasComVariosMotivos": 2
+     },
+     "colinas": {
+      "alvo": 0,
+      "colocados": 0,
+      "deficit": 0,
+      "candidatosValidos": 0,
+      "esgotada": false,
+      "tentativas": 0,
+      "recusasPorPrimeiroMotivo": {
+       "mapa": 0,
+       "terra": 0,
+       "bioma": 0,
+       "lugar": 0,
+       "agua": 0,
+       "rota": 0,
+       "espacamento": 0
+      },
+      "recusasComVariosMotivos": 0
+     }
+    },
+    "densidadeRegionalCopasPor10k": {
+     "NO": 3.35,
+     "NE": 3.86,
+     "SO": 3.34,
+     "SE": 2.59
+    },
+    "pegadaPx2": 165708,
+    "restritoPct": 62.6,
+    "cobertoPct": 24,
+    "abertoNaturalPct": 13.4,
+    "soloLivreEntrePlantavelPct": 35.9,
+    "maiorCirculoAbertoNaturalDiametroPx": 48,
+    "clarkEvans": 1.76,
+    "varianciaSobreMedia": 0.17,
+    "cvTamanhoIsoladas": 0.19,
+    "svg": {
+     "terrasen": {
+      "caminhos": 1738,
+      "bytes": 247827,
+      "simbolos": 151
+     },
+     "adarlan": {
+      "caminhos": 2994,
+      "bytes": 644589,
+      "simbolos": 56
+     },
+     "totalCaminhos": 4732,
+     "totalKiB": 871.5,
+     "totalMiB": 0.85,
+     "pctCaminhos": 15.8,
+     "pctBytes": 21.3,
+     "adarlanKiB": 629.5
+    },
+    "colisoes": {
+     "paresPorCaixa": 3,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 3,
+     "glifosComColisaoEfetiva": 0,
+     "tintaForaDoModeloPct": {
+      "juncos": 2.5,
+      "bosques": 0.8,
+      "rasteiras": 0.4,
+      "isoladas": 2.6
+     }
+    },
+    "colisoesContraRelevoDoOutroModo": {
+     "paresPorCaixa": 1,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 1,
+     "glifosComColisaoEfetiva": 0,
+     "tintaForaDoModeloPct": {
+      "juncos": 2.5,
+      "bosques": 0.8,
+      "rasteiras": 0.4,
+      "isoladas": 2.6
+     }
+    }
+   },
+   "alinhamentoRiparioEEcotono": {
+    "alinhamento": {
+     "glifosRiparios": 11,
+     "desvioDaDistanciaAgua": 11.7,
+     "cvVizinhoMaisProximo": 0.45,
+     "fracaoAlinhados": 0,
+     "maiorComponente": {
+      "glifos": 3,
+      "comprimentoPx": 89,
+      "alongamento": 3.3
+     }
+    },
+    "perfilEcotono": [
+     {
+      "pesoDe": 0.12,
+      "pesoAte": 0.2,
+      "areaPx2": 8388,
+      "alvoIsoladas": 0,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.2,
+      "pesoAte": 0.3,
+      "areaPx2": 6336,
+      "alvoIsoladas": 0,
+      "realizadasIsoladas": 0,
+      "alvoBosques": 0,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0,
+      "alvoUnidadesPor10k": 0.01,
+      "realizadasUnidadesPor10k": 0
+     },
+     {
+      "pesoDe": 0.3,
+      "pesoAte": 0.4,
+      "areaPx2": 9756,
+      "alvoIsoladas": 0.12,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.05,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 1.03,
+      "alvoUnidadesPor10k": 0.18,
+      "realizadasUnidadesPor10k": 1.03
+     },
+     {
+      "pesoDe": 0.4,
+      "pesoAte": 0.5,
+      "areaPx2": 4644,
+      "alvoIsoladas": 0.52,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.18,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 2.15,
+      "alvoUnidadesPor10k": 1.51,
+      "realizadasUnidadesPor10k": 2.15
+     },
+     {
+      "pesoDe": 0.5,
+      "pesoAte": 0.6,
+      "areaPx2": 6192,
+      "alvoIsoladas": 1.03,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.26,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 1.61,
+      "alvoUnidadesPor10k": 2.08,
+      "realizadasUnidadesPor10k": 1.61
+     },
+     {
+      "pesoDe": 0.6,
+      "pesoAte": 0.7,
+      "areaPx2": 10512,
+      "alvoIsoladas": 2.08,
+      "realizadasIsoladas": 1,
+      "alvoBosques": 0.5,
+      "realizadosBosques": 0,
+      "copasRealizadasPor10k": 0.95,
+      "alvoUnidadesPor10k": 2.45,
+      "realizadasUnidadesPor10k": 0.95
+     },
+     {
+      "pesoDe": 0.7,
+      "pesoAte": 0.85,
+      "areaPx2": 9324,
+      "alvoIsoladas": 2.4,
+      "realizadasIsoladas": 2,
+      "alvoBosques": 0.57,
+      "realizadosBosques": 1,
+      "copasRealizadasPor10k": 5.36,
+      "alvoUnidadesPor10k": 3.19,
+      "realizadasUnidadesPor10k": 3.22
+     },
+     {
+      "pesoDe": 0.85,
+      "pesoAte": 1.01,
+      "areaPx2": 110556,
+      "alvoIsoladas": 19.85,
+      "realizadasIsoladas": 20,
+      "alvoBosques": 4.43,
+      "realizadosBosques": 5,
+      "copasRealizadasPor10k": 3.44,
+      "alvoUnidadesPor10k": 2.2,
+      "realizadasUnidadesPor10k": 2.26
+     }
+    ]
+   },
+   "solo": {
+    "pegadaPx2": 165708,
+    "restritoPorRegraPct": 22,
+    "restritoSoPeloRelevoPct": 41.1,
+    "cobertoPct": 23.8,
+    "abertoNaturalPct": 13.2,
+    "maiorCirculoAbertoNaturalDiametroPx": 48,
+    "maiorCirculoAbertoComRelevoComoSoloPx": 152,
+    "maiorVazioPorRelevoDiametroPx": 148,
+    "massaDeDensidadeDeslocadaPct": 48.3,
+    "clareiras": 4
+   },
+   "vaziosPorRelevo": {
+    "celulasExcluidas": 1892,
+    "areaPx2": 68112,
+    "pctDaPegada": 41.1
+   }
+  }
+ },
+ "sementes": {
+  "11 (canônica)": {
+   "relevoNaUniao": 1149,
+   "D3o": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 39,
+     "efetivas": 19,
+     "leves": 3,
+     "soCaixa": 17
+    },
+    "alinhamento": {
+     "glifosRiparios": 16,
+     "desvioDaDistanciaAgua": 10.7,
+     "cvVizinhoMaisProximo": 0.43,
+     "fracaoAlinhados": 0.13,
+     "maiorComponente": {
+      "glifos": 4,
+      "comprimentoPx": 77,
+      "alongamento": 3.3
+     }
+    }
+   },
+   "D3": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 40,
+     "efetivas": 20,
+     "leves": 3,
+     "soCaixa": 17
+    },
+    "alinhamento": {
+     "glifosRiparios": 15,
+     "desvioDaDistanciaAgua": 10.7,
+     "cvVizinhoMaisProximo": 0.43,
+     "fracaoAlinhados": 0.07,
+     "maiorComponente": {
+      "glifos": 5,
+      "comprimentoPx": 222,
+      "alongamento": 14.5
+     }
+    }
+   },
+   "D3r": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 9,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 4,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 4
+    },
+    "alinhamento": {
+     "glifosRiparios": 11,
+     "desvioDaDistanciaAgua": 11.7,
+     "cvVizinhoMaisProximo": 0.45,
+     "fracaoAlinhados": 0,
+     "maiorComponente": {
+      "glifos": 3,
+      "comprimentoPx": 89,
+      "alongamento": 3.3
+     }
+    }
+   },
+   "mudancas": {
+    "D3o→D3 ecótono": {
+     "antes": 15,
+     "depois": 13,
+     "iguais": 10,
+     "deslocados": 0,
+     "deslocamentoMedioPx": 0,
+     "adicionados": 3,
+     "deixaramDeSerAceitos": 5
+    },
+    "D3o→D3r ecótono": {
+     "antes": 15,
+     "depois": 12,
+     "iguais": 8,
+     "deslocados": 1,
+     "deslocamentoMedioPx": 5.3,
+     "adicionados": 3,
+     "deixaramDeSerAceitos": 6
+    },
+    "D3→D3r plano inteiro": {
+     "antes": 56,
+     "depois": 56,
+     "iguais": 26,
+     "deslocados": 8,
+     "deslocamentoMedioPx": 22,
+     "adicionados": 22,
+     "deixaramDeSerAceitos": 22
+    }
+   }
+  },
+  "3 (estresse)": {
+   "relevoNaUniao": 1213,
+   "D3o": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 95,
+     "efetivas": 46,
+     "leves": 9,
+     "soCaixa": 40
+    },
+    "alinhamento": {
+     "glifosRiparios": 20,
+     "desvioDaDistanciaAgua": 12.1,
+     "cvVizinhoMaisProximo": 0.36,
+     "fracaoAlinhados": 0.15,
+     "maiorComponente": {
+      "glifos": 7,
+      "comprimentoPx": 203,
+      "alongamento": 3.6
+     }
+    }
+   },
+   "D3": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 95,
+     "efetivas": 46,
+     "leves": 9,
+     "soCaixa": 40
+    },
+    "alinhamento": {
+     "glifosRiparios": 20,
+     "desvioDaDistanciaAgua": 12.1,
+     "cvVizinhoMaisProximo": 0.36,
+     "fracaoAlinhados": 0.15,
+     "maiorComponente": {
+      "glifos": 7,
+      "comprimentoPx": 203,
+      "alongamento": 3.6
+     }
+    }
+   },
+   "D3r": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 9,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 9,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 9
+    },
+    "alinhamento": {
+     "glifosRiparios": 7,
+     "desvioDaDistanciaAgua": 9.1,
+     "cvVizinhoMaisProximo": 1,
+     "fracaoAlinhados": 0,
+     "maiorComponente": {
+      "glifos": 0,
+      "comprimentoPx": 0,
+      "alongamento": 0
+     }
+    }
+   },
+   "mudancas": {
+    "D3o→D3 ecótono": {
+     "antes": 6,
+     "depois": 6,
+     "iguais": 6,
+     "deslocados": 0,
+     "deslocamentoMedioPx": 0,
+     "adicionados": 0,
+     "deixaramDeSerAceitos": 0
+    },
+    "D3o→D3r ecótono": {
+     "antes": 6,
+     "depois": 8,
+     "iguais": 1,
+     "deslocados": 1,
+     "deslocamentoMedioPx": 9.5,
+     "adicionados": 6,
+     "deixaramDeSerAceitos": 4
+    },
+    "D3→D3r plano inteiro": {
+     "antes": 56,
+     "depois": 56,
+     "iguais": 11,
+     "deslocados": 9,
+     "deslocamentoMedioPx": 20.2,
+     "adicionados": 36,
+     "deixaramDeSerAceitos": 36
+    }
+   }
+  },
+  "7 (estresse)": {
+   "relevoNaUniao": 1226,
+   "D3o": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 44,
+     "efetivas": 22,
+     "leves": 5,
+     "soCaixa": 17
+    },
+    "alinhamento": {
+     "glifosRiparios": 18,
+     "desvioDaDistanciaAgua": 11.1,
+     "cvVizinhoMaisProximo": 0.67,
+     "fracaoAlinhados": 0.22,
+     "maiorComponente": {
+      "glifos": 6,
+      "comprimentoPx": 202,
+      "alongamento": 6.1
+     }
+    }
+   },
+   "D3": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 41,
+     "efetivas": 20,
+     "leves": 5,
+     "soCaixa": 16
+    },
+    "alinhamento": {
+     "glifosRiparios": 19,
+     "desvioDaDistanciaAgua": 12.3,
+     "cvVizinhoMaisProximo": 0.69,
+     "fracaoAlinhados": 0.16,
+     "maiorComponente": {
+      "glifos": 7,
+      "comprimentoPx": 203,
+      "alongamento": 3.6
+     }
+    }
+   },
+   "D3r": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 3,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 5,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 5
+    },
+    "alinhamento": {
+     "glifosRiparios": 14,
+     "desvioDaDistanciaAgua": 11.8,
+     "cvVizinhoMaisProximo": 0.49,
+     "fracaoAlinhados": 0,
+     "maiorComponente": {
+      "glifos": 4,
+      "comprimentoPx": 77,
+      "alongamento": 3.3
+     }
+    }
+   },
+   "mudancas": {
+    "D3o→D3 ecótono": {
+     "antes": 7,
+     "depois": 5,
+     "iguais": 5,
+     "deslocados": 0,
+     "deslocamentoMedioPx": 0,
+     "adicionados": 0,
+     "deixaramDeSerAceitos": 2
+    },
+    "D3o→D3r ecótono": {
+     "antes": 7,
+     "depois": 4,
+     "iguais": 4,
+     "deslocados": 0,
+     "deslocamentoMedioPx": 0,
+     "adicionados": 0,
+     "deixaramDeSerAceitos": 3
+    },
+    "D3→D3r plano inteiro": {
+     "antes": 56,
+     "depois": 56,
+     "iguais": 28,
+     "deslocados": 4,
+     "deslocamentoMedioPx": 14.2,
+     "adicionados": 24,
+     "deixaramDeSerAceitos": 24
+    }
+   }
+  },
+  "29 (estresse)": {
+   "relevoNaUniao": 1149,
+   "D3o": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 23,
+     "efetivas": 12,
+     "leves": 4,
+     "soCaixa": 7
+    },
+    "alinhamento": {
+     "glifosRiparios": 16,
+     "desvioDaDistanciaAgua": 12.9,
+     "cvVizinhoMaisProximo": 0.39,
+     "fracaoAlinhados": 0.13,
+     "maiorComponente": {
+      "glifos": 6,
+      "comprimentoPx": 174,
+      "alongamento": 2.9
+     }
+    }
+   },
+   "D3": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 24,
+     "efetivas": 13,
+     "leves": 4,
+     "soCaixa": 7
+    },
+    "alinhamento": {
+     "glifosRiparios": 16,
+     "desvioDaDistanciaAgua": 12.6,
+     "cvVizinhoMaisProximo": 0.4,
+     "fracaoAlinhados": 0.13,
+     "maiorComponente": {
+      "glifos": 6,
+      "comprimentoPx": 174,
+      "alongamento": 2.9
+     }
+    }
+   },
+   "D3r": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 2,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 4,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 4
+    },
+    "alinhamento": {
+     "glifosRiparios": 10,
+     "desvioDaDistanciaAgua": 12.4,
+     "cvVizinhoMaisProximo": 0.58,
+     "fracaoAlinhados": 0.1,
+     "maiorComponente": {
+      "glifos": 4,
+      "comprimentoPx": 106,
+      "alongamento": 4.6
+     }
+    }
+   },
+   "mudancas": {
+    "D3o→D3 ecótono": {
+     "antes": 6,
+     "depois": 7,
+     "iguais": 5,
+     "deslocados": 1,
+     "deslocamentoMedioPx": 5.5,
+     "adicionados": 1,
+     "deixaramDeSerAceitos": 0
+    },
+    "D3o→D3r ecótono": {
+     "antes": 6,
+     "depois": 7,
+     "iguais": 5,
+     "deslocados": 1,
+     "deslocamentoMedioPx": 5.5,
+     "adicionados": 1,
+     "deixaramDeSerAceitos": 0
+    },
+    "D3→D3r plano inteiro": {
+     "antes": 56,
+     "depois": 56,
+     "iguais": 37,
+     "deslocados": 4,
+     "deslocamentoMedioPx": 27.9,
+     "adicionados": 15,
+     "deixaramDeSerAceitos": 15
+    }
+   }
+  },
+  "77 (estresse)": {
+   "relevoNaUniao": 1205,
+   "D3o": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 17,
+     "efetivas": 9,
+     "leves": 2,
+     "soCaixa": 6
+    },
+    "alinhamento": {
+     "glifosRiparios": 11,
+     "desvioDaDistanciaAgua": 11.2,
+     "cvVizinhoMaisProximo": 0.71,
+     "fracaoAlinhados": 0,
+     "maiorComponente": {
+      "glifos": 3,
+      "comprimentoPx": 88,
+      "alongamento": 2.9
+     }
+    }
+   },
+   "D3": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 0,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 19,
+     "efetivas": 8,
+     "leves": 2,
+     "soCaixa": 9
+    },
+    "alinhamento": {
+     "glifosRiparios": 11,
+     "desvioDaDistanciaAgua": 11.2,
+     "cvVizinhoMaisProximo": 0.71,
+     "fracaoAlinhados": 0,
+     "maiorComponente": {
+      "glifos": 3,
+      "comprimentoPx": 88,
+      "alongamento": 2.9
+     }
+    }
+   },
+   "D3r": {
+    "glifos": 56,
+    "metas": {
+     "bosques": "6/6",
+     "isoladas": "26/26",
+     "rasteiras": "14/14",
+     "juncos": "10/10"
+    },
+    "recusasPorRelevo": 5,
+    "colisoesContraORelevoDosDoisModos": {
+     "paresPorCaixa": 1,
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 1
+    },
+    "alinhamento": {
+     "glifosRiparios": 8,
+     "desvioDaDistanciaAgua": 14.8,
+     "cvVizinhoMaisProximo": 0.41,
+     "fracaoAlinhados": 0,
+     "maiorComponente": {
+      "glifos": 4,
+      "comprimentoPx": 77,
+      "alongamento": 3.3
+     }
+    }
+   },
+   "mudancas": {
+    "D3o→D3 ecótono": {
+     "antes": 6,
+     "depois": 7,
+     "iguais": 6,
+     "deslocados": 0,
+     "deslocamentoMedioPx": 0,
+     "adicionados": 1,
+     "deixaramDeSerAceitos": 0
+    },
+    "D3o→D3r ecótono": {
+     "antes": 6,
+     "depois": 9,
+     "iguais": 5,
+     "deslocados": 0,
+     "deslocamentoMedioPx": 0,
+     "adicionados": 4,
+     "deixaramDeSerAceitos": 1
+    },
+    "D3→D3r plano inteiro": {
+     "antes": 56,
+     "depois": 56,
+     "iguais": 36,
+     "deslocados": 4,
+     "deslocamentoMedioPx": 21.7,
+     "adicionados": 16,
+     "deixaramDeSerAceitos": 16
+    }
+   }
+  }
+ },
+ "sensibilidadeDaPolitica": [
+  {
+   "politica": "estrita (folga 2 px, casco inteiro) = a usada na D3r",
+   "igualAoPlanoDaD3r": true,
+   "metas": {
+    "bosques": "6/6",
+    "isoladas": "26/26",
+    "rasteiras": "14/14",
+    "juncos": "10/10"
+   },
+   "solo": {
+    "pegadaPx2": 165708,
+    "restritoPorRegraPct": 22,
+    "restritoSoPeloRelevoPct": 41.1,
+    "cobertoPct": 23.8,
+    "abertoNaturalPct": 13.2,
+    "maiorCirculoAbertoNaturalDiametroPx": 48,
+    "maiorCirculoAbertoComRelevoComoSoloPx": 152,
+    "maiorVazioPorRelevoDiametroPx": 148,
+    "massaDeDensidadeDeslocadaPct": 48.3,
+    "clareiras": 4
+   },
+   "colisoes": {
+    "cor": {
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 1
+    },
+    "sepia": {
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 3
+    }
+   }
+  },
+  {
+   "politica": "folga 2 px, casco a 85%",
+   "igualAoPlanoDaD3r": false,
+   "metas": {
+    "bosques": "6/6",
+    "isoladas": "26/26",
+    "rasteiras": "14/14",
+    "juncos": "10/10"
+   },
+   "solo": {
+    "pegadaPx2": 165708,
+    "restritoPorRegraPct": 22,
+    "restritoSoPeloRelevoPct": 37.9,
+    "cobertoPct": 22.4,
+    "abertoNaturalPct": 17.7,
+    "maiorCirculoAbertoNaturalDiametroPx": 48,
+    "maiorCirculoAbertoComRelevoComoSoloPx": 140,
+    "maiorVazioPorRelevoDiametroPx": 136,
+    "massaDeDensidadeDeslocadaPct": 44.6,
+    "clareiras": 4
+   },
+   "colisoes": {
+    "cor": {
+     "efetivas": 1,
+     "leves": 0,
+     "soCaixa": 4
+    },
+    "sepia": {
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 5
+    }
+   }
+  },
+  {
+   "politica": "folga 2 px, casco a 70%",
+   "igualAoPlanoDaD3r": false,
+   "metas": {
+    "bosques": "6/6",
+    "isoladas": "26/26",
+    "rasteiras": "14/14",
+    "juncos": "10/10"
+   },
+   "solo": {
+    "pegadaPx2": 165708,
+    "restritoPorRegraPct": 22,
+    "restritoSoPeloRelevoPct": 35,
+    "cobertoPct": 23.7,
+    "abertoNaturalPct": 19.3,
+    "maiorCirculoAbertoNaturalDiametroPx": 60,
+    "maiorCirculoAbertoComRelevoComoSoloPx": 140,
+    "maiorVazioPorRelevoDiametroPx": 97,
+    "massaDeDensidadeDeslocadaPct": 40.7,
+    "clareiras": 4
+   },
+   "colisoes": {
+    "cor": {
+     "efetivas": 1,
+     "leves": 0,
+     "soCaixa": 4
+    },
+    "sepia": {
+     "efetivas": 0,
+     "leves": 0,
+     "soCaixa": 6
+    }
+   }
+  },
+  {
+   "politica": "folga 0 px, casco a 70%",
+   "igualAoPlanoDaD3r": false,
+   "metas": {
+    "bosques": "6/6",
+    "isoladas": "26/26",
+    "rasteiras": "14/14",
+    "juncos": "10/10"
+   },
+   "solo": {
+    "pegadaPx2": 165708,
+    "restritoPorRegraPct": 22,
+    "restritoSoPeloRelevoPct": 29.9,
+    "cobertoPct": 24.9,
+    "abertoNaturalPct": 23.2,
+    "maiorCirculoAbertoNaturalDiametroPx": 48,
+    "maiorCirculoAbertoComRelevoComoSoloPx": 145,
+    "maiorVazioPorRelevoDiametroPx": 70,
+    "massaDeDensidadeDeslocadaPct": 34,
+    "clareiras": 4
+   },
+   "colisoes": {
+    "cor": {
+     "efetivas": 0,
+     "leves": 1,
+     "soCaixa": 7
+    },
+    "sepia": {
+     "efetivas": 1,
+     "leves": 0,
+     "soCaixa": 8
+    }
+   }
+  }
+ ],
+ "tempoDasSementesMs": 35432,
+ "recorteDasMontanhasAoSul": {
+  "x": 1380,
+  "y": 560,
+  "w": 440,
+  "h": 340
+ }
+}

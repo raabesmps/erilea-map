@@ -18,17 +18,17 @@ import planejamento from '../../docs/biomas/adarlan/p3/p3-1/planejamento.json'
 
 export const W = 2400
 export const H = 1680
-const CROP = { x: 1480, y: 300, w: 740, h: 760 }
-const FUNDO = '#211912'
-const TEXTO = '#f1e3c4'
-const SUAVE = '#b9a57f'
-const M = 18
-const ORCAMENTO = { caminhos: 30000, bytes: 4 * 1024 * 1024 }
-type Id = 'D1' | 'D2' | 'D3' | 'D3o'
-const URL_DE: Record<Id, string> = { D1: 'd1', D2: 'd2', D3: 'd3', D3o: 'd3o' }
-const NOME: Record<Id | 'off' | 'chao', string> = { D1: 'D1 · planícies abertas', D2: 'D2 · mosaico temperado', D3: 'D3 · corredores fluviais (atenuação refinada)', D3o: 'D3 · atenuação original (comparação)', off: 'Adarlan desligado (mapa padrão)', chao: 'só o chão aprovado (P1, sem símbolos)' }
+export const CROP = { x: 1480, y: 300, w: 740, h: 760 }
+export const FUNDO = '#211912'
+export const TEXTO = '#f1e3c4'
+export const SUAVE = '#b9a57f'
+export const M = 18
+export const ORCAMENTO = { caminhos: 30000, bytes: 4 * 1024 * 1024 }
+export type Id = 'D1' | 'D2' | 'D3' | 'D3o' | 'D3a' | 'D3r'
+const URL_DE: Record<Id, string> = { D1: 'd1', D2: 'd2', D3: 'd3', D3o: 'd3o', D3a: 'd3a', D3r: 'd3r' }
+export const NOME: Record<Id | 'off' | 'chao', string> = { D3a: 'D3a · deriva do corredor + relevo', D3r: 'D3r · deriva + clareiras + relevo', D1: 'D1 · planícies abertas', D2: 'D2 · mosaico temperado', D3: 'D3 · corredores fluviais (atenuação refinada)', D3o: 'D3 · atenuação original (comparação)', off: 'Adarlan desligado (mapa padrão)', chao: 'só o chão aprovado (P1, sem símbolos)' }
 
-interface Render {
+export interface Render {
   modo: ModoDesenho
   cv: HTMLCanvasElement
   planos: PlanoDeBioma[]
@@ -42,7 +42,7 @@ interface Render {
 const enc = new TextEncoder()
 
 /** Counts the SVG paths of a symbol exactly as the vector layer would write them. */
-function custoDe(planos: PlanoDeBioma[], modo: ModoDesenho) {
+export function custoDe(planos: PlanoDeBioma[], modo: ModoDesenho) {
   const porBioma: Render['porBioma'] = {}
   for (const p of planos) {
     if (!p.ativo.bioma.vetorial(p.ativo.config)) continue
@@ -60,7 +60,7 @@ function custoDe(planos: PlanoDeBioma[], modo: ModoDesenho) {
   return porBioma
 }
 
-function render(modo: ModoDesenho, quem: Id | 'off' | 'chao'): Render {
+export function render(modo: ModoDesenho, quem: Id | 'off' | 'chao'): Render {
   const solo = modo === 'cor' ? 'A2' : 'A3'
   const adarlan = quem === 'off' ? undefined : quem === 'chao' ? solo : solo + URL_DE[quem]
   const ativos = ativosDoEstado({ terrasen: 'AB', adarlan }, { vetor: true })
@@ -77,7 +77,7 @@ function render(modo: ModoDesenho, quem: Id | 'off' | 'chao'): Render {
   return { modo, cv, planos, padrao, partes, porBioma: custoDe(planos, modo), dist: (ad?.plano as unknown as { distribuicao?: PlanoDistribuicao } | undefined)?.distribuicao }
 }
 
-async function svgParaCanvas(svg: string, w: number, h: number): Promise<HTMLCanvasElement> {
+export async function svgParaCanvas(svg: string, w: number, h: number): Promise<HTMLCanvasElement> {
   const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }))
   const img = new Image()
   img.src = url
@@ -91,7 +91,7 @@ async function svgParaCanvas(svg: string, w: number, h: number): Promise<HTMLCan
 }
 
 /** The map window `crop` at scale `z`: ground raster + the vector symbols, as the app composes them. */
-async function pintar(r: Render, crop: { x: number; y: number; w: number; h: number }, z: number): Promise<HTMLCanvasElement> {
+export async function pintar(r: Render, crop: { x: number; y: number; w: number; h: number }, z: number): Promise<HTMLCanvasElement> {
   const w = Math.round(crop.w * z)
   const h = Math.round(crop.h * z)
   const out = document.createElement('canvas')
@@ -106,7 +106,7 @@ async function pintar(r: Render, crop: { x: number; y: number; w: number; h: num
   return out
 }
 
-function folha(titulo: string, sub: string, w: number, h: number) {
+export function folha(titulo: string, sub: string, w: number, h: number) {
   const cv = document.createElement('canvas')
   cv.width = w
   cv.height = h
@@ -121,20 +121,20 @@ function folha(titulo: string, sub: string, w: number, h: number) {
   c.fillText(sub, M, 60)
   return { cv, c }
 }
-const legenda = (c: CanvasRenderingContext2D, t: string, x: number, y: number, cor = TEXTO, tam = 16) => {
+export const legenda = (c: CanvasRenderingContext2D, t: string, x: number, y: number, cor = TEXTO, tam = 16) => {
   c.fillStyle = cor
   c.font = `${tam}px sans-serif`
   c.fillText(t, x, y)
 }
-const jpg = (cv: HTMLCanvasElement) => cv.toDataURL('image/jpeg', 0.9)
-const r1 = (v: number) => Math.round(v * 10) / 10
-const r2 = (v: number) => Math.round(v * 100) / 100
+export const jpg = (cv: HTMLCanvasElement) => cv.toDataURL('image/jpeg', 0.9)
+export const r1 = (v: number) => Math.round(v * 10) / 10
+export const r2 = (v: number) => Math.round(v * 100) / 100
 
 // ---- geometry of the symbols (visual extents, not just centres) --------------------------------------------------------------------
-type Caixa = { x0: number; y0: number; x1: number; y1: number }
+export type Caixa = { x0: number; y0: number; x1: number; y1: number }
 
 /** Bounding box of everything a refined glyph draws (every coordinate of its recorded paths; control points included, so slightly generous). */
-function caixaDoGlifo(g: GlifoDistribuido, estilo: string, modo: ModoDesenho): Caixa {
+export function caixaDoGlifo(g: GlifoDistribuido, estilo: string, modo: ModoDesenho): Caixa {
   const gr = new GravadorSvg()
   desenharGlifo(gr as unknown as CanvasRenderingContext2D, g, estilo, modo)
   let x0 = Infinity
@@ -155,13 +155,13 @@ function caixaDoGlifo(g: GlifoDistribuido, estilo: string, modo: ModoDesenho): C
 }
 
 /** Visual extent of a DEFAULT relief symbol: a mountain is the triangle (±s wide, 1.35 s tall); a hill arc spans ±0.95 s and rises s above its base. */
-function caixaDoRelevo(s: SimboloPadrao): Caixa {
+export function caixaDoRelevo(s: SimboloPadrao): Caixa {
   if (s.tipo === 'montanha') return { x0: s.x - s.tam, y0: s.y - s.tam * 1.35, x1: s.x + s.tam, y1: s.y }
   return { x0: s.x - s.tam * 0.95, y0: s.y - s.tam, x1: s.x + s.tam * 0.95, y1: s.y - s.tam * 0.31 }
 }
-const intersecao = (a: Caixa, b: Caixa) => Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)) * Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0))
-const area = (a: Caixa) => (a.x1 - a.x0) * (a.y1 - a.y0)
-const contem = (a: Caixa, x: number, y: number) => x >= a.x0 && x <= a.x1 && y >= a.y0 && y <= a.y1
+export const intersecao = (a: Caixa, b: Caixa) => Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)) * Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0))
+export const area = (a: Caixa) => (a.x1 - a.x0) * (a.y1 - a.y0)
+export const contem = (a: Caixa, x: number, y: number) => x >= a.x0 && x <= a.x1 && y >= a.y0 && y <= a.y1
 
 // ---- metrics ----------------------------------------------------------------------------------------------------------------------
 interface Unidade {
@@ -172,7 +172,7 @@ interface Unidade {
   copas: { x: number; y: number; r: number }[]
 }
 
-function unidadesDe(d: PlanoDistribuicao) {
+export function unidadesDe(d: PlanoDistribuicao) {
   const arvores: Unidade[] = []
   let efetivas = 0
   for (const g of d.glifos) {
@@ -188,7 +188,7 @@ function unidadesDe(d: PlanoDistribuicao) {
   return { arvores, efetivas }
 }
 
-function metricas(r: Render) {
+export function metricas(r: Render) {
   const d = r.dist!
   const { arvores, efetivas } = unidadesDe(d)
   const c = d.campos

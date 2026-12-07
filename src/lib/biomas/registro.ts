@@ -65,6 +65,8 @@ export interface OpcoesBiomas {
   aoPlanejar?: (planos: PlanoDeBioma[]) => void
   /** Observes the map's DEFAULT symbols (before any replacement) of the mode being drawn: diagnostics only, it cannot change anything. */
   aoPlanejarPadrao?: (itens: SimboloPadrao[], modo: ModoDesenho) => void
+  /** Lazy observation of the default relief of both modes; `renderTerrain` supplies it, a biome calls it only when its plan needs it. */
+  relevoPadrao?: EntradaBioma['relevoPadrao']
 }
 
 /** A default symbol as the diagnostics see it: position, type and size parameter. */
@@ -124,6 +126,8 @@ export interface EntradaPlanejamento {
   zonas: EntradaBioma['zonas']
   /** Occupation to start from (a new one by default). */
   ocupacao?: Ocupacao
+  /** Lazy observation of the default relief of both modes (see `EntradaBioma.relevoPadrao`). */
+  relevoPadrao?: EntradaBioma['relevoPadrao']
 }
 
 export interface PlanoDeBioma {
@@ -145,7 +149,7 @@ export function planejarBiomas(ativos: readonly BiomaAtivo[], e: EntradaPlanejam
   const planos: PlanoDeBioma[] = []
   for (const ativo of emOrdemDeRegistro(ativos, registro)) {
     const peso = criarPeso(e.field, e.zonas, ativo.bioma.zonas)
-    const plano = ativo.bioma.planejar({ W: e.W, H: e.H, at: e.at, noise: e.noise, obst: e.obst, field: e.field, zonas: e.zonas, peso, ocupacao }, ativo.config) as PlanoBioma
+    const plano = ativo.bioma.planejar({ W: e.W, H: e.H, at: e.at, noise: e.noise, obst: e.obst, field: e.field, zonas: e.zonas, peso, ocupacao, relevoPadrao: e.relevoPadrao }, ativo.config) as PlanoBioma
     planos.push({ ativo, plano, peso })
   }
   return { planos, ocupacao }

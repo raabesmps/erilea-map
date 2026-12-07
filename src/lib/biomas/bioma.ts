@@ -27,6 +27,19 @@ export interface EntradaBioma {
   peso: (x: number, y: number) => number
   /** Occupation grid shared by all biomes: an earlier biome's symbols are obstacles for the later ones. */
   ocupacao: Ocupacao
+  /**
+   * The map's DEFAULT relief symbols (mountains, hill arcs) of BOTH modes, merged; `excluirBioma` is the biome asking, so the
+   * observation is made without it. Optional and lazy (it can cost a partial render): only a plan that needs it calls it.
+   */
+  relevoPadrao?: (excluirBioma: string) => readonly SimboloRelevo[]
+}
+
+/** A default relief symbol as the planners see it (the same position, type and size parameter the painters use). */
+export interface SimboloRelevo {
+  x: number
+  y: number
+  tipo: string
+  tam: number
 }
 
 export interface PlanoBioma {
