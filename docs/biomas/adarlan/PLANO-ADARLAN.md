@@ -13,6 +13,8 @@ Legenda: **[MAPA]** visto no impresso · **[CÂNONE]** dos livros (a conferir) �
 
 **Situação do P3 (2026-12-06):** a distribuição procedural dos glifos foi planejada, composta e refinada (P3.1 a P3.3) e consolidada no P3.4. Escolha artística: **D3r**, sujeita à aprovação da usuária; Adarlan continua **desligado por padrão**, sem demo e sem merge. Decisões, impressões digitais congeladas, medidas de solo livre, custo da política estrita e checklist de encerramento (com R-1 e R-3 abertas): [P3-4-CONSOLIDACAO-E-ENCERRAMENTO.md](p3/p3-4/P3-4-CONSOLIDACAO-E-ENCERRAMENTO.md).
 
+**Situação do P4 (2026-12-07):** integração vetorial da D3r pela camada genérica, verificada (equivalência raster × SVG, alinhamento, ordem global, sem duplicação, ativação independente) e medida sem otimização; Adarlan segue desligado por padrão, sem demo e sem merge; R-1 e R-3 abertas. Relatório e pranchas: [P4-INTEGRACAO-VETORIAL.md](p4/P4-INTEGRACAO-VETORIAL.md).
+
 ## Direção preliminar (revisão de 2026-11-25)
 
 Direção inicial aprovada para orientar o trabalho, **sem substituir a avaliação visual**:

@@ -1,0 +1,288 @@
+{
+ "gerado": "2026-12-07T17:32:44.281Z",
+ "escalas": {
+  "cor|continental": {
+   "arquivo": "p4-cor-continental.jpg",
+   "escala": 0.4,
+   "pixelsDaTela": 972800,
+   "diferentes": 20538,
+   "pctDiferentes": 2.11,
+   "diferencaForte": 138,
+   "pctForte": 0.01
+  },
+  "cor|nativa": {
+   "arquivo": "p4-cor-nativa.jpg",
+   "escala": 1,
+   "pixelsDaTela": 972800,
+   "diferentes": 139447,
+   "pctDiferentes": 14.33,
+   "diferencaForte": 118,
+   "pctForte": 0.01
+  },
+  "cor|maximo": {
+   "arquivo": "p4-cor-maximo.jpg",
+   "escala": 2.8,
+   "pixelsDaTela": 972800,
+   "diferentes": 200790,
+   "pctDiferentes": 20.64,
+   "diferencaForte": 3231,
+   "pctForte": 0.33
+  },
+  "sepia|continental": {
+   "arquivo": "p4-sepia-continental.jpg",
+   "escala": 0.4,
+   "pixelsDaTela": 972800,
+   "diferentes": 18740,
+   "pctDiferentes": 1.93,
+   "diferencaForte": 186,
+   "pctForte": 0.02
+  },
+  "sepia|nativa": {
+   "arquivo": "p4-sepia-nativa.jpg",
+   "escala": 1,
+   "pixelsDaTela": 972800,
+   "diferentes": 128011,
+   "pctDiferentes": 13.16,
+   "diferencaForte": 556,
+   "pctForte": 0.06
+  },
+  "sepia|maximo": {
+   "arquivo": "p4-sepia-maximo.jpg",
+   "escala": 2.8,
+   "pixelsDaTela": 972800,
+   "diferentes": 176912,
+   "pctDiferentes": 18.19,
+   "diferencaForte": 9198,
+   "pctForte": 0.95
+  }
+ },
+ "estaticas": {
+  "cor": {
+   "terrasen": {
+    "simbolos": 151,
+    "caminhos": 2020,
+    "elementos": 2171,
+    "bytes": 264605,
+    "bytesGzip": 22894,
+    "porBioma": {
+     "terrasen": {
+      "simbolos": 151,
+      "caminhos": 2020,
+      "bytes": 264500
+     }
+    },
+    "msRenderComPlano": 5961,
+    "msConstruirSvg": 8.6
+   },
+   "adarlan": {
+    "simbolos": 56,
+    "caminhos": 2572,
+    "elementos": 2628,
+    "bytes": 601121,
+    "bytesGzip": 86036,
+    "porBioma": {
+     "adarlan": {
+      "simbolos": 56,
+      "caminhos": 2572,
+      "bytes": 601016
+     }
+    },
+    "msRenderComPlano": 5666,
+    "msConstruirSvg": 24.7
+   },
+   "terrasen+adarlan": {
+    "simbolos": 207,
+    "caminhos": 4592,
+    "elementos": 4799,
+    "bytes": 865687,
+    "bytesGzip": 108836,
+    "porBioma": {
+     "terrasen": {
+      "simbolos": 151,
+      "caminhos": 2020,
+      "bytes": 264500
+     },
+     "adarlan": {
+      "simbolos": 56,
+      "caminhos": 2572,
+      "bytes": 601082
+     }
+    },
+    "msRenderComPlano": 6879,
+    "msConstruirSvg": 20
+   },
+   "msRenderTudoNoRaster": 3710,
+   "msRenderSoTerrasenRaster": 3191
+  },
+  "sepia": {
+   "terrasen": {
+    "simbolos": 151,
+    "caminhos": 1738,
+    "elementos": 1889,
+    "bytes": 309903,
+    "bytesGzip": 64541,
+    "porBioma": {
+     "terrasen": {
+      "simbolos": 151,
+      "caminhos": 1738,
+      "bytes": 263359
+     }
+    },
+    "msRenderComPlano": 2769,
+    "msConstruirSvg": 9.6
+   },
+   "adarlan": {
+    "simbolos": 56,
+    "caminhos": 2994,
+    "elementos": 3050,
+    "bytes": 710820,
+    "bytesGzip": 134189,
+    "porBioma": {
+     "adarlan": {
+      "simbolos": 56,
+      "caminhos": 2994,
+      "bytes": 664276
+     }
+    },
+    "msRenderComPlano": 2917,
+    "msConstruirSvg": 21
+   },
+   "terrasen+adarlan": {
+    "simbolos": 207,
+    "caminhos": 4732,
+    "elementos": 4939,
+    "bytes": 974245,
+    "bytesGzip": 162946,
+    "porBioma": {
+     "terrasen": {
+      "simbolos": 151,
+      "caminhos": 1738,
+      "bytes": 263359
+     },
+     "adarlan": {
+      "simbolos": 56,
+      "caminhos": 2994,
+      "bytes": 664342
+     }
+    },
+    "msRenderComPlano": 2751,
+    "msConstruirSvg": 26.6
+   },
+   "msRenderTudoNoRaster": 2867,
+   "msRenderSoTerrasenRaster": 2803
+  }
+ },
+ "tempos": {
+  "cor": {
+   "tudo no raster (?vetor=0)": {
+    "msCargaAteVisivel": 13063,
+    "amostras": [
+     15169,
+     12758,
+     13063
+    ]
+   },
+   "Terrasen vetorial": {
+    "msCargaAteVisivel": 4610,
+    "amostras": [
+     5235,
+     4610,
+     4544
+    ]
+   },
+   "Adarlan vetorial": {
+    "msCargaAteVisivel": 12160,
+    "amostras": [
+     12160,
+     12510,
+     11717
+    ]
+   },
+   "Terrasen + Adarlan vetoriais": {
+    "msCargaAteVisivel": 14851,
+    "amostras": [
+     14851,
+     13672,
+     23769
+    ]
+   }
+  },
+  "sepia": {
+   "tudo no raster (?vetor=0)": {
+    "msCargaAteVisivel": 13218,
+    "amostras": [
+     24009,
+     12703,
+     13218
+    ]
+   },
+   "Terrasen vetorial": {
+    "msCargaAteVisivel": 4246,
+    "amostras": [
+     3815,
+     4246,
+     4405
+    ]
+   },
+   "Adarlan vetorial": {
+    "msCargaAteVisivel": 14086,
+    "amostras": [
+     12831,
+     14086,
+     16298
+    ]
+   },
+   "Terrasen + Adarlan vetoriais": {
+    "msCargaAteVisivel": 20095,
+    "amostras": [
+     28095,
+     19521,
+     20095
+    ]
+   }
+  },
+  "alternancia": {
+   "primeiraParaSepia": 4427,
+   "voltaParaCor": 277,
+   "segundaParaSepia": 283,
+   "outraVoltaParaCor": 223
+  }
+ },
+ "quadros": {
+  "vetor": {
+   "quadros": 349,
+   "medianaMs": 16.7,
+   "p95Ms": 17.4,
+   "maxMs": 166.7,
+   "acima50ms": 9
+  },
+  "raster": {
+   "quadros": 399,
+   "medianaMs": 16.7,
+   "p95Ms": 16.9,
+   "maxMs": 150.3,
+   "acima50ms": 1
+  },
+  "so-terrasen-vetor": {
+   "quadros": 400,
+   "medianaMs": 16.7,
+   "p95Ms": 16.9,
+   "maxMs": 43,
+   "acima50ms": 0
+  },
+  "so-adarlan-vetor": {
+   "quadros": 405,
+   "medianaMs": 16.7,
+   "p95Ms": 17,
+   "maxMs": 34.6,
+   "acima50ms": 0
+  },
+  "so-terrasen-raster": {
+   "quadros": 403,
+   "medianaMs": 16.7,
+   "p95Ms": 16.9,
+   "maxMs": 21.1,
+   "acima50ms": 0
+  }
+ }
+}

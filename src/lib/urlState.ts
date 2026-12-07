@@ -49,8 +49,10 @@ export function useUrlState(router: Router) {
       if (store.hidro !== 'alta') query.hidro = store.hidro
       if (store.terrasen) query.terrasen = store.terrasen
       if (store.adarlan) query.adarlan = store.adarlan
-      if (store.terrasen && !store.vetor) query.vetor = '0'
-      if (store.terrasen && store.vetor && store.papel !== 1) query.papel = String(store.papel)
+      // vector options belong to every refined biome (Terrasen, Adarlan), not to Terrasen alone
+      const algumBioma = !!(store.terrasen || store.adarlan)
+      if (algumBioma && !store.vetor) query.vetor = '0'
+      if (algumBioma && store.vetor && store.papel !== 1) query.papel = String(store.papel)
       router.replace({ query })
     },
     { immediate: true },
