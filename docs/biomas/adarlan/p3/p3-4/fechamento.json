@@ -1,0 +1,170 @@
+{
+ "impressaoDaD3rNaSemente11": {
+  "cor": "7f407158",
+  "sepia": "7f407158",
+  "congelada": "7f407158",
+  "glifos": 56
+ },
+ "tresMedidasDeSoloLivre": {
+  "D3": {
+   "cor": {
+    "pegadaPx2": 165708,
+    "indisponivelParaVegetacaoPct": 22.1,
+    "indisponivelPorRegraPct": 22.1,
+    "indisponivelSoPeloRelevoPct": 0,
+    "abertoNaturalSegundoOPlanejadorPct": 43.6,
+    "visualmenteAbertaPct": 80.8,
+    "comTintaDeGlifoPct": 14.8,
+    "soComTintaDeRelevoPct": 4.4,
+    "maiorCirculoVisualmenteAbertoDiametroPx": 97,
+    "indisponivelMasVisualmenteAbertoPct": 85.7
+   },
+   "sepia": {
+    "pegadaPx2": 165708,
+    "indisponivelParaVegetacaoPct": 22.1,
+    "indisponivelPorRegraPct": 22.1,
+    "indisponivelSoPeloRelevoPct": 0,
+    "abertoNaturalSegundoOPlanejadorPct": 43.6,
+    "visualmenteAbertaPct": 73.7,
+    "comTintaDeGlifoPct": 14.7,
+    "soComTintaDeRelevoPct": 11.6,
+    "maiorCirculoVisualmenteAbertoDiametroPx": 101,
+    "indisponivelMasVisualmenteAbertoPct": 84.9
+   }
+  },
+  "D3a": {
+   "cor": {
+    "pegadaPx2": 165708,
+    "indisponivelParaVegetacaoPct": 62.6,
+    "indisponivelPorRegraPct": 22,
+    "indisponivelSoPeloRelevoPct": 41.1,
+    "abertoNaturalSegundoOPlanejadorPct": 12.3,
+    "visualmenteAbertaPct": 80.2,
+    "comTintaDeGlifoPct": 14.4,
+    "soComTintaDeRelevoPct": 5.4,
+    "maiorCirculoVisualmenteAbertoDiametroPx": 108,
+    "indisponivelMasVisualmenteAbertoPct": 83.4
+   },
+   "sepia": {
+    "pegadaPx2": 165708,
+    "indisponivelParaVegetacaoPct": 62.6,
+    "indisponivelPorRegraPct": 22,
+    "indisponivelSoPeloRelevoPct": 41.1,
+    "abertoNaturalSegundoOPlanejadorPct": 12.3,
+    "visualmenteAbertaPct": 72.6,
+    "comTintaDeGlifoPct": 14.3,
+    "soComTintaDeRelevoPct": 13.1,
+    "maiorCirculoVisualmenteAbertoDiametroPx": 99,
+    "indisponivelMasVisualmenteAbertoPct": 71.2
+   }
+  },
+  "D3r": {
+   "cor": {
+    "pegadaPx2": 165708,
+    "indisponivelParaVegetacaoPct": 62.6,
+    "indisponivelPorRegraPct": 22,
+    "indisponivelSoPeloRelevoPct": 41.1,
+    "abertoNaturalSegundoOPlanejadorPct": 13.2,
+    "visualmenteAbertaPct": 80.3,
+    "comTintaDeGlifoPct": 14.2,
+    "soComTintaDeRelevoPct": 5.4,
+    "maiorCirculoVisualmenteAbertoDiametroPx": 108,
+    "indisponivelMasVisualmenteAbertoPct": 82.9
+   },
+   "sepia": {
+    "pegadaPx2": 165708,
+    "indisponivelParaVegetacaoPct": 62.6,
+    "indisponivelPorRegraPct": 22,
+    "indisponivelSoPeloRelevoPct": 41.1,
+    "abertoNaturalSegundoOPlanejadorPct": 13.2,
+    "visualmenteAbertaPct": 72.7,
+    "comTintaDeGlifoPct": 14.2,
+    "soComTintaDeRelevoPct": 13.1,
+    "maiorCirculoVisualmenteAbertoDiametroPx": 99,
+    "indisponivelMasVisualmenteAbertoPct": 70.7
+   }
+  }
+ },
+ "sementes": {
+  "11 (canônica)": {
+   "impressao": "7f407158",
+   "deterministico": true,
+   "relevoObservadoIgualNasDuasVezes": true,
+   "deficitTotal": 0,
+   "colisoesEfetivasContraAUniaoDosModos": 0,
+   "leves": 0,
+   "soCaixa": 4,
+   "glifos": 56
+  },
+  "3 (estresse)": {
+   "impressao": "24bd72ed",
+   "deterministico": true,
+   "relevoObservadoIgualNasDuasVezes": true,
+   "deficitTotal": 0,
+   "colisoesEfetivasContraAUniaoDosModos": 0,
+   "leves": 0,
+   "soCaixa": 9,
+   "glifos": 56
+  },
+  "7 (estresse)": {
+   "impressao": "73267db0",
+   "deterministico": true,
+   "relevoObservadoIgualNasDuasVezes": true,
+   "deficitTotal": 0,
+   "colisoesEfetivasContraAUniaoDosModos": 0,
+   "leves": 0,
+   "soCaixa": 5,
+   "glifos": 56
+  },
+  "29 (estresse)": {
+   "impressao": "7c431135",
+   "deterministico": true,
+   "relevoObservadoIgualNasDuasVezes": true,
+   "deficitTotal": 0,
+   "colisoesEfetivasContraAUniaoDosModos": 0,
+   "leves": 0,
+   "soCaixa": 4,
+   "glifos": 56
+  },
+  "77 (estresse)": {
+   "impressao": "bb1d7bbb",
+   "deterministico": true,
+   "relevoObservadoIgualNasDuasVezes": true,
+   "deficitTotal": 0,
+   "colisoesEfetivasContraAUniaoDosModos": 0,
+   "leves": 0,
+   "soCaixa": 1,
+   "glifos": 56
+  }
+ },
+ "impressaoDaD3rCoincideComACongelada": true,
+ "fluxoAleatorioIntacto": {
+  "imagemSoComTerrasen": {
+   "antes": {
+    "cor": "d52b7e76",
+    "sepia": "bf7cc67c"
+   },
+   "depoisDeObservarECachear": {
+    "cor": "d52b7e76",
+    "sepia": "bf7cc67c"
+   },
+   "depoisDeLimparOCache": {
+    "cor": "d52b7e76",
+    "sepia": "bf7cc67c"
+   }
+  },
+  "imagensIguais": true,
+  "simbolosPadraoIguaisComEmSemD3r": {
+   "cor": true,
+   "sepia": true
+  },
+  "planoDeTerrasenIgualComEmSemD3r": {
+   "cor": true,
+   "sepia": true
+  },
+  "simbolosPadraoObservados": {
+   "cor": 1192,
+   "sepia": 1300
+  }
+ }
+}

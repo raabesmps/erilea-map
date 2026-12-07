@@ -34,6 +34,9 @@ const SONDAGENS = new Map<string, readonly SimboloRelevo[]>()
  * nothing is drawn and the real render's random stream is untouched. `excluirBioma` is left out of the observation (a biome asking
  * for it must not trigger its own plan again).
  */
+/** Test/diagnostic hook: forgets the cached observations (the next request observes again). */
+export const limparSondagensDeRelevo = () => SONDAGENS.clear()
+
 export function relevoDeAmbosOsModos(W: number, H: number, seed: number, geo: GeoId, nivel: NivelHidro, biomas: OpcoesBiomas, excluirBioma: string): readonly SimboloRelevo[] {
   const ativos = biomas.ativos.filter((a) => a.bioma.id !== excluirBioma)
   const chave = `${W}x${H}|${seed}|${geo}|${nivel}|${assinaturaDosAtivos(ativos)}`

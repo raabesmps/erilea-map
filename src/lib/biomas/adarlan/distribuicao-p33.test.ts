@@ -68,6 +68,33 @@ describe('P3.3 controles históricos intactos', () => {
   }
 })
 
+describe('P3.4 impressão digital congelada (semente 11, relevo dos dois modos observado)', () => {
+  it('a observação do relevo tem 1.149 símbolos (485 do colorido + 664 do sépia, sem coincidência)', () => {
+    expect(RELEVO).toHaveLength(1149)
+  })
+
+  it('D3r (distribuição final, sujeita à usuária) e D3a (controle comparativo) geram exatamente o plano aprovado', () => {
+    expect(assinatura(distDe(planejar('A2d3r')))).toBe('7f407158')
+    limparCacheDeDistribuicao()
+    expect(assinatura(distDe(planejar('A2d3a')))).toBe('6e84da74')
+    limparCacheDeDistribuicao()
+    // the sepia ground does not change the plan, and neither does asking twice
+    expect(assinatura(distDe(planejar('A3d3r')))).toBe('7f407158')
+    expect(assinatura(distDe(planejar('A3d3r')))).toBe('7f407158')
+  })
+
+  it('D3r: 56 glifos, nenhuma meta com déficit, política estrita e zero colinas', () => {
+    const d = distDe(planejar('A2d3r'))
+    expect(d.glifos).toHaveLength(56)
+    for (const camada of ['bosques', 'isoladas', 'rasteiras', 'juncos'] as const) {
+      expect(d.relatorio[camada].deficit).toBe(0)
+      expect(d.relatorio[camada].colocados).toBe(ALVOS.D3r[camada])
+    }
+    expect(d.relatorio.colinas.colocados).toBe(0)
+    expect(FOLGA_RELEVO).toBe(2)
+  })
+})
+
 describe('P3.3 D3a / D3r: relevo preservado nos dois modos', () => {
   for (const url of ['A2d3a', 'A2d3r']) {
     const id = url.slice(2).toUpperCase().replace('D3A', 'D3a').replace('D3R', 'D3r')

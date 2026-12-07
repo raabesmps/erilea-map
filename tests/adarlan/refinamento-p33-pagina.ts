@@ -23,10 +23,10 @@ import { CROP, FUNDO, H, M, NOME, SUAVE, TEXTO, W, caixaDoGlifo, caixaDoRelevo, 
 
 const ROTULO: Record<string, string> = { D3o: 'D3 · atenuação original (controle)', D3: 'D3 · atenuação refinada (P3.2, controle)', D3a: 'D3a · deriva do corredor + relevo', D3r: 'D3r · D3a + clareiras (candidata)' }
 const COR_ID: Record<string, string> = { D3o: '#e8a33d', D3: '#8fd3b0', D3a: '#8ab4ff', D3r: '#f28ac5' }
-const ESTRESSE = [3, 7, 29, 77]
+export const ESTRESSE = [3, 7, 29, 77]
 const CROP_N = { x: 1500, y: 200, w: 640, h: 360 }
 const CROP_R = { x: 1480, y: 720, w: 560, h: 300 }
-const SEMENTE_CANONICA = 11
+export const SEMENTE_CANONICA = 11
 
 // ---- ink-level geometry (what is really drawn, not bounding boxes) ----------------------------------------------------------------
 const N_TINTA = 160
@@ -62,7 +62,7 @@ function dentroDoCasco(px: number, py: number, h: readonly (readonly [number, nu
   return true
 }
 
-function desenharRelevo(c: CanvasRenderingContext2D, s: SimboloRelevo) {
+export function desenharRelevo(c: CanvasRenderingContext2D, s: SimboloRelevo) {
   c.fillStyle = '#000'
   c.strokeStyle = '#000'
   if (s.tipo === 'montanha') {
@@ -93,7 +93,7 @@ export interface ParColisao {
 }
 
 /** Collisions between the new glyphs and a list of preserved relief symbols: bounding boxes (conservative) × real ink. */
-function colisoes(glifos: GlifoDistribuido[], relevo: readonly SimboloRelevo[], modo: ModoDesenho) {
+export function colisoes(glifos: GlifoDistribuido[], relevo: readonly SimboloRelevo[], modo: ModoDesenho) {
   const pares: ParColisao[] = []
   const afetados = new Set<GlifoDistribuido>()
   const foraDoModelo: Record<string, { tinta: number; fora: number }> = {}
@@ -135,7 +135,7 @@ function colisoes(glifos: GlifoDistribuido[], relevo: readonly SimboloRelevo[], 
 }
 
 // ---- riparian alignment ---------------------------------------------------------------------------------------------------------------
-function alinhamento(d: PlanoDistribuicao) {
+export function alinhamento(d: PlanoDistribuicao) {
   const j = d.campos.janela
   const aguaEm = (x: number, y: number) => {
     const i = Math.floor((x - j.x0) / j.passo)
@@ -189,7 +189,7 @@ function alinhamento(d: PlanoDistribuicao) {
 }
 
 // ---- free ground: natural openness × emptiness caused by mandatory restrictions ---------------------------------------------------------
-function solo(d: PlanoDistribuicao, controle: PlanoDistribuicao) {
+export function solo(d: PlanoDistribuicao, controle: PlanoDistribuicao) {
   const c = d.campos
   const j = c.janela
   const n = j.nx * j.ny
@@ -315,7 +315,7 @@ function comparar(velho: PlanoDistribuicao, novo: PlanoDistribuicao, faixa?: (g:
 }
 
 // ---- stress seeds: plan only, over the seed's own terrain ---------------------------------------------------------------------------------
-function planejarSemente(seed: number, quem: Id): { dist: PlanoDistribuicao; relevo: readonly SimboloRelevo[] } {
+export function planejarSemente(seed: number, quem: Id): { dist: PlanoDistribuicao; relevo: readonly SimboloRelevo[] } {
   const { elevacao, ruido } = criarGeografia(mulberry32(seed), MAP_W, MAP_H, 'v3')
   const at = (x: number, y: number) => elevacao(Math.min(MAP_W - 1, Math.max(0, x)), Math.min(MAP_H - 1, Math.max(0, y)))
   const hidro = hidroAtiva('alta')
@@ -331,7 +331,7 @@ function planejarSemente(seed: number, quem: Id): { dist: PlanoDistribuicao; rel
 }
 
 /** Plans a proposal directly (no registry), with an explicit relief policy: used for the sensitivity of the avoidance. */
-function planejarComPolitica(seed: number, id: IdDistribuicao, politica: PoliticaDeRelevo): PlanoDistribuicao {
+export function planejarComPolitica(seed: number, id: IdDistribuicao, politica: PoliticaDeRelevo): PlanoDistribuicao {
   const { elevacao, ruido } = criarGeografia(mulberry32(seed), MAP_W, MAP_H, 'v3')
   const at = (x: number, y: number) => elevacao(Math.min(MAP_W - 1, Math.max(0, x)), Math.min(MAP_H - 1, Math.max(0, y)))
   const hidro = hidroAtiva('alta')

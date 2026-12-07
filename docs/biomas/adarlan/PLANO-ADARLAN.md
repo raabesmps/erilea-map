@@ -11,6 +11,8 @@ A consolidação técnica que precisa vir **antes** (planejador genérico, envel
 
 Legenda: **[MAPA]** visto no impresso · **[CÂNONE]** dos livros (a conferir) · **[ARTE]** interpretação artística · **[MEDIDO]** número obtido nesta análise (estado atual, `v1.0.0`).
 
+**Situação do P3 (2026-12-06):** a distribuição procedural dos glifos foi planejada, composta e refinada (P3.1 a P3.3) e consolidada no P3.4. Escolha artística: **D3r**, sujeita à aprovação da usuária; Adarlan continua **desligado por padrão**, sem demo e sem merge. Decisões, impressões digitais congeladas, medidas de solo livre, custo da política estrita e checklist de encerramento (com R-1 e R-3 abertas): [P3-4-CONSOLIDACAO-E-ENCERRAMENTO.md](p3/p3-4/P3-4-CONSOLIDACAO-E-ENCERRAMENTO.md).
+
 ## Direção preliminar (revisão de 2026-11-25)
 
 Direção inicial aprovada para orientar o trabalho, **sem substituir a avaliação visual**:
