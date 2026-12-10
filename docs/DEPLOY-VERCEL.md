@@ -1,5 +1,18 @@
 # Publicar a demonstração na Vercel
 
+## Demo experimental com Adarlan (branch `demo/adarlan`)
+
+Parte do commit aprovado do P4 (`4ac2061`) mais a configuração de demonstração abaixo. É publicada à parte: a produção continua na `demo/terrasen`.
+
+- No build de demonstração, Terrasen **e Adarlan** vêm ligados. Adarlan usa a composição D3r, com a textura aprovada de cada modo (`A2d3r` no colorido, `A3d3r` no sépia).
+- `?adarlan=off` volta ao mapa da demo de Terrasen. O rodapé muda junto.
+- Experimental: a performance não está homologada (P5 aberto; a carga com Adarlan leva cerca de 6 a 8 s em desktop) e R-1 e R-3 continuam abertas.
+- Para voltar atrás, basta não divulgar o endereço experimental (ou remover o domínio dele). Nada da produção é alterado.
+
+---
+
+O restante deste guia descreve a demo de produção.
+
 Branch: **`demo/terrasen`** (partiu da `v1.0.0` depois do merge `e34b710`). A `v1.0.0` não foi alterada. Esta branch só acrescenta a configuração de demonstração; o desenvolvimento dos outros biomas continua na `v1.0.0`.
 
 ## O que a demo faz de diferente

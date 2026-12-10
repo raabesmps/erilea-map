@@ -28,6 +28,7 @@ const en: typeof pt = {
   },
   footer: 'Fan project, non-profit, not affiliated with the author or the publisher.',
   demo: 'Demo version: only Terrasen is refined so far.',
+  demoExperimental: 'Experimental demo: Terrasen and Adarlan.',
   interpretive:'Fan-made interpretive map: positions and names are a personal reading.',
 }
 

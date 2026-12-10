@@ -26,5 +26,6 @@ export default {
   },
   footer: 'Projeto de fã, sem fins lucrativos, sem vínculo com a autora ou a editora.',
   demo: 'Versão de demonstração: só Terrasen está refinada.',
+  demoExperimental: 'Demonstração experimental: Terrasen e Adarlan.',
   interpretive:'Mapa interpretativo feito por fã: posições e nomes são uma leitura pessoal.',
 }

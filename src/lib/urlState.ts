@@ -3,8 +3,7 @@ import type { Router } from 'vue-router'
 import { useAppStore } from '../stores/app'
 import { i18n } from '../i18n'
 import { GEO_PADRAO } from './geografia'
-import { configAdarlan } from './biomas/adarlan/adarlan-bioma'
-import { resolverTerrasen, TERRASEN_PADRAO } from './demo'
+import { ADARLAN_PADRAO, resolverAdarlan, resolverTerrasen, TERRASEN_PADRAO } from './demo'
 
 /** Two-way sync between the URL query (?livro=&lang=&lugar=) and the store. */
 export function useUrlState(router: Router) {
@@ -25,8 +24,8 @@ export function useUrlState(router: Router) {
   store.geo = q.geo === '1' ? 'v1' : q.geo === '2' ? 'v2' : GEO_PADRAO
   store.hidro = q.hidro === 'media' ? 'media' : q.hidro === 'nenhuma' ? 'nenhuma' : 'alta'
   store.terrasen = resolverTerrasen(q.terrasen)
-  // prototype P1 of Adarlan (ground only); invalid values activate nothing
-  store.adarlan = typeof q.adarlan === 'string' && configAdarlan(q.adarlan) ? q.adarlan : null
+  // experimental Adarlan: on by default only in the demo build; invalid values fall back to that default
+  store.adarlan = resolverAdarlan(q.adarlan)
   store.vetor = q.vetor !== '0'
   // approved finish: B (papel=1) is the default; ?papel=0 (A) and ?papel=2 (C) stay available for comparison
   store.papel = q.papel === '0' ? 0 : q.papel === '2' ? 2 : 1
@@ -50,7 +49,7 @@ export function useUrlState(router: Router) {
       if (store.hidro !== 'alta') query.hidro = store.hidro
       // the URL only carries Terrasen when it differs from the build default (the demo needs no parameter)
       if (store.terrasen !== TERRASEN_PADRAO) query.terrasen = store.terrasen ?? 'off'
-      if (store.adarlan) query.adarlan = store.adarlan
+      if (store.adarlan !== ADARLAN_PADRAO) query.adarlan = store.adarlan ?? 'off'
       // vector options belong to every refined biome (Terrasen, Adarlan), not to Terrasen alone
       const algumBioma = !!(store.terrasen || store.adarlan)
       if (algumBioma && !store.vetor) query.vetor = '0'

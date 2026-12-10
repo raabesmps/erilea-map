@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import { DEMO } from '../lib/demo'
+import { useAppStore } from '../stores/app'
 const { t } = useI18n()
+const store = useAppStore()
 </script>
 
 <template>
@@ -11,7 +13,7 @@ const { t } = useI18n()
     <span>{{ t('interpretive') }}</span>
     <template v-if="DEMO">
       <span class="sep"> · </span>
-      <span class="demo">{{ t('demo') }}</span>
+      <span class="demo">{{ t(store.adarlan ? 'demoExperimental' : 'demo') }}</span>
     </template>
   </footer>
 </template>
