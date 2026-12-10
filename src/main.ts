@@ -5,4 +5,7 @@ import App from './App.vue'
 import { i18n } from './i18n'
 import { router } from './router'
 
-createApp(App).use(createPinia()).use(i18n).use(router).mount('#app')
+const app = createApp(App).use(createPinia()).use(i18n).use(router)
+
+// Mounting paints the map synchronously: wait for one frame so the loading notice of index.html is on screen first.
+requestAnimationFrame(() => setTimeout(() => app.mount('#app'), 0))

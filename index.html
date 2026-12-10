@@ -12,7 +12,32 @@
     <title>Mapa de Erilea</title>
   </head>
   <body>
-    <div id="app"></div>
+    <!-- shown while the map is painted (several seconds of synchronous work); Vue replaces it when it mounts -->
+    <div id="app">
+      <style>
+        .carregando { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 16px; background: #1f140c; }
+        .carregando > div { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 22px 30px; background: #ecdcb2; color: #3b2a1a; border: 2px solid #3b2a1a; border-radius: 8px; font-family: Georgia, serif; text-align: center; white-space: nowrap; }
+        /* a transform animation keeps turning while the main thread is busy */
+        .carregando i { width: 26px; height: 26px; border-radius: 50%; border: 3px solid rgba(122, 46, 43, 0.25); border-top-color: #7a2e2b; animation: girar 1s linear infinite; }
+        .carregando b { font-size: 18px; }
+        .carregando small { font-size: 14px; }
+        @keyframes girar { to { transform: rotate(360deg); } }
+        @media (prefers-reduced-motion: reduce) { .carregando i { animation: none; } }
+      </style>
+      <div class="carregando" role="status">
+        <div>
+          <i aria-hidden="true"></i>
+          <b id="carregando-titulo">Pintando o mapa…</b>
+          <small id="carregando-aviso">Pode levar alguns segundos.</small>
+        </div>
+      </div>
+      <script>
+        if (new URLSearchParams(location.search).get('lang') === 'en') {
+          document.getElementById('carregando-titulo').textContent = 'Painting the map…'
+          document.getElementById('carregando-aviso').textContent = 'This may take a few seconds.'
+        }
+      </script>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
