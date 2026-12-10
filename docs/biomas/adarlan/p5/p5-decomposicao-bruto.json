@@ -1,0 +1,7588 @@
+{
+ "iniciado": "2026-12-10T01:12:10.800Z",
+ "rodadas": 5,
+ "navegador": "159.0.8154.58",
+ "amostras": [
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 0,
+   "posicao": 0,
+   "memoriaLivreMB": 1092,
+   "cache": "frio",
+   "visivelMs": 2252,
+   "interativoMs": 2252,
+   "domContentLoadedMs": 2213,
+   "recursosMs": 89,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2111,
+   "maiorTarefaMs": 2111,
+   "codificarMs": 190,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 161.5,
+     "t1": 2129.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 161.70000004768372,
+     "t1": 1938.7000000476837
+    },
+    {
+     "n": "elevacao",
+     "t0": 162.60000002384186,
+     "t1": 1654.1000000238419
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 1781,
+     "t1": 1928.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 1901.3000000715256,
+     "t1": 1928.5
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 1901.6000000238419,
+     "t1": 1928.3999999761581
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 1928.5,
+     "t1": 1929.1000000238419
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 1938.7000000476837,
+     "t1": 2128.899999976158,
+     "chars": 1290819
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 103.30000007152557,
+     "d": 2111
+    }
+   ],
+   "prontoDom": 2215
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 0,
+   "posicao": 1,
+   "memoriaLivreMB": 1286,
+   "cache": "frio",
+   "visivelMs": 1855,
+   "interativoMs": 1855,
+   "domContentLoadedMs": 1821,
+   "recursosMs": 28,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 1764,
+   "maiorTarefaMs": 1764,
+   "codificarMs": 161,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 121.19999992847443,
+     "t1": 1768.0999999046326
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 121.29999995231628,
+     "t1": 1607.1999999284744
+    },
+    {
+     "n": "elevacao",
+     "t0": 122.39999997615814,
+     "t1": 1485
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 1607.1999999284744,
+     "t1": 1767.8999999761581,
+     "chars": 1272355
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 58,
+     "d": 1764
+    }
+   ],
+   "prontoDom": 1822.5999999046326
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 0,
+   "posicao": 2,
+   "memoriaLivreMB": 1467,
+   "cache": "frio",
+   "visivelMs": 6541,
+   "interativoMs": 6541,
+   "domContentLoadedMs": 6259,
+   "recursosMs": 27,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 6213,
+   "maiorTarefaMs": 6213,
+   "codificarMs": 179,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 136.69999992847443,
+     "t1": 6179.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 136.89999997615814,
+     "t1": 5977.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 138.29999995231628,
+     "t1": 1405.7999999523163
+    },
+    {
+     "n": "paintColorido",
+     "t0": 1406.0999999046326,
+     "t1": 5977.199999928474
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 1842.5,
+     "t1": 5675.699999928474
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 1842.5999999046326,
+     "t1": 5675.699999928474
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 1842.6999999284744,
+     "t1": 5017.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 1842.6999999284744,
+     "t1": 3559.0999999046326
+    },
+    {
+     "n": "elevacao",
+     "t0": 1843,
+     "t1": 3103.5999999046326
+    },
+    {
+     "n": "paintColorido",
+     "t0": 3103.6999999284744,
+     "t1": 3559.0999999046326
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 3559.1999999284744,
+     "t1": 5017
+    },
+    {
+     "n": "elevacao",
+     "t0": 3559.5,
+     "t1": 4829.799999952316
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 5017.899999976158,
+     "t1": 5675.699999928474
+    },
+    {
+     "n": "construirCampos",
+     "t0": 5018,
+     "t1": 5564.699999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5677.5,
+     "t1": 5962.799999952316
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 6159.199999928474,
+     "t1": 6178.899999976158
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 6178.899999976158,
+     "t1": 6179.299999952316
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 5977.399999976158,
+     "t1": 6156,
+     "chars": 1095943
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 6179.399999976158,
+     "t1": 6276.299999952316
+    }
+   ],
+   "longas": [
+    {
+     "t0": 48.39999997615814,
+     "d": 6213
+    }
+   ],
+   "prontoDom": 6402.399999976158
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 0,
+   "posicao": 3,
+   "memoriaLivreMB": 1510,
+   "cache": "frio",
+   "visivelMs": 8516,
+   "interativoMs": 8516,
+   "domContentLoadedMs": 8283,
+   "recursosMs": 52,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8184,
+   "maiorTarefaMs": 8184,
+   "codificarMs": 192,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 301.39999997615814,
+     "t1": 8220.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 301.6999999284744,
+     "t1": 7991.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 304.5,
+     "t1": 2314
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2464,
+     "t1": 7778.799999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2619.2999999523163,
+     "t1": 7778.799999952316
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2619.5,
+     "t1": 7778.799999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2619.600000023842,
+     "t1": 7105.799999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2619.6999999284744,
+     "t1": 5177.299999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 2620.100000023842,
+     "t1": 4510.399999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4510.600000023842,
+     "t1": 5177.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5177.399999976158,
+     "t1": 7105.699999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 5178.299999952316,
+     "t1": 6883.100000023842
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7106.199999928474,
+     "t1": 7778.799999952316
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7106.399999976158,
+     "t1": 7672
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7778.799999952316,
+     "t1": 7984.899999976158
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8184.199999928474,
+     "t1": 8220.199999928474
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8220.199999928474,
+     "t1": 8220.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7991.600000023842,
+     "t1": 8180.600000023842,
+     "chars": 1263227
+    },
+    {
+     "t0": 8216.100000023842,
+     "t1": 8219.299999952316,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8220.699999928474,
+     "t1": 8300.299999952316
+    }
+   ],
+   "longas": [
+    {
+     "t0": 100.89999997615814,
+     "d": 8184
+    }
+   ],
+   "prontoDom": 8333.399999976158
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 0,
+   "posicao": 4,
+   "memoriaLivreMB": 1501,
+   "cache": "frio",
+   "visivelMs": 8162,
+   "interativoMs": 8162,
+   "domContentLoadedMs": 8120,
+   "recursosMs": 45,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8038,
+   "maiorTarefaMs": 8038,
+   "codificarMs": 263,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 169.89999997615814,
+     "t1": 8048.300000071526
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 170.30000007152557,
+     "t1": 7784.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 172.70000004768372,
+     "t1": 2139.2000000476837
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2288.7000000476837,
+     "t1": 7553.100000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2433.7000000476837,
+     "t1": 7553.100000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2433.899999976158,
+     "t1": 2464
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2464,
+     "t1": 7553.100000023842
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2464.2000000476837,
+     "t1": 6875.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2464.3000000715256,
+     "t1": 4807.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 2464.7000000476837,
+     "t1": 4142.200000047684
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4142.399999976158,
+     "t1": 4807.399999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4768.899999976158,
+     "t1": 4796
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4768.899999976158,
+     "t1": 4796
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4798.5,
+     "t1": 4798.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4807.600000023842,
+     "t1": 6874.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 4807.899999976158,
+     "t1": 6509.600000023842
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6728.700000047684,
+     "t1": 6866.300000071526
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 6845.5,
+     "t1": 6866.300000071526
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 6845.5,
+     "t1": 6866.300000071526
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 6866.300000071526,
+     "t1": 6866.5
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6875.700000047684,
+     "t1": 7553.100000023842
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6875.899999976158,
+     "t1": 7446
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7553.200000047684,
+     "t1": 7767.200000047684
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7784.899999976158,
+     "t1": 8047.899999976158,
+     "chars": 1298967
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 82.70000004768372,
+     "d": 8038
+    }
+   ],
+   "prontoDom": 8122.600000023842
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 0,
+   "posicao": 5,
+   "memoriaLivreMB": 1530,
+   "cache": "frio",
+   "visivelMs": 3206,
+   "interativoMs": 3206,
+   "domContentLoadedMs": 3168,
+   "recursosMs": 184,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2941,
+   "maiorTarefaMs": 2941,
+   "codificarMs": 232,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 330.5,
+     "t1": 3094.7000000476837
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 330.8000000715256,
+     "t1": 2862.8000000715256
+    },
+    {
+     "n": "elevacao",
+     "t0": 332.2000000476837,
+     "t1": 2243.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2244,
+     "t1": 2862.7000000476837
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2812,
+     "t1": 2843.3000000715256
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2812.100000023842,
+     "t1": 2843.2000000476837
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2845.5,
+     "t1": 2846
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2862.8000000715256,
+     "t1": 3094.3000000715256,
+     "chars": 1113731
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 228.10000002384186,
+     "d": 2941
+    }
+   ],
+   "prontoDom": 3170.4000000953674
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 0,
+   "posicao": 6,
+   "memoriaLivreMB": 1506,
+   "cache": "frio",
+   "visivelMs": 8452,
+   "interativoMs": 8452,
+   "domContentLoadedMs": 8403,
+   "recursosMs": 42,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8321,
+   "maiorTarefaMs": 8321,
+   "codificarMs": 305,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 176.19999992847443,
+     "t1": 8336.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 176.39999997615814,
+     "t1": 8031.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 177.89999997615814,
+     "t1": 2142.2999999523163
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2142.6999999284744,
+     "t1": 8030.899999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2654.399999976158,
+     "t1": 7708.099999904633
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2654.5999999046326,
+     "t1": 2684
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2684,
+     "t1": 7708.099999904633
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2684.1999999284744,
+     "t1": 7016.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2684.2999999523163,
+     "t1": 5005.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 2684.5999999046326,
+     "t1": 4368.799999952316
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4369,
+     "t1": 5005.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4968.899999976158,
+     "t1": 4995.399999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4968.899999976158,
+     "t1": 4995.399999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4997.599999904633,
+     "t1": 4998
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5005.599999904633,
+     "t1": 7016.099999904633
+    },
+    {
+     "n": "elevacao",
+     "t0": 5006,
+     "t1": 6691.599999904633
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6876.199999928474,
+     "t1": 7009.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 6987.199999928474,
+     "t1": 7009.5
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 6987.199999928474,
+     "t1": 7009.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7009.599999904633,
+     "t1": 7009.699999928474
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7016.599999904633,
+     "t1": 7708.099999904633
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7016.799999952316,
+     "t1": 7602.099999904633
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7710,
+     "t1": 8007.799999952316
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8031.199999928474,
+     "t1": 8335.899999976158,
+     "chars": 1122419
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 83.39999997615814,
+     "d": 8321
+    }
+   ],
+   "prontoDom": 8406.5
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 0,
+   "posicao": 7,
+   "memoriaLivreMB": 1468,
+   "cache": "frio",
+   "visivelMs": 3218,
+   "interativoMs": 3218,
+   "domContentLoadedMs": 3022,
+   "recursosMs": 43,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2937,
+   "maiorTarefaMs": 2937,
+   "codificarMs": 182,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 243.60000002384186,
+     "t1": 2973.9000000953674
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 243.90000009536743,
+     "t1": 2781.3000000715256
+    },
+    {
+     "n": "elevacao",
+     "t0": 246.5,
+     "t1": 2180.7000000476837
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2181.3000000715256,
+     "t1": 2781.100000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2733.7000000476837,
+     "t1": 2765.100000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2733.9000000953674,
+     "t1": 2765.100000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2767.2000000476837,
+     "t1": 2767.5
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 2965.3000000715256,
+     "t1": 2973.5
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 2973.5,
+     "t1": 2973.8000000715256
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2781.3000000715256,
+     "t1": 2962.8000000715256,
+     "chars": 1083271
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 2973.9000000953674,
+     "t1": 3037.8000000715256
+    }
+   ],
+   "longas": [
+    {
+     "t0": 88,
+     "d": 2937
+    }
+   ],
+   "prontoDom": 3051.4000000953674
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 0,
+   "posicao": 8,
+   "memoriaLivreMB": 1432,
+   "cache": "frio",
+   "visivelMs": 3003,
+   "interativoMs": 3003,
+   "domContentLoadedMs": 2745,
+   "recursosMs": 35,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2678,
+   "maiorTarefaMs": 2678,
+   "codificarMs": 177,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 219.29999995231628,
+     "t1": 2694.6999999284744
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 219.60000002384186,
+     "t1": 2493.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 221.89999997615814,
+     "t1": 2172.399999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2320.399999976158,
+     "t1": 2486.1999999284744
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2455.1999999284744,
+     "t1": 2486.1999999284744
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2455.2999999523163,
+     "t1": 2486.1999999284744
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2486.2999999523163,
+     "t1": 2486.6999999284744
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 2670.5,
+     "t1": 2694.1999999284744
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 2694.1999999284744,
+     "t1": 2694.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2494,
+     "t1": 2667.600000023842,
+     "chars": 1249483
+    },
+    {
+     "t0": 2689.6999999284744,
+     "t1": 2693.399999976158,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 2694.6999999284744,
+     "t1": 2764.100000023842
+    }
+   ],
+   "longas": [
+    {
+     "t0": 69.69999992847443,
+     "d": 2678
+    }
+   ],
+   "prontoDom": 2878.1999999284744
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 0,
+   "posicao": 9,
+   "memoriaLivreMB": 1431,
+   "cache": "frio",
+   "visivelMs": 2931,
+   "interativoMs": 2931,
+   "domContentLoadedMs": 2890,
+   "recursosMs": 32,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2819,
+   "maiorTarefaMs": 2819,
+   "codificarMs": 194,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 156.10000002384186,
+     "t1": 2818.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 156.10000002384186,
+     "t1": 2624.8000000715256
+    },
+    {
+     "n": "elevacao",
+     "t0": 157.60000002384186,
+     "t1": 2055.899999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2056.600000023842,
+     "t1": 2624.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2624.899999976158,
+     "t1": 2818.600000023842,
+     "chars": 1102555
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 72.5,
+     "d": 2819
+    }
+   ],
+   "prontoDom": 2892.5
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 0,
+   "posicao": 10,
+   "memoriaLivreMB": 1414,
+   "cache": "frio",
+   "visivelMs": 7812,
+   "interativoMs": 7812,
+   "domContentLoadedMs": 7765,
+   "recursosMs": 39,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7691,
+   "maiorTarefaMs": 7691,
+   "codificarMs": 239,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 177.60000002384186,
+     "t1": 7695.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 178.10000002384186,
+     "t1": 7456.400000095367
+    },
+    {
+     "n": "elevacao",
+     "t0": 181.40000009536743,
+     "t1": 2101.2000000476837
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2249.4000000953674,
+     "t1": 7253.300000071526
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2386.600000023842,
+     "t1": 7253.300000071526
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2386.8000000715256,
+     "t1": 7253.300000071526
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2387,
+     "t1": 6601.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2387,
+     "t1": 4651.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 2387.4000000953674,
+     "t1": 4044.3000000715256
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4044.5,
+     "t1": 4651.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4651.800000071526,
+     "t1": 6601.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 4652.100000023842,
+     "t1": 6379.800000071526
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6602.200000047684,
+     "t1": 7253.300000071526
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6602.300000071526,
+     "t1": 7147.900000095367
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7253.300000071526,
+     "t1": 7443.200000047684
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7456.400000095367,
+     "t1": 7695.700000047684,
+     "chars": 1280615
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 75,
+     "d": 7691
+    }
+   ],
+   "prontoDom": 7767.800000071526
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 0,
+   "posicao": 11,
+   "memoriaLivreMB": 1424,
+   "cache": "frio",
+   "visivelMs": 8291,
+   "interativoMs": 8291,
+   "domContentLoadedMs": 8242,
+   "recursosMs": 39,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8153,
+   "maiorTarefaMs": 8153,
+   "codificarMs": 279,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 195.69999992847443,
+     "t1": 8169.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 196,
+     "t1": 7889.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 197.5,
+     "t1": 2168.7999999523163
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2169.2999999523163,
+     "t1": 7889.100000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2731.7999999523163,
+     "t1": 7635.299999952316
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2731.899999976158,
+     "t1": 7635.299999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2732.100000023842,
+     "t1": 6973.799999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2732.1999999284744,
+     "t1": 5064.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 2732.399999976158,
+     "t1": 4443.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4443.699999928474,
+     "t1": 5064.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5064.699999928474,
+     "t1": 6973.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 5065.100000023842,
+     "t1": 6768.199999928474
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6974.299999952316,
+     "t1": 7635.299999952316
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6974.5,
+     "t1": 7529
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7636.899999976158,
+     "t1": 7869.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7889.399999976158,
+     "t1": 8168.799999952316,
+     "chars": 1111315
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 89.39999997615814,
+     "d": 8153
+    }
+   ],
+   "prontoDom": 8244.399999976158
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 0,
+   "posicao": 12,
+   "memoriaLivreMB": 1377,
+   "cache": "frio",
+   "visivelMs": 8523,
+   "interativoMs": 8523,
+   "domContentLoadedMs": 8265,
+   "recursosMs": 38,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8190,
+   "maiorTarefaMs": 8190,
+   "codificarMs": 170,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 228.60000002384186,
+     "t1": 8206.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 228.89999997615814,
+     "t1": 8011.200000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 231.29999995231628,
+     "t1": 2150.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2151.100000023842,
+     "t1": 8010.899999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2701.600000023842,
+     "t1": 7747.100000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2701.7999999523163,
+     "t1": 2733.100000023842
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2733.100000023842,
+     "t1": 7747.100000023842
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2733.2999999523163,
+     "t1": 7080.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2733.399999976158,
+     "t1": 5072.200000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 2733.7000000476837,
+     "t1": 4458.899999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4459,
+     "t1": 5072.200000047684
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5036,
+     "t1": 5061.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5036,
+     "t1": 5061.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5063.600000023842,
+     "t1": 5064
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5072.399999976158,
+     "t1": 7080.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 5072.700000047684,
+     "t1": 6753.5
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6946.299999952316,
+     "t1": 7074.200000047684
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7052.200000047684,
+     "t1": 7074.200000047684
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7052.200000047684,
+     "t1": 7074.200000047684
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7074.200000047684,
+     "t1": 7074.299999952316
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7080.799999952316,
+     "t1": 7747.100000023842
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7081.100000023842,
+     "t1": 7643.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7749.100000023842,
+     "t1": 7996.200000047684
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8183.700000047684,
+     "t1": 8206
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8206,
+     "t1": 8206.399999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8011.200000047684,
+     "t1": 8180.799999952316,
+     "chars": 1076447
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8206.5,
+     "t1": 8285.200000047684
+    }
+   ],
+   "longas": [
+    {
+     "t0": 76.20000004768372,
+     "d": 8190
+    }
+   ],
+   "prontoDom": 8306
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 0,
+   "posicao": 13,
+   "memoriaLivreMB": 1368,
+   "cache": "frio",
+   "visivelMs": 8605,
+   "interativoMs": 8605,
+   "domContentLoadedMs": 8366,
+   "recursosMs": 39,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8288,
+   "maiorTarefaMs": 8288,
+   "codificarMs": 188,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 223,
+     "t1": 8295.699999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 223.19999992847443,
+     "t1": 8062.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 225.5,
+     "t1": 2282.1999999284744
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2437.899999976158,
+     "t1": 7839.600000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2584.100000023842,
+     "t1": 7839.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2584.399999976158,
+     "t1": 2615.399999976158
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2615.5,
+     "t1": 7839.600000023842
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2615.6999999284744,
+     "t1": 7158.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2615.7999999523163,
+     "t1": 4990.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 2616.100000023842,
+     "t1": 4334
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4334.299999952316,
+     "t1": 4990.399999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4951.600000023842,
+     "t1": 4979.199999928474
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4951.600000023842,
+     "t1": 4979.199999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4981.199999928474,
+     "t1": 4981.699999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4990.5,
+     "t1": 7158.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 4991.299999952316,
+     "t1": 6784.399999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 7014.600000023842,
+     "t1": 7151.600000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7129.899999976158,
+     "t1": 7151.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7129.899999976158,
+     "t1": 7151.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7151.600000023842,
+     "t1": 7151.699999928474
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7158.600000023842,
+     "t1": 7839.600000023842
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7158.799999952316,
+     "t1": 7735.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7839.600000023842,
+     "t1": 8053.699999928474
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8250.100000023842,
+     "t1": 8295.100000023842
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8295.100000023842,
+     "t1": 8295.699999928474
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8062.199999928474,
+     "t1": 8246.799999952316,
+     "chars": 1240163
+    },
+    {
+     "t0": 8290.899999976158,
+     "t1": 8294.399999976158,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8295.799999952316,
+     "t1": 8385.100000023842
+    }
+   ],
+   "longas": [
+    {
+     "t0": 79.69999992847443,
+     "d": 8288
+    }
+   ],
+   "prontoDom": 8423.5
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 1,
+   "posicao": 0,
+   "memoriaLivreMB": 1471,
+   "cache": "frio",
+   "visivelMs": 6671,
+   "interativoMs": 6671,
+   "domContentLoadedMs": 6267,
+   "recursosMs": 40,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 6189,
+   "maiorTarefaMs": 6189,
+   "codificarMs": 533,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 243.39999997615814,
+     "t1": 6139
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 243.70000004768372,
+     "t1": 5575.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 246.10000002384186,
+     "t1": 3964.899999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 3966,
+     "t1": 5575.200000047684
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5442.5,
+     "t1": 5530.899999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5442.899999976158,
+     "t1": 5530.899999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5536.300000071526,
+     "t1": 5537.800000071526
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 6115.200000047684,
+     "t1": 6138.100000023842
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 6138.200000047684,
+     "t1": 6138.800000071526
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 5575.800000071526,
+     "t1": 6108.300000071526,
+     "chars": 1083271
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 6139.100000023842,
+     "t1": 6299.899999976158
+    }
+   ],
+   "longas": [
+    {
+     "t0": 79.30000007152557,
+     "d": 6189
+    }
+   ],
+   "prontoDom": 6526.899999976158
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 1,
+   "posicao": 1,
+   "memoriaLivreMB": 1321,
+   "cache": "frio",
+   "visivelMs": 13335,
+   "interativoMs": 13335,
+   "domContentLoadedMs": 13249,
+   "recursosMs": 42,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 13149,
+   "maiorTarefaMs": 13149,
+   "codificarMs": 334,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 268.5,
+     "t1": 13121.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 269,
+     "t1": 12787.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 272.1999999284744,
+     "t1": 3995.100000023842
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 4257.899999976158,
+     "t1": 12526.399999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4480.100000023842,
+     "t1": 12526.399999976158
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 4480.299999952316,
+     "t1": 12526.399999976158
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 4480.5,
+     "t1": 11647.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4480.600000023842,
+     "t1": 8831.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 4481.100000023842,
+     "t1": 6856
+    },
+    {
+     "n": "paintColorido",
+     "t0": 6856.5,
+     "t1": 8831.799999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 8832.199999928474,
+     "t1": 11647.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 8835.799999952316,
+     "t1": 11357.399999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 11649,
+     "t1": 12526.399999976158
+    },
+    {
+     "n": "construirCampos",
+     "t0": 11649.299999952316,
+     "t1": 12388.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 12526.399999976158,
+     "t1": 12766
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 12787.799999952316,
+     "t1": 13121.5,
+     "chars": 1280615
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 101.5,
+     "d": 13149
+    }
+   ],
+   "prontoDom": 13252.699999928474
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 1,
+   "posicao": 2,
+   "memoriaLivreMB": 1410,
+   "cache": "frio",
+   "visivelMs": 9521,
+   "interativoMs": 9521,
+   "domContentLoadedMs": 9249,
+   "recursosMs": 52,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 9144,
+   "maiorTarefaMs": 9144,
+   "codificarMs": 190,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 276.89999997615814,
+     "t1": 9188.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 277.1999999284744,
+     "t1": 8970.299999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 279.7999999523163,
+     "t1": 2561.100000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2561.600000023842,
+     "t1": 8970
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 3291.1999999284744,
+     "t1": 8654.699999928474
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 3291.399999976158,
+     "t1": 3328.2999999523163
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 3328.399999976158,
+     "t1": 8654.699999928474
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 3328.5,
+     "t1": 7991.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 3328.600000023842,
+     "t1": 5974.699999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 3329.100000023842,
+     "t1": 5317.799999952316
+    },
+    {
+     "n": "paintColorido",
+     "t0": 5317.899999976158,
+     "t1": 5974.699999928474
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5934,
+     "t1": 5962.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5934.100000023842,
+     "t1": 5962.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5964.600000023842,
+     "t1": 5965
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5974.899999976158,
+     "t1": 7991.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 5975.199999928474,
+     "t1": 7656.600000023842
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 7849.299999952316,
+     "t1": 7983.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7961.699999928474,
+     "t1": 7983.5
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7961.699999928474,
+     "t1": 7983.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7983.5,
+     "t1": 7983.600000023842
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7992,
+     "t1": 8654.699999928474
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7992.199999928474,
+     "t1": 8550.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 8656.199999928474,
+     "t1": 8952.799999952316
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 9163.899999976158,
+     "t1": 9187.899999976158
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 9187.899999976158,
+     "t1": 9188.299999952316
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8970.399999976158,
+     "t1": 9160.5,
+     "chars": 1076447
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 9188.299999952316,
+     "t1": 9267.299999952316
+    }
+   ],
+   "longas": [
+    {
+     "t0": 106.10000002384186,
+     "d": 9144
+    }
+   ],
+   "prontoDom": 9299.399999976158
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 1,
+   "posicao": 3,
+   "memoriaLivreMB": 1445,
+   "cache": "frio",
+   "visivelMs": 3094,
+   "interativoMs": 3094,
+   "domContentLoadedMs": 3051,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2972,
+   "maiorTarefaMs": 2972,
+   "codificarMs": 214,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 178.60000002384186,
+     "t1": 2978.6999999284744
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 178.79999995231628,
+     "t1": 2764.6999999284744
+    },
+    {
+     "n": "elevacao",
+     "t0": 181.10000002384186,
+     "t1": 2180.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2181.100000023842,
+     "t1": 2764.399999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2764.6999999284744,
+     "t1": 2978.6999999284744,
+     "chars": 1102555
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 80.60000002384186,
+     "d": 2972
+    }
+   ],
+   "prontoDom": 3053.2999999523163
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 1,
+   "posicao": 4,
+   "memoriaLivreMB": 1396,
+   "cache": "frio",
+   "visivelMs": 8686,
+   "interativoMs": 8686,
+   "domContentLoadedMs": 8316,
+   "recursosMs": 36,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8228,
+   "maiorTarefaMs": 8228,
+   "codificarMs": 230,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 266.39999997615814,
+     "t1": 8246.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 266.6999999284744,
+     "t1": 7966
+    },
+    {
+     "n": "elevacao",
+     "t0": 269.2999999523163,
+     "t1": 2212.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2383.399999976158,
+     "t1": 7736.600000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2535,
+     "t1": 7736.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2535.2999999523163,
+     "t1": 2566.7999999523163
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2566.7999999523163,
+     "t1": 7736.600000023842
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2567,
+     "t1": 7052.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2567.100000023842,
+     "t1": 4918.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 2567.5,
+     "t1": 4249.100000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4249.199999928474,
+     "t1": 4918.399999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4875.600000023842,
+     "t1": 4905.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4875.600000023842,
+     "t1": 4905.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4907.799999952316,
+     "t1": 4908.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4918.600000023842,
+     "t1": 7052.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 4919,
+     "t1": 6692.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6910.799999952316,
+     "t1": 7044.899999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7022.399999976158,
+     "t1": 7044.899999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7022.399999976158,
+     "t1": 7044.899999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7044.899999976158,
+     "t1": 7045.100000023842
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7052.699999928474,
+     "t1": 7736.600000023842
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7053,
+     "t1": 7628.100000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7736.600000023842,
+     "t1": 7954.899999976158
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8196.199999928474,
+     "t1": 8245.899999976158
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8245.899999976158,
+     "t1": 8246.5
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7966,
+     "t1": 8192,
+     "chars": 1240163
+    },
+    {
+     "t0": 8240.799999952316,
+     "t1": 8244.899999976158,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8246.699999928474,
+     "t1": 8338.399999976158
+    }
+   ],
+   "longas": [
+    {
+     "t0": 89.5,
+     "d": 8228
+    }
+   ],
+   "prontoDom": 8384
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 1,
+   "posicao": 5,
+   "memoriaLivreMB": 1455,
+   "cache": "frio",
+   "visivelMs": 8333,
+   "interativoMs": 8333,
+   "domContentLoadedMs": 7925,
+   "recursosMs": 34,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7860,
+   "maiorTarefaMs": 7860,
+   "codificarMs": 183,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 230.60000002384186,
+     "t1": 7869.800000071526
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 230.89999997615814,
+     "t1": 7652.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 233.20000004768372,
+     "t1": 2110.8000000715256
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2257.899999976158,
+     "t1": 7424.899999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2383.7000000476837,
+     "t1": 7424.899999976158
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2383.899999976158,
+     "t1": 7424.899999976158
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2384,
+     "t1": 6770.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2384.100000023842,
+     "t1": 4763.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 2384.399999976158,
+     "t1": 4077.3000000715256
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4077.5,
+     "t1": 4763.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4764.100000023842,
+     "t1": 6770.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 4765,
+     "t1": 6550.899999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6771,
+     "t1": 7424.899999976158
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6771.200000047684,
+     "t1": 7318.200000047684
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7425,
+     "t1": 7646.100000023842
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 7836.100000023842,
+     "t1": 7869.300000071526
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 7869.300000071526,
+     "t1": 7869.700000047684
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7652.800000071526,
+     "t1": 7832.600000023842,
+     "chars": 1263227
+    },
+    {
+     "t0": 7865,
+     "t1": 7868.5,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 7869.800000071526,
+     "t1": 7946
+    }
+   ],
+   "longas": [
+    {
+     "t0": 66.70000004768372,
+     "d": 7860
+    }
+   ],
+   "prontoDom": 7983.100000023842
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 1,
+   "posicao": 6,
+   "memoriaLivreMB": 1542,
+   "cache": "frio",
+   "visivelMs": 2730,
+   "interativoMs": 2730,
+   "domContentLoadedMs": 2687,
+   "recursosMs": 40,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2615,
+   "maiorTarefaMs": 2615,
+   "codificarMs": 228,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 190.70000004768372,
+     "t1": 2613.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 191.10000002384186,
+     "t1": 2385
+    },
+    {
+     "n": "elevacao",
+     "t0": 193.70000004768372,
+     "t1": 2077
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2231.2999999523163,
+     "t1": 2376.399999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2348.600000023842,
+     "t1": 2376.399999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2348.7999999523163,
+     "t1": 2376.399999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2376.399999976158,
+     "t1": 2376.7999999523163
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2385,
+     "t1": 2613.399999976158,
+     "chars": 1290819
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 72.89999997615814,
+     "d": 2615
+    }
+   ],
+   "prontoDom": 2689.100000023842
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 1,
+   "posicao": 7,
+   "memoriaLivreMB": 1468,
+   "cache": "frio",
+   "visivelMs": 3159,
+   "interativoMs": 3159,
+   "domContentLoadedMs": 3115,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 3037,
+   "maiorTarefaMs": 3037,
+   "codificarMs": 244,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 188.30000007152557,
+     "t1": 3043
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 188.60000002384186,
+     "t1": 2798.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 191.10000002384186,
+     "t1": 2189
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2189.7000000476837,
+     "t1": 2798.399999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2746.600000023842,
+     "t1": 2778.899999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2746.8000000715256,
+     "t1": 2778.899999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2781,
+     "t1": 2781.399999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2798.600000023842,
+     "t1": 3043,
+     "chars": 1113731
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 79,
+     "d": 3037
+    }
+   ],
+   "prontoDom": 3116.600000023842
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 1,
+   "posicao": 8,
+   "memoriaLivreMB": 1472,
+   "cache": "frio",
+   "visivelMs": 8409,
+   "interativoMs": 8409,
+   "domContentLoadedMs": 8365,
+   "recursosMs": 42,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8276,
+   "maiorTarefaMs": 8276,
+   "codificarMs": 280,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 250.60000002384186,
+     "t1": 8299.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 251.10000002384186,
+     "t1": 8019.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 253.89999997615814,
+     "t1": 2185.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2186.3000000715256,
+     "t1": 8019.100000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2760,
+     "t1": 7745
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2760.100000023842,
+     "t1": 7744.899999976158
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2760.2000000476837,
+     "t1": 7076.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2760.3000000715256,
+     "t1": 5213.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 2760.600000023842,
+     "t1": 4517
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4517.200000047684,
+     "t1": 5213.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5213.700000047684,
+     "t1": 7076.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 5214,
+     "t1": 6878.700000047684
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7077.300000071526,
+     "t1": 7744.899999976158
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7077.5,
+     "t1": 7636.899999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7747,
+     "t1": 7997.399999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8019.399999976158,
+     "t1": 8298.899999976158,
+     "chars": 1111315
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 90.30000007152557,
+     "d": 8276
+    }
+   ],
+   "prontoDom": 8368.5
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 1,
+   "posicao": 9,
+   "memoriaLivreMB": 1453,
+   "cache": "frio",
+   "visivelMs": 8577,
+   "interativoMs": 8577,
+   "domContentLoadedMs": 8314,
+   "recursosMs": 39,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8232,
+   "maiorTarefaMs": 8232,
+   "codificarMs": 179,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 236,
+     "t1": 8258.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 236.19999992847443,
+     "t1": 8058.099999904633
+    },
+    {
+     "n": "elevacao",
+     "t0": 237.59999990463257,
+     "t1": 2179.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2180,
+     "t1": 8057.799999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2759.5999999046326,
+     "t1": 7814.299999952316
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2759.7999999523163,
+     "t1": 7814.299999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2759.899999976158,
+     "t1": 7154.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2759.899999976158,
+     "t1": 5127.299999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 2760.1999999284744,
+     "t1": 4510.399999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4510.599999904633,
+     "t1": 5127.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5127.399999976158,
+     "t1": 7154.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 5127.699999928474,
+     "t1": 6945.899999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7154.699999928474,
+     "t1": 7814.299999952316
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7155,
+     "t1": 7706.699999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7816.199999928474,
+     "t1": 8043.5
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8240.299999952316,
+     "t1": 8257.899999976158
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8257.899999976158,
+     "t1": 8258.199999928474
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8058.099999904633,
+     "t1": 8237.399999976158,
+     "chars": 1095943
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8258.399999976158,
+     "t1": 8336.099999904633
+    }
+   ],
+   "longas": [
+    {
+     "t0": 82.39999997615814,
+     "d": 8232
+    }
+   ],
+   "prontoDom": 8353.199999928474
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 1,
+   "posicao": 10,
+   "memoriaLivreMB": 1537,
+   "cache": "frio",
+   "visivelMs": 8420,
+   "interativoMs": 8420,
+   "domContentLoadedMs": 8371,
+   "recursosMs": 41,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8290,
+   "maiorTarefaMs": 8290,
+   "codificarMs": 285,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 181.79999995231628,
+     "t1": 8306.799999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 182,
+     "t1": 8022.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 183.5,
+     "t1": 2077.7999999523163
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2078.1999999284744,
+     "t1": 8021.799999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2590.899999976158,
+     "t1": 7758.899999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2591.0999999046326,
+     "t1": 2626.0999999046326
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2626.0999999046326,
+     "t1": 7758.899999976158
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2626.1999999284744,
+     "t1": 7069.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2626.2999999523163,
+     "t1": 4957.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 2626.7999999523163,
+     "t1": 4334.899999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4335.099999904633,
+     "t1": 4957.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4919.399999976158,
+     "t1": 4947
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4919.399999976158,
+     "t1": 4947
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4949.299999952316,
+     "t1": 4949.599999904633
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4957.799999952316,
+     "t1": 7069.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 4958.199999928474,
+     "t1": 6740.299999952316
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6930.099999904633,
+     "t1": 7061.699999928474
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7040,
+     "t1": 7061.699999928474
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7040.099999904633,
+     "t1": 7061.699999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7061.699999928474,
+     "t1": 7061.899999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7069.699999928474,
+     "t1": 7758.899999976158
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7069.899999976158,
+     "t1": 7655.299999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7760.399999976158,
+     "t1": 8001.5
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8022.299999952316,
+     "t1": 8306.799999952316,
+     "chars": 1122419
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 82,
+     "d": 8290
+    }
+   ],
+   "prontoDom": 8374.5
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 1,
+   "posicao": 11,
+   "memoriaLivreMB": 1575,
+   "cache": "frio",
+   "visivelMs": 8375,
+   "interativoMs": 8375,
+   "domContentLoadedMs": 8328,
+   "recursosMs": 43,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8238,
+   "maiorTarefaMs": 8238,
+   "codificarMs": 259,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 212.89999997615814,
+     "t1": 8259
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 213.39999997615814,
+     "t1": 7999.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 216.10000002384186,
+     "t1": 2211.399999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2356.399999976158,
+     "t1": 7775.299999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2499.899999976158,
+     "t1": 7775.299999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2500.1999999284744,
+     "t1": 2534.100000023842
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2534.1999999284744,
+     "t1": 7775.299999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2534.2999999523163,
+     "t1": 7106.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2534.399999976158,
+     "t1": 4977.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 2534.7999999523163,
+     "t1": 4329.699999928474
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4329.799999952316,
+     "t1": 4977.600000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4937.199999928474,
+     "t1": 4966.199999928474
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4937.299999952316,
+     "t1": 4966.199999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4968.699999928474,
+     "t1": 4969.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4977.799999952316,
+     "t1": 7106.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 4978,
+     "t1": 6746.299999952316
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6964.699999928474,
+     "t1": 7098.799999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7076.299999952316,
+     "t1": 7098.799999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7076.399999976158,
+     "t1": 7098.799999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7098.799999952316,
+     "t1": 7098.899999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7106.699999928474,
+     "t1": 7775.299999952316
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7106.899999976158,
+     "t1": 7667.699999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7775.399999976158,
+     "t1": 7982.100000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7999.5,
+     "t1": 8258.799999952316,
+     "chars": 1298967
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 90.29999995231628,
+     "d": 8238
+    }
+   ],
+   "prontoDom": 8330.399999976158
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 1,
+   "posicao": 12,
+   "memoriaLivreMB": 1680,
+   "cache": "frio",
+   "visivelMs": 3033,
+   "interativoMs": 3033,
+   "domContentLoadedMs": 2749,
+   "recursosMs": 42,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2664,
+   "maiorTarefaMs": 2664,
+   "codificarMs": 216,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 252.39999997615814,
+     "t1": 2689.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 252.69999992847443,
+     "t1": 2446.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 255.39999997615814,
+     "t1": 2139.600000023842
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2291.5,
+     "t1": 2439.1999999284744
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2409.6999999284744,
+     "t1": 2439.1999999284744
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2409.7999999523163,
+     "t1": 2439.1999999284744
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2439.2999999523163,
+     "t1": 2439.6999999284744
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 2661.6999999284744,
+     "t1": 2689.399999976158
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 2689.399999976158,
+     "t1": 2689.7999999523163
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2446.5,
+     "t1": 2658.1999999284744,
+     "chars": 1249483
+    },
+    {
+     "t0": 2684.399999976158,
+     "t1": 2688.600000023842,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 2689.899999976158,
+     "t1": 2764.2999999523163
+    }
+   ],
+   "longas": [
+    {
+     "t0": 86.89999997615814,
+     "d": 2664
+    }
+   ],
+   "prontoDom": 2895.2999999523163
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 1,
+   "posicao": 13,
+   "memoriaLivreMB": 1675,
+   "cache": "frio",
+   "visivelMs": 2486,
+   "interativoMs": 2486,
+   "domContentLoadedMs": 2442,
+   "recursosMs": 32,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2377,
+   "maiorTarefaMs": 2377,
+   "codificarMs": 192,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 145.10000002384186,
+     "t1": 2368.7000000476837
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 145.10000002384186,
+     "t1": 2176.3000000715256
+    },
+    {
+     "n": "elevacao",
+     "t0": 146.39999997615814,
+     "t1": 2007.8999999761581
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2176.3000000715256,
+     "t1": 2368.5,
+     "chars": 1272355
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 65.60000002384186,
+     "d": 2377
+    }
+   ],
+   "prontoDom": 2443.600000023842
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 2,
+   "posicao": 0,
+   "memoriaLivreMB": 1681,
+   "cache": "frio",
+   "visivelMs": 8298,
+   "interativoMs": 8298,
+   "domContentLoadedMs": 8027,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7953,
+   "maiorTarefaMs": 7953,
+   "codificarMs": 189,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 224.69999992847443,
+     "t1": 7968.099999904633
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 225.09999990463257,
+     "t1": 7745.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 227.39999997615814,
+     "t1": 2397
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2543.5999999046326,
+     "t1": 7541.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2673.1999999284744,
+     "t1": 7541.5
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2673.2999999523163,
+     "t1": 7541.5
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2673.5,
+     "t1": 6884.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2673.5,
+     "t1": 5012.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 2673.899999976158,
+     "t1": 4382.599999904633
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4382.799999952316,
+     "t1": 5012.799999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5013,
+     "t1": 6884.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 5013.599999904633,
+     "t1": 6661.199999928474
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6884.699999928474,
+     "t1": 7541.5
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6884.799999952316,
+     "t1": 7437.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7541.599999904633,
+     "t1": 7739.299999952316
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 7934.599999904633,
+     "t1": 7967.699999928474
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 7967.799999952316,
+     "t1": 7968
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7746,
+     "t1": 7931.299999952316,
+     "chars": 1263227
+    },
+    {
+     "t0": 7963.599999904633,
+     "t1": 7966.899999976158,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 7968.099999904633,
+     "t1": 8052.599999904633
+    }
+   ],
+   "longas": [
+    {
+     "t0": 76,
+     "d": 7953
+    }
+   ],
+   "prontoDom": 8070.199999928474
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 2,
+   "posicao": 1,
+   "memoriaLivreMB": 1626,
+   "cache": "frio",
+   "visivelMs": 7877,
+   "interativoMs": 7877,
+   "domContentLoadedMs": 7827,
+   "recursosMs": 42,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7746,
+   "maiorTarefaMs": 7746,
+   "codificarMs": 241,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 179,
+     "t1": 7753.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 179.39999997615814,
+     "t1": 7512.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 181.89999997615814,
+     "t1": 2103.399999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2251.7999999523163,
+     "t1": 7311
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2384.6999999284744,
+     "t1": 7311
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2384.899999976158,
+     "t1": 7311
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2385,
+     "t1": 6654.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2385.100000023842,
+     "t1": 4743.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 2385.5,
+     "t1": 4128.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4128.699999928474,
+     "t1": 4743.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4744.100000023842,
+     "t1": 6654.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 4744.600000023842,
+     "t1": 6433.399999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6655.299999952316,
+     "t1": 7311
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6655.5,
+     "t1": 7204.799999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7311,
+     "t1": 7498.100000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7513,
+     "t1": 7753.600000023842,
+     "chars": 1280615
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 82.19999992847443,
+     "d": 7746
+    }
+   ],
+   "prontoDom": 7830.600000023842
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 2,
+   "posicao": 2,
+   "memoriaLivreMB": 1647,
+   "cache": "frio",
+   "visivelMs": 8631,
+   "interativoMs": 8631,
+   "domContentLoadedMs": 8593,
+   "recursosMs": 40,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8507,
+   "maiorTarefaMs": 8507,
+   "codificarMs": 297,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 193.5,
+     "t1": 8526.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 194,
+     "t1": 8230
+    },
+    {
+     "n": "elevacao",
+     "t0": 196.59999990463257,
+     "t1": 2275.399999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2276.0999999046326,
+     "t1": 8229.699999928474
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2855.1999999284744,
+     "t1": 7923.799999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2855.2999999523163,
+     "t1": 2884.5999999046326
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2884.5999999046326,
+     "t1": 7923.799999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2884.5999999046326,
+     "t1": 7249.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2884.7999999523163,
+     "t1": 5198.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 2885.1999999284744,
+     "t1": 4578.599999904633
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4578.599999904633,
+     "t1": 5198.799999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5162.199999928474,
+     "t1": 5188.899999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5162.199999928474,
+     "t1": 5188.899999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5191,
+     "t1": 5191.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5198.899999976158,
+     "t1": 7249.099999904633
+    },
+    {
+     "n": "elevacao",
+     "t0": 5199.299999952316,
+     "t1": 6902.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 7107.299999952316,
+     "t1": 7241.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7218.899999976158,
+     "t1": 7241.5
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7218.899999976158,
+     "t1": 7241.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7241.5,
+     "t1": 7241.699999928474
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7249.599999904633,
+     "t1": 7923.699999928474
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7249.799999952316,
+     "t1": 7821.699999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7925.699999928474,
+     "t1": 8205.099999904633
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8230,
+     "t1": 8526.5,
+     "chars": 1122419
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 86.69999992847443,
+     "d": 8507
+    }
+   ],
+   "prontoDom": 8595.799999952316
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 2,
+   "posicao": 3,
+   "memoriaLivreMB": 1551,
+   "cache": "frio",
+   "visivelMs": 3171,
+   "interativoMs": 3171,
+   "domContentLoadedMs": 2858,
+   "recursosMs": 36,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2782,
+   "maiorTarefaMs": 2782,
+   "codificarMs": 192,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 232.69999992847443,
+     "t1": 2800.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 232.89999997615814,
+     "t1": 2581.5999999046326
+    },
+    {
+     "n": "elevacao",
+     "t0": 235.29999995231628,
+     "t1": 2220.6999999284744
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2381.5,
+     "t1": 2572.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2536.0999999046326,
+     "t1": 2572.5
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2536.2999999523163,
+     "t1": 2572.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2572.5999999046326,
+     "t1": 2573.1999999284744
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 2773.5,
+     "t1": 2800
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 2800.0999999046326,
+     "t1": 2800.399999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2581.5999999046326,
+     "t1": 2770.1999999284744,
+     "chars": 1249483
+    },
+    {
+     "t0": 2795.1999999284744,
+     "t1": 2798.899999976158,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 2800.5,
+     "t1": 2878.899999976158
+    }
+   ],
+   "longas": [
+    {
+     "t0": 79,
+     "d": 2782
+    }
+   ],
+   "prontoDom": 3020
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 2,
+   "posicao": 4,
+   "memoriaLivreMB": 1487,
+   "cache": "frio",
+   "visivelMs": 3093,
+   "interativoMs": 3093,
+   "domContentLoadedMs": 3055,
+   "recursosMs": 34,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2984,
+   "maiorTarefaMs": 2984,
+   "codificarMs": 208,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 164,
+     "t1": 2986.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 164.19999992847443,
+     "t1": 2779
+    },
+    {
+     "n": "elevacao",
+     "t0": 165.60000002384186,
+     "t1": 2201.7999999523163
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2202.399999976158,
+     "t1": 2778.6999999284744
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2779,
+     "t1": 2986.5,
+     "chars": 1102555
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 71.10000002384186,
+     "d": 2984
+    }
+   ],
+   "prontoDom": 3056.5
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 2,
+   "posicao": 5,
+   "memoriaLivreMB": 1467,
+   "cache": "frio",
+   "visivelMs": 7966,
+   "interativoMs": 7966,
+   "domContentLoadedMs": 7917,
+   "recursosMs": 39,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7845,
+   "maiorTarefaMs": 7845,
+   "codificarMs": 268,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 185.89999997615814,
+     "t1": 7851.599999904633
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 186.39999997615814,
+     "t1": 7583.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 189.19999992847443,
+     "t1": 2106.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2107,
+     "t1": 7583
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2619.2999999523163,
+     "t1": 7317.799999952316
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2619.399999976158,
+     "t1": 7317.799999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2619.5,
+     "t1": 6657.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2619.5999999046326,
+     "t1": 4811.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 2619.899999976158,
+     "t1": 4293.399999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4293.5,
+     "t1": 4811.799999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4812,
+     "t1": 6657.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 4812.199999928474,
+     "t1": 6455.799999952316
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6657.699999928474,
+     "t1": 7317.799999952316
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6658,
+     "t1": 7207.399999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7319.199999928474,
+     "t1": 7562
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7583.199999928474,
+     "t1": 7851.399999976158,
+     "chars": 1111315
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 72.89999997615814,
+     "d": 7845
+    }
+   ],
+   "prontoDom": 7920
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 2,
+   "posicao": 6,
+   "memoriaLivreMB": 1469,
+   "cache": "frio",
+   "visivelMs": 2556,
+   "interativoMs": 2556,
+   "domContentLoadedMs": 2514,
+   "recursosMs": 38,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2442,
+   "maiorTarefaMs": 2442,
+   "codificarMs": 174,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 195.5,
+     "t1": 2443.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 195.70000004768372,
+     "t1": 2269.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 197.29999995231628,
+     "t1": 2112
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2269.399999976158,
+     "t1": 2443.2999999523163,
+     "chars": 1272355
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 73.5,
+     "d": 2442
+    }
+   ],
+   "prontoDom": 2516.100000023842
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 2,
+   "posicao": 7,
+   "memoriaLivreMB": 1468,
+   "cache": "frio",
+   "visivelMs": 3210,
+   "interativoMs": 3210,
+   "domContentLoadedMs": 3003,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2931,
+   "maiorTarefaMs": 2931,
+   "codificarMs": 202,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 223.5,
+     "t1": 2951.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 223.69999992847443,
+     "t1": 2736
+    },
+    {
+     "n": "elevacao",
+     "t0": 226,
+     "t1": 2139.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2140,
+     "t1": 2735.7999999523163
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2687.100000023842,
+     "t1": 2717.7999999523163
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2687.2999999523163,
+     "t1": 2717.7999999523163
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2719.899999976158,
+     "t1": 2720.2999999523163
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 2941.399999976158,
+     "t1": 2951
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 2951,
+     "t1": 2951.2999999523163
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2736.100000023842,
+     "t1": 2938.5,
+     "chars": 1083271
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 2951.399999976158,
+     "t1": 3016.5
+    }
+   ],
+   "longas": [
+    {
+     "t0": 73,
+     "d": 2931
+    }
+   ],
+   "prontoDom": 3039.600000023842
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 2,
+   "posicao": 8,
+   "memoriaLivreMB": 1459,
+   "cache": "frio",
+   "visivelMs": 2691,
+   "interativoMs": 2691,
+   "domContentLoadedMs": 2649,
+   "recursosMs": 34,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2584,
+   "maiorTarefaMs": 2584,
+   "codificarMs": 205,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 147.30000007152557,
+     "t1": 2580.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 147.5,
+     "t1": 2374.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 149,
+     "t1": 2046.3000000715256
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2194,
+     "t1": 2364.3000000715256
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2331.9000000953674,
+     "t1": 2364.3000000715256
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2332.100000023842,
+     "t1": 2364.3000000715256
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2364.4000000953674,
+     "t1": 2364.8000000715256
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2374.7000000476837,
+     "t1": 2579.8000000715256,
+     "chars": 1290819
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 66.20000004768372,
+     "d": 2584
+    }
+   ],
+   "prontoDom": 2651.3000000715256
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 2,
+   "posicao": 9,
+   "memoriaLivreMB": 1461,
+   "cache": "frio",
+   "visivelMs": 8705,
+   "interativoMs": 8705,
+   "domContentLoadedMs": 8450,
+   "recursosMs": 41,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8374,
+   "maiorTarefaMs": 8374,
+   "codificarMs": 160,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 237.20000004768372,
+     "t1": 8388.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 237.5,
+     "t1": 8203.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 239.70000004768372,
+     "t1": 2195.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2196.2000000476837,
+     "t1": 8203.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2768.399999976158,
+     "t1": 7929.700000047684
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2768.5,
+     "t1": 2800.7000000476837
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2800.7000000476837,
+     "t1": 7929.700000047684
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2800.7999999523163,
+     "t1": 7256.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2800.899999976158,
+     "t1": 5202
+    },
+    {
+     "n": "elevacao",
+     "t0": 2801.2999999523163,
+     "t1": 4574.200000047684
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4574.399999976158,
+     "t1": 5202
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5163.899999976158,
+     "t1": 5192.200000047684
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5163.899999976158,
+     "t1": 5192.100000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5194.100000023842,
+     "t1": 5194.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5202.100000023842,
+     "t1": 7256.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 5202.299999952316,
+     "t1": 6929.5
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 7122.899999976158,
+     "t1": 7249.799999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7228.5,
+     "t1": 7249.799999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7228.5,
+     "t1": 7249.799999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7249.799999952316,
+     "t1": 7249.899999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7257,
+     "t1": 7929.700000047684
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7257.299999952316,
+     "t1": 7824.299999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7931.299999952316,
+     "t1": 8189.100000023842
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8366.600000023842,
+     "t1": 8388.100000023842
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8388.100000023842,
+     "t1": 8388.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8203.799999952316,
+     "t1": 8364,
+     "chars": 1076447
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8388.700000047684,
+     "t1": 8468.700000047684
+    }
+   ],
+   "longas": [
+    {
+     "t0": 78,
+     "d": 8374
+    }
+   ],
+   "prontoDom": 8491.299999952316
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 2,
+   "posicao": 10,
+   "memoriaLivreMB": 1502,
+   "cache": "frio",
+   "visivelMs": 8252,
+   "interativoMs": 8252,
+   "domContentLoadedMs": 7990,
+   "recursosMs": 32,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7921,
+   "maiorTarefaMs": 7921,
+   "codificarMs": 217,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 198.60000002384186,
+     "t1": 7920.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 198.89999997615814,
+     "t1": 7653.300000071526
+    },
+    {
+     "n": "elevacao",
+     "t0": 201.20000004768372,
+     "t1": 2056.3000000715256
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2204,
+     "t1": 7392.899999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2323.5,
+     "t1": 7392.899999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2323.7000000476837,
+     "t1": 2352.3000000715256
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2352.3000000715256,
+     "t1": 7392.899999976158
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2352.5,
+     "t1": 6723.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2352.5,
+     "t1": 4658.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 2352.899999976158,
+     "t1": 3996.8000000715256
+    },
+    {
+     "n": "paintColorido",
+     "t0": 3996.8000000715256,
+     "t1": 4658.600000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4620.600000023842,
+     "t1": 4648.800000071526
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4620.600000023842,
+     "t1": 4648.800000071526
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4650.800000071526,
+     "t1": 4651.200000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4658.700000047684,
+     "t1": 6723.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 4659.5,
+     "t1": 6363.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6580.700000047684,
+     "t1": 6717.100000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 6695.200000047684,
+     "t1": 6717.100000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 6695.300000071526,
+     "t1": 6717.100000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 6717.100000023842,
+     "t1": 6717.200000047684
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6723.899999976158,
+     "t1": 7392.899999976158
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6724,
+     "t1": 7291.800000071526
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7392.899999976158,
+     "t1": 7644.700000047684
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 7870.600000023842,
+     "t1": 7920
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 7920,
+     "t1": 7920.399999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7653.300000071526,
+     "t1": 7866.800000071526,
+     "chars": 1240163
+    },
+    {
+     "t0": 7915.700000047684,
+     "t1": 7919,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 7920.5,
+     "t1": 8015.100000023842
+    }
+   ],
+   "longas": [
+    {
+     "t0": 69.39999997615814,
+     "d": 7921
+    }
+   ],
+   "prontoDom": 8051.100000023842
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 2,
+   "posicao": 11,
+   "memoriaLivreMB": 1516,
+   "cache": "frio",
+   "visivelMs": 3083,
+   "interativoMs": 3083,
+   "domContentLoadedMs": 3042,
+   "recursosMs": 35,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2968,
+   "maiorTarefaMs": 2968,
+   "codificarMs": 279,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 174.09999990463257,
+     "t1": 2973.7999999523163
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 174.59999990463257,
+     "t1": 2694.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 176.69999992847443,
+     "t1": 2056.6999999284744
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2057.1999999284744,
+     "t1": 2694.2999999523163
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2644.1999999284744,
+     "t1": 2673.1999999284744
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2644.399999976158,
+     "t1": 2673.0999999046326
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2675.0999999046326,
+     "t1": 2675.6999999284744
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2694.5999999046326,
+     "t1": 2973.6999999284744,
+     "chars": 1113731
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 74.59999990463257,
+     "d": 2968
+    }
+   ],
+   "prontoDom": 3043.6999999284744
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 2,
+   "posicao": 12,
+   "memoriaLivreMB": 1480,
+   "cache": "frio",
+   "visivelMs": 8078,
+   "interativoMs": 8078,
+   "domContentLoadedMs": 8032,
+   "recursosMs": 40,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7950,
+   "maiorTarefaMs": 7950,
+   "codificarMs": 259,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 189,
+     "t1": 7958.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 189.39999997615814,
+     "t1": 7699.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 191.89999997615814,
+     "t1": 2097.100000023842
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2243.7000000476837,
+     "t1": 7450.600000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2362.899999976158,
+     "t1": 7450.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2363.2000000476837,
+     "t1": 2389
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2389,
+     "t1": 7450.600000023842
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2389.2000000476837,
+     "t1": 6783.799999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2389.2999999523163,
+     "t1": 4733
+    },
+    {
+     "n": "elevacao",
+     "t0": 2389.600000023842,
+     "t1": 4044.2000000476837
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4044.5,
+     "t1": 4733
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4695.5,
+     "t1": 4723
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4695.5,
+     "t1": 4723
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4725,
+     "t1": 4725.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4733.200000047684,
+     "t1": 6783.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 4734.899999976158,
+     "t1": 6433.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6650.600000023842,
+     "t1": 6776.700000047684
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 6755.200000047684,
+     "t1": 6776.700000047684
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 6755.299999952316,
+     "t1": 6776.700000047684
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 6776.700000047684,
+     "t1": 6776.899999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6784.299999952316,
+     "t1": 7450.600000023842
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6784.5,
+     "t1": 7346.100000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7450.600000023842,
+     "t1": 7681.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7699.799999952316,
+     "t1": 7958.299999952316,
+     "chars": 1298967
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 84.10000002384186,
+     "d": 7950
+    }
+   ],
+   "prontoDom": 8035.799999952316
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 2,
+   "posicao": 13,
+   "memoriaLivreMB": 1416,
+   "cache": "frio",
+   "visivelMs": 8588,
+   "interativoMs": 8588,
+   "domContentLoadedMs": 8257,
+   "recursosMs": 50,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8163,
+   "maiorTarefaMs": 8163,
+   "codificarMs": 181,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 309.5,
+     "t1": 8201.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 309.89999997615814,
+     "t1": 7999.200000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 312.3000000715256,
+     "t1": 2333.399999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2333.899999976158,
+     "t1": 7999
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2899.899999976158,
+     "t1": 7706.100000023842
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2900.100000023842,
+     "t1": 7706.100000023842
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2900.100000023842,
+     "t1": 7055.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2900.2000000476837,
+     "t1": 5182.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 2900.600000023842,
+     "t1": 4572.300000071526
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4572.399999976158,
+     "t1": 5182.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5182.800000071526,
+     "t1": 7055.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 5183.100000023842,
+     "t1": 6865
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7056,
+     "t1": 7706.100000023842
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7056.200000047684,
+     "t1": 7599.300000071526
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7707.899999976158,
+     "t1": 7985.100000023842
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8182.700000047684,
+     "t1": 8201.200000047684
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8201.200000047684,
+     "t1": 8201.5
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7999.200000047684,
+     "t1": 8180,
+     "chars": 1095943
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8201.700000047684,
+     "t1": 8279.300000071526
+    }
+   ],
+   "longas": [
+    {
+     "t0": 94.70000004768372,
+     "d": 8163
+    }
+   ],
+   "prontoDom": 8505.300000071526
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 3,
+   "posicao": 0,
+   "memoriaLivreMB": 1417,
+   "cache": "frio",
+   "visivelMs": 8731,
+   "interativoMs": 8731,
+   "domContentLoadedMs": 8691,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8614,
+   "maiorTarefaMs": 8614,
+   "codificarMs": 273,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 183,
+     "t1": 8617.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 183.5,
+     "t1": 8344.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 186.10000002384186,
+     "t1": 2512.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2513,
+     "t1": 8344.399999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 3085.7000000476837,
+     "t1": 8087.600000023842
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 3085.7999999523163,
+     "t1": 8087.600000023842
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 3086,
+     "t1": 7415.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 3086.100000023842,
+     "t1": 5454.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 3086.2999999523163,
+     "t1": 4819.299999952316
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4819.5,
+     "t1": 5454.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5454.799999952316,
+     "t1": 7415.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 5455.200000047684,
+     "t1": 7199.399999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7416.299999952316,
+     "t1": 8087.600000023842
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7416.600000023842,
+     "t1": 7980
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 8089.100000023842,
+     "t1": 8323.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8344.700000047684,
+     "t1": 8617.399999976158,
+     "chars": 1111315
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 77.5,
+     "d": 8614
+    }
+   ],
+   "prontoDom": 8693.200000047684
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 3,
+   "posicao": 1,
+   "memoriaLivreMB": 1361,
+   "cache": "frio",
+   "visivelMs": 8105,
+   "interativoMs": 8105,
+   "domContentLoadedMs": 8060,
+   "recursosMs": 41,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7955,
+   "maiorTarefaMs": 7955,
+   "codificarMs": 257,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 259.1999999284744,
+     "t1": 7990.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 259.6999999284744,
+     "t1": 7733.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 262.60000002384186,
+     "t1": 2188.2999999523163
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2344.5,
+     "t1": 7506.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2481.399999976158,
+     "t1": 7506.5
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2481.600000023842,
+     "t1": 2513.1999999284744
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2513.1999999284744,
+     "t1": 7506.5
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2513.2999999523163,
+     "t1": 6836.299999952316
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2513.399999976158,
+     "t1": 4803.299999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 2514,
+     "t1": 4176.699999928474
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4176.899999976158,
+     "t1": 4803.299999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4764.899999976158,
+     "t1": 4791.299999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4764.899999976158,
+     "t1": 4791.199999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4793.199999928474,
+     "t1": 4793.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4803.5,
+     "t1": 6836.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 4804,
+     "t1": 6483.100000023842
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6700.600000023842,
+     "t1": 6829.399999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 6807.799999952316,
+     "t1": 6829.399999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 6807.799999952316,
+     "t1": 6829.399999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 6829.5,
+     "t1": 6829.699999928474
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6836.600000023842,
+     "t1": 7506.5
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6836.799999952316,
+     "t1": 7402.299999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7506.5,
+     "t1": 7714.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7733.100000023842,
+     "t1": 7990.399999976158,
+     "chars": 1298967
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 106.5,
+     "d": 7955
+    }
+   ],
+   "prontoDom": 8063.699999928474
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 3,
+   "posicao": 2,
+   "memoriaLivreMB": 1333,
+   "cache": "frio",
+   "visivelMs": 8419,
+   "interativoMs": 8419,
+   "domContentLoadedMs": 8375,
+   "recursosMs": 42,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8296,
+   "maiorTarefaMs": 8296,
+   "codificarMs": 303,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 181.39999997615814,
+     "t1": 8308.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 182,
+     "t1": 8005.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 184.60000002384186,
+     "t1": 2101.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2102,
+     "t1": 8005.100000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2652.5,
+     "t1": 7721.899999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2652.600000023842,
+     "t1": 2684.100000023842
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2684.2000000476837,
+     "t1": 7721.899999976158
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2684.399999976158,
+     "t1": 7058.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2684.5,
+     "t1": 5043.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 2684.899999976158,
+     "t1": 4422.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4422.800000071526,
+     "t1": 5043.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5006,
+     "t1": 5033.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5006,
+     "t1": 5033.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5035.800000071526,
+     "t1": 5036.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5043.700000047684,
+     "t1": 7058.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 5044,
+     "t1": 6724.200000047684
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6913.399999976158,
+     "t1": 7051.800000071526
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7029.200000047684,
+     "t1": 7051.800000071526
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7029.300000071526,
+     "t1": 7051.700000047684
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7051.800000071526,
+     "t1": 7051.899999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7058.800000071526,
+     "t1": 7721.899999976158
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7059,
+     "t1": 7620.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7723.300000071526,
+     "t1": 7979.899999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8005.5,
+     "t1": 8308.5,
+     "chars": 1122419
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 79.39999997615814,
+     "d": 8296
+    }
+   ],
+   "prontoDom": 8377
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 3,
+   "posicao": 3,
+   "memoriaLivreMB": 1325,
+   "cache": "frio",
+   "visivelMs": 2525,
+   "interativoMs": 2525,
+   "domContentLoadedMs": 2488,
+   "recursosMs": 39,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2412,
+   "maiorTarefaMs": 2412,
+   "codificarMs": 174,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 177,
+     "t1": 2414.2999999523163
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 177.29999995231628,
+     "t1": 2239.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 180,
+     "t1": 2083.7000000476837
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2239.899999976158,
+     "t1": 2414,
+     "chars": 1272355
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 76.29999995231628,
+     "d": 2412
+    }
+   ],
+   "prontoDom": 2489.7000000476837
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 3,
+   "posicao": 4,
+   "memoriaLivreMB": 1298,
+   "cache": "frio",
+   "visivelMs": 2949,
+   "interativoMs": 2949,
+   "domContentLoadedMs": 2905,
+   "recursosMs": 61,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2819,
+   "maiorTarefaMs": 2819,
+   "codificarMs": 190,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 200.10000002384186,
+     "t1": 2832.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 200.29999995231628,
+     "t1": 2642.1999999284744
+    },
+    {
+     "n": "elevacao",
+     "t0": 202.79999995231628,
+     "t1": 2080.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2080.899999976158,
+     "t1": 2641.899999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2642.1999999284744,
+     "t1": 2832.5,
+     "chars": 1102555
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 86.89999997615814,
+     "d": 2819
+    }
+   ],
+   "prontoDom": 2907
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 3,
+   "posicao": 5,
+   "memoriaLivreMB": 1320,
+   "cache": "frio",
+   "visivelMs": 7884,
+   "interativoMs": 7884,
+   "domContentLoadedMs": 7827,
+   "recursosMs": 42,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7750,
+   "maiorTarefaMs": 7750,
+   "codificarMs": 285,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 183.70000004768372,
+     "t1": 7742.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 184.10000002384186,
+     "t1": 7457.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 186.60000002384186,
+     "t1": 2087.2999999523163
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2240.5,
+     "t1": 7217
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2361.600000023842,
+     "t1": 7217
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2361.899999976158,
+     "t1": 7217
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2361.899999976158,
+     "t1": 6564.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2362,
+     "t1": 4659
+    },
+    {
+     "n": "elevacao",
+     "t0": 2362.399999976158,
+     "t1": 4030.2000000476837
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4030.2999999523163,
+     "t1": 4659
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4659.100000023842,
+     "t1": 6564.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 4659.399999976158,
+     "t1": 6341.200000047684
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6565.399999976158,
+     "t1": 7217
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6565.600000023842,
+     "t1": 7111.799999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7217.100000023842,
+     "t1": 7442.5
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7457.700000047684,
+     "t1": 7742.299999952316,
+     "chars": 1280615
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 79.10000002384186,
+     "d": 7750
+    }
+   ],
+   "prontoDom": 7830.200000047684
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 3,
+   "posicao": 6,
+   "memoriaLivreMB": 1348,
+   "cache": "frio",
+   "visivelMs": 8405,
+   "interativoMs": 8405,
+   "domContentLoadedMs": 8078,
+   "recursosMs": 43,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7988,
+   "maiorTarefaMs": 7988,
+   "codificarMs": 177,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 254.30000007152557,
+     "t1": 8024.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 254.60000002384186,
+     "t1": 7826.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 257.5,
+     "t1": 2143.100000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2143.600000023842,
+     "t1": 7826.400000095367
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2707.600000023842,
+     "t1": 7578.200000047684
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2707.8000000715256,
+     "t1": 7578.200000047684
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2707.9000000953674,
+     "t1": 6917.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2707.9000000953674,
+     "t1": 5076.800000071526
+    },
+    {
+     "n": "elevacao",
+     "t0": 2708.100000023842,
+     "t1": 4440.800000071526
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4440.900000095367,
+     "t1": 5076.800000071526
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5076.800000071526,
+     "t1": 6917.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 5077.200000047684,
+     "t1": 6723.100000023842
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6918,
+     "t1": 7578.200000047684
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6918.200000047684,
+     "t1": 7466.700000047684
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7580.5,
+     "t1": 7812.100000023842
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8006.900000095367,
+     "t1": 8023.700000047684
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8023.800000071526,
+     "t1": 8024
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7826.600000023842,
+     "t1": 8004,
+     "chars": 1095943
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8024.100000023842,
+     "t1": 8100.400000095367
+    }
+   ],
+   "longas": [
+    {
+     "t0": 90.90000009536743,
+     "d": 7988
+    }
+   ],
+   "prontoDom": 8316.600000023842
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 3,
+   "posicao": 7,
+   "memoriaLivreMB": 1341,
+   "cache": "frio",
+   "visivelMs": 2976,
+   "interativoMs": 2976,
+   "domContentLoadedMs": 2657,
+   "recursosMs": 40,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2588,
+   "maiorTarefaMs": 2588,
+   "codificarMs": 198,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 223.10000002384186,
+     "t1": 2601.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 223.29999995231628,
+     "t1": 2378.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 225.60000002384186,
+     "t1": 2079.2999999523163
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2226.600000023842,
+     "t1": 2371
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2344.2000000476837,
+     "t1": 2371
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2344.399999976158,
+     "t1": 2370.899999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2371,
+     "t1": 2371.5
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 2575.5,
+     "t1": 2601.600000023842
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 2601.600000023842,
+     "t1": 2601.899999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2378.399999976158,
+     "t1": 2572.2000000476837,
+     "chars": 1249483
+    },
+    {
+     "t0": 2596.7999999523163,
+     "t1": 2600.7000000476837,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 2601.899999976158,
+     "t1": 2674.899999976158
+    }
+   ],
+   "longas": [
+    {
+     "t0": 70.29999995231628,
+     "d": 2588
+    }
+   ],
+   "prontoDom": 2868.600000023842
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 3,
+   "posicao": 8,
+   "memoriaLivreMB": 1252,
+   "cache": "frio",
+   "visivelMs": 8864,
+   "interativoMs": 8864,
+   "domContentLoadedMs": 8625,
+   "recursosMs": 46,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8532,
+   "maiorTarefaMs": 8532,
+   "codificarMs": 190,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 276.39999997615814,
+     "t1": 8565.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 276.6999999284744,
+     "t1": 8341.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 279.39999997615814,
+     "t1": 2710.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2899.6999999284744,
+     "t1": 8137.299999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 3066.399999976158,
+     "t1": 8137.299999952316
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 3066.600000023842,
+     "t1": 8137.299999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 3066.6999999284744,
+     "t1": 7478.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 3066.7999999523163,
+     "t1": 5500.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 3067.1999999284744,
+     "t1": 4839.899999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4840.100000023842,
+     "t1": 5500.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5501.100000023842,
+     "t1": 7478.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 5501.399999976158,
+     "t1": 7249.899999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7479.100000023842,
+     "t1": 8137.299999952316
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7479.299999952316,
+     "t1": 8030.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 8137.399999976158,
+     "t1": 8335.100000023842
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8531,
+     "t1": 8564.600000023842
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8564.600000023842,
+     "t1": 8565
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8341.600000023842,
+     "t1": 8527.5,
+     "chars": 1263227
+    },
+    {
+     "t0": 8559.899999976158,
+     "t1": 8563.600000023842,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8565.100000023842,
+     "t1": 8644.199999928474
+    }
+   ],
+   "longas": [
+    {
+     "t0": 94.29999995231628,
+     "d": 8532
+    }
+   ],
+   "prontoDom": 8677.399999976158
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 3,
+   "posicao": 9,
+   "memoriaLivreMB": 1146,
+   "cache": "frio",
+   "visivelMs": 2914,
+   "interativoMs": 2914,
+   "domContentLoadedMs": 2876,
+   "recursosMs": 38,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2797,
+   "maiorTarefaMs": 2797,
+   "codificarMs": 209,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 179.69999992847443,
+     "t1": 2807.2999999523163
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 179.89999997615814,
+     "t1": 2598.5999999046326
+    },
+    {
+     "n": "elevacao",
+     "t0": 181.39999997615814,
+     "t1": 2266.7999999523163
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2418.0999999046326,
+     "t1": 2588.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2555.0999999046326,
+     "t1": 2588.5
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2555.399999976158,
+     "t1": 2588.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2588.5999999046326,
+     "t1": 2589.0999999046326
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2598.5999999046326,
+     "t1": 2807.0999999046326,
+     "chars": 1290819
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 79.79999995231628,
+     "d": 2797
+    }
+   ],
+   "prontoDom": 2877.6999999284744
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 3,
+   "posicao": 10,
+   "memoriaLivreMB": 1123,
+   "cache": "frio",
+   "visivelMs": 8905,
+   "interativoMs": 8905,
+   "domContentLoadedMs": 8633,
+   "recursosMs": 40,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8559,
+   "maiorTarefaMs": 8559,
+   "codificarMs": 164,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 255.39999997615814,
+     "t1": 8574.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 255.79999995231628,
+     "t1": 8386.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 258.59999990463257,
+     "t1": 2482.399999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2483,
+     "t1": 8386.599999904633
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 3031.5,
+     "t1": 8078.099999904633
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 3031.6999999284744,
+     "t1": 3058.5
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 3058.5,
+     "t1": 8078.099999904633
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 3058.6999999284744,
+     "t1": 7410.699999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 3058.6999999284744,
+     "t1": 5365
+    },
+    {
+     "n": "elevacao",
+     "t0": 3059,
+     "t1": 4726.299999952316
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4726.399999976158,
+     "t1": 5365
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5328.899999976158,
+     "t1": 5355.299999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5328.899999976158,
+     "t1": 5355.199999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5357.099999904633,
+     "t1": 5357.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5365.199999928474,
+     "t1": 7410.599999904633
+    },
+    {
+     "n": "elevacao",
+     "t0": 5366.199999928474,
+     "t1": 7078.599999904633
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 7277.5,
+     "t1": 7404.199999928474
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7382.699999928474,
+     "t1": 7404.199999928474
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7382.699999928474,
+     "t1": 7404.199999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7404.199999928474,
+     "t1": 7404.299999952316
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7411.599999904633,
+     "t1": 8078.099999904633
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7411.799999952316,
+     "t1": 7973.299999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 8079.5,
+     "t1": 8374.399999976158
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8553.699999928474,
+     "t1": 8574
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8574,
+     "t1": 8574.399999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8386.899999976158,
+     "t1": 8551,
+     "chars": 1076447
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8574.5,
+     "t1": 8656.799999952316
+    }
+   ],
+   "longas": [
+    {
+     "t0": 76.29999995231628,
+     "d": 8559
+    }
+   ],
+   "prontoDom": 8688.699999928474
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 3,
+   "posicao": 11,
+   "memoriaLivreMB": 1300,
+   "cache": "frio",
+   "visivelMs": 8681,
+   "interativoMs": 8681,
+   "domContentLoadedMs": 8332,
+   "recursosMs": 39,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8252,
+   "maiorTarefaMs": 8252,
+   "codificarMs": 184,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 223.89999997615814,
+     "t1": 8268.200000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 224.10000002384186,
+     "t1": 8041.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 226.39999997615814,
+     "t1": 2246.600000023842
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2399.899999976158,
+     "t1": 7820.600000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2536.7000000476837,
+     "t1": 7820.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2536.8000000715256,
+     "t1": 2575.3000000715256
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2575.3000000715256,
+     "t1": 7820.600000023842
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2575.399999976158,
+     "t1": 7155.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2575.600000023842,
+     "t1": 5030.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 2576.100000023842,
+     "t1": 4369.800000071526
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4370.100000023842,
+     "t1": 5030.5
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4989.600000023842,
+     "t1": 5019.200000047684
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4989.700000047684,
+     "t1": 5019.200000047684
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5021.300000071526,
+     "t1": 5021.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5030.700000047684,
+     "t1": 7155
+    },
+    {
+     "n": "elevacao",
+     "t0": 5031,
+     "t1": 6799.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 7016.700000047684,
+     "t1": 7148.300000071526
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7127.200000047684,
+     "t1": 7148.300000071526
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7127.200000047684,
+     "t1": 7148.300000071526
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7148.300000071526,
+     "t1": 7148.399999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7155.5,
+     "t1": 7820.600000023842
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7155.700000047684,
+     "t1": 7718.700000047684
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7820.600000023842,
+     "t1": 8032.399999976158
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8225.899999976158,
+     "t1": 8267.600000023842
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8267.700000047684,
+     "t1": 8268.100000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8041.5,
+     "t1": 8222.300000071526,
+     "chars": 1240163
+    },
+    {
+     "t0": 8263.800000071526,
+     "t1": 8266.800000071526,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8268.200000047684,
+     "t1": 8352.899999976158
+    }
+   ],
+   "longas": [
+    {
+     "t0": 82.60000002384186,
+     "d": 8252
+    }
+   ],
+   "prontoDom": 8549
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 3,
+   "posicao": 12,
+   "memoriaLivreMB": 1375,
+   "cache": "frio",
+   "visivelMs": 3310,
+   "interativoMs": 3310,
+   "domContentLoadedMs": 3095,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 3022,
+   "maiorTarefaMs": 3022,
+   "codificarMs": 234,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 220.19999992847443,
+     "t1": 3039.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 220.5,
+     "t1": 2792.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 222.69999992847443,
+     "t1": 2191.100000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2191.6999999284744,
+     "t1": 2791.7999999523163
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2745.399999976158,
+     "t1": 2775.1999999284744
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2745.600000023842,
+     "t1": 2775.1999999284744
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2777.100000023842,
+     "t1": 2777.5
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 3029.100000023842,
+     "t1": 3039.600000023842
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 3039.600000023842,
+     "t1": 3039.899999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2792.100000023842,
+     "t1": 3026.100000023842,
+     "chars": 1083271
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 3040.100000023842,
+     "t1": 3112.6999999284744
+    }
+   ],
+   "longas": [
+    {
+     "t0": 73.79999995231628,
+     "d": 3022
+    }
+   ],
+   "prontoDom": 3242.100000023842
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 3,
+   "posicao": 13,
+   "memoriaLivreMB": 1451,
+   "cache": "frio",
+   "visivelMs": 3442,
+   "interativoMs": 3442,
+   "domContentLoadedMs": 3404,
+   "recursosMs": 38,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 3321,
+   "maiorTarefaMs": 3321,
+   "codificarMs": 230,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 203.90000009536743,
+     "t1": 3328.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 204.20000004768372,
+     "t1": 3098.100000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 205.80000007152557,
+     "t1": 2426.2000000476837
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2426.7000000476837,
+     "t1": 3097.9000000953674
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 3047.5,
+     "t1": 3079
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 3047.600000023842,
+     "t1": 3079
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 3081.100000023842,
+     "t1": 3081.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 3098.2000000476837,
+     "t1": 3328.5,
+     "chars": 1113731
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 84.10000002384186,
+     "d": 3321
+    }
+   ],
+   "prontoDom": 3406.100000023842
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 4,
+   "posicao": 0,
+   "memoriaLivreMB": 1359,
+   "cache": "frio",
+   "visivelMs": 8887,
+   "interativoMs": 8887,
+   "domContentLoadedMs": 8839,
+   "recursosMs": 38,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8763,
+   "maiorTarefaMs": 8763,
+   "codificarMs": 312,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 180.89999997615814,
+     "t1": 8753.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 181.5,
+     "t1": 8440.5
+    },
+    {
+     "n": "elevacao",
+     "t0": 184,
+     "t1": 2391
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2391.5999999046326,
+     "t1": 8440.299999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2958.399999976158,
+     "t1": 8122.799999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2958.5,
+     "t1": 2986.5
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2986.5,
+     "t1": 8122.799999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2986.5999999046326,
+     "t1": 7455.399999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2986.7999999523163,
+     "t1": 5331.799999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 2987.2999999523163,
+     "t1": 4690.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4690.699999928474,
+     "t1": 5331.799999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5293.699999928474,
+     "t1": 5321
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5293.699999928474,
+     "t1": 5321
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5323.299999952316,
+     "t1": 5323.599999904633
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5332,
+     "t1": 7455.299999952316
+    },
+    {
+     "n": "elevacao",
+     "t0": 5332.599999904633,
+     "t1": 7109.699999928474
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 7305.799999952316,
+     "t1": 7447.299999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7423,
+     "t1": 7447.299999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7423,
+     "t1": 7447.299999952316
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7447.299999952316,
+     "t1": 7447.5
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7455.899999976158,
+     "t1": 8122.799999952316
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7456.099999904633,
+     "t1": 8023.899999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 8124.299999952316,
+     "t1": 8417
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8440.599999904633,
+     "t1": 8752.799999952316,
+     "chars": 1122419
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 77.89999997615814,
+     "d": 8763
+    }
+   ],
+   "prontoDom": 8842.599999904633
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 4,
+   "posicao": 1,
+   "memoriaLivreMB": 1362,
+   "cache": "frio",
+   "visivelMs": 8288,
+   "interativoMs": 8288,
+   "domContentLoadedMs": 8241,
+   "recursosMs": 42,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8162,
+   "maiorTarefaMs": 8162,
+   "codificarMs": 305,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 193.29999995231628,
+     "t1": 8169.599999904633
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 193.79999995231628,
+     "t1": 7864.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 196.39999997615814,
+     "t1": 2130.5999999046326
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2131.1999999284744,
+     "t1": 7863.899999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2684.1999999284744,
+     "t1": 7555.699999928474
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2684.2999999523163,
+     "t1": 7555.699999928474
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2684.399999976158,
+     "t1": 6894.699999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2684.5,
+     "t1": 5013
+    },
+    {
+     "n": "elevacao",
+     "t0": 2685,
+     "t1": 4413
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4413.099999904633,
+     "t1": 5013
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5013.199999928474,
+     "t1": 6894.599999904633
+    },
+    {
+     "n": "elevacao",
+     "t0": 5013.5,
+     "t1": 6688.599999904633
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6895.199999928474,
+     "t1": 7555.699999928474
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6895.299999952316,
+     "t1": 7448.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7557.799999952316,
+     "t1": 7839.799999952316
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7864.299999952316,
+     "t1": 8169.399999976158,
+     "chars": 1111315
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 79.79999995231628,
+     "d": 8162
+    }
+   ],
+   "prontoDom": 8243.5
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 4,
+   "posicao": 2,
+   "memoriaLivreMB": 1403,
+   "cache": "frio",
+   "visivelMs": 7948,
+   "interativoMs": 7948,
+   "domContentLoadedMs": 7901,
+   "recursosMs": 33,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7830,
+   "maiorTarefaMs": 7830,
+   "codificarMs": 237,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 183,
+     "t1": 7834.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 183.5,
+     "t1": 7597.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 186.10000002384186,
+     "t1": 2165.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2311.100000023842,
+     "t1": 7394.799999952316
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2447.100000023842,
+     "t1": 7394.799999952316
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2447.2999999523163,
+     "t1": 7394.799999952316
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2447.399999976158,
+     "t1": 6738.699999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2447.600000023842,
+     "t1": 4792.199999928474
+    },
+    {
+     "n": "elevacao",
+     "t0": 2448.5,
+     "t1": 4142.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4142.799999952316,
+     "t1": 4792.199999928474
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4792.399999976158,
+     "t1": 6738.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 4792.699999928474,
+     "t1": 6517.399999976158
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6739,
+     "t1": 7394.799999952316
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6739.199999928474,
+     "t1": 7289.199999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7394.899999976158,
+     "t1": 7583.699999928474
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7597.399999976158,
+     "t1": 7834.100000023842,
+     "chars": 1280615
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 71.39999997615814,
+     "d": 7830
+    }
+   ],
+   "prontoDom": 7903.5
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 4,
+   "posicao": 3,
+   "memoriaLivreMB": 1372,
+   "cache": "frio",
+   "visivelMs": 2549,
+   "interativoMs": 2549,
+   "domContentLoadedMs": 2511,
+   "recursosMs": 41,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2433,
+   "maiorTarefaMs": 2433,
+   "codificarMs": 182,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 195.39999997615814,
+     "t1": 2440.5999999046326
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 195.59999990463257,
+     "t1": 2258.6999999284744
+    },
+    {
+     "n": "elevacao",
+     "t0": 198.19999992847443,
+     "t1": 2107.6999999284744
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2258.6999999284744,
+     "t1": 2440.399999976158,
+     "chars": 1272355
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 78.89999997615814,
+     "d": 2433
+    }
+   ],
+   "prontoDom": 2512.5999999046326
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 4,
+   "posicao": 4,
+   "memoriaLivreMB": 1360,
+   "cache": "frio",
+   "visivelMs": 8931,
+   "interativoMs": 8931,
+   "domContentLoadedMs": 8605,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8536,
+   "maiorTarefaMs": 8536,
+   "codificarMs": 171,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 225.10000002384186,
+     "t1": 8546.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 225.40000009536743,
+     "t1": 8350.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 227.60000002384186,
+     "t1": 2068.8000000715256
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2069.600000023842,
+     "t1": 8350.400000095367
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2621.4000000953674,
+     "t1": 8074.800000071526
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2621.600000023842,
+     "t1": 2654.9000000953674
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2654.9000000953674,
+     "t1": 8074.800000071526
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2655.100000023842,
+     "t1": 7401.800000071526
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2655.2000000476837,
+     "t1": 5367.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 2655.600000023842,
+     "t1": 4646.300000071526
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4646.400000095367,
+     "t1": 5367.700000047684
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 5329.200000047684,
+     "t1": 5357.100000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 5329.200000047684,
+     "t1": 5357.100000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 5359.5,
+     "t1": 5359.900000095367
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5367.900000095367,
+     "t1": 7401.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 5368.300000071526,
+     "t1": 7069.5
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 7264.700000047684,
+     "t1": 7394.800000071526
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 7373.100000023842,
+     "t1": 7394.800000071526
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 7373.100000023842,
+     "t1": 7394.800000071526
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7394.800000071526,
+     "t1": 7394.900000095367
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 7402.200000047684,
+     "t1": 8074.800000071526
+    },
+    {
+     "n": "construirCampos",
+     "t0": 7402.400000095367,
+     "t1": 7968.600000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 8076.200000047684,
+     "t1": 8335.800000071526
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8524.400000095367,
+     "t1": 8546.200000047684
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8546.200000047684,
+     "t1": 8546.5
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 8350.600000023842,
+     "t1": 8521.400000095367,
+     "chars": 1076447
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8546.700000047684,
+     "t1": 8629.100000023842
+    }
+   ],
+   "longas": [
+    {
+     "t0": 70.40000009536743,
+     "d": 8536
+    }
+   ],
+   "prontoDom": 8833.900000095367
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 4,
+   "posicao": 5,
+   "memoriaLivreMB": 1328,
+   "cache": "frio",
+   "visivelMs": 8097,
+   "interativoMs": 8097,
+   "domContentLoadedMs": 8052,
+   "recursosMs": 31,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7984,
+   "maiorTarefaMs": 7984,
+   "codificarMs": 259,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 169,
+     "t1": 7986.200000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 169.20000004768372,
+     "t1": 7726.800000071526
+    },
+    {
+     "n": "elevacao",
+     "t0": 171.20000004768372,
+     "t1": 2121
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2268.7000000476837,
+     "t1": 7498.400000095367
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2406.7000000476837,
+     "t1": 7498.400000095367
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2406.9000000953674,
+     "t1": 2438.3000000715256
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2438.4000000953674,
+     "t1": 7498.400000095367
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2438.5,
+     "t1": 6826.400000095367
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2438.600000023842,
+     "t1": 4772.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 2439,
+     "t1": 4127.900000095367
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4128.100000023842,
+     "t1": 4772.700000047684
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4735.200000047684,
+     "t1": 4763
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4735.200000047684,
+     "t1": 4763
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4765,
+     "t1": 4765.400000095367
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4772.800000071526,
+     "t1": 6826.300000071526
+    },
+    {
+     "n": "elevacao",
+     "t0": 4773.900000095367,
+     "t1": 6472.600000023842
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6690.800000071526,
+     "t1": 6819.800000071526
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 6797.900000095367,
+     "t1": 6819.800000071526
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 6797.900000095367,
+     "t1": 6819.800000071526
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 6819.800000071526,
+     "t1": 6819.900000095367
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6826.700000047684,
+     "t1": 7498.400000095367
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6826.900000095367,
+     "t1": 7393.700000047684
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7498.400000095367,
+     "t1": 7709.300000071526
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7726.900000095367,
+     "t1": 7986.200000047684,
+     "chars": 1298967
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 69.80000007152557,
+     "d": 7984
+    }
+   ],
+   "prontoDom": 8055.5
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 4,
+   "posicao": 6,
+   "memoriaLivreMB": 1315,
+   "cache": "frio",
+   "visivelMs": 8402,
+   "interativoMs": 8402,
+   "domContentLoadedMs": 8078,
+   "recursosMs": 50,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 7990,
+   "maiorTarefaMs": 7990,
+   "codificarMs": 203,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 251.5,
+     "t1": 8008
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 251.80000007152557,
+     "t1": 7765.800000071526
+    },
+    {
+     "n": "elevacao",
+     "t0": 254.30000007152557,
+     "t1": 2313.899999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2468.5,
+     "t1": 7562.200000047684
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2614.600000023842,
+     "t1": 7562.200000047684
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2614.8000000715256,
+     "t1": 7562.200000047684
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2614.899999976158,
+     "t1": 6901.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2615.100000023842,
+     "t1": 4982.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 2615.3000000715256,
+     "t1": 4331.200000047684
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4331.300000071526,
+     "t1": 4982.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4982.899999976158,
+     "t1": 6901.600000023842
+    },
+    {
+     "n": "elevacao",
+     "t0": 4983.200000047684,
+     "t1": 6678.200000047684
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6902.100000023842,
+     "t1": 7562.200000047684
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6902.300000071526,
+     "t1": 7458.300000071526
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7562.300000071526,
+     "t1": 7757.600000023842
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 7968.800000071526,
+     "t1": 8007.700000047684
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8007.700000047684,
+     "t1": 8008
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7765.899999976158,
+     "t1": 7965.100000023842,
+     "chars": 1263227
+    },
+    {
+     "t0": 8003.399999976158,
+     "t1": 8006.700000047684,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8008.100000023842,
+     "t1": 8098.100000023842
+    }
+   ],
+   "longas": [
+    {
+     "t0": 90.60000002384186,
+     "d": 7990
+    }
+   ],
+   "prontoDom": 8143.899999976158
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 4,
+   "posicao": 7,
+   "memoriaLivreMB": 1280,
+   "cache": "frio",
+   "visivelMs": 3137,
+   "interativoMs": 3137,
+   "domContentLoadedMs": 3100,
+   "recursosMs": 36,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 3027,
+   "maiorTarefaMs": 3027,
+   "codificarMs": 249,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 161.5,
+     "t1": 3029.1999999284744
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 161.69999992847443,
+     "t1": 2780.2999999523163
+    },
+    {
+     "n": "elevacao",
+     "t0": 163.29999995231628,
+     "t1": 2160
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2160.5,
+     "t1": 2780.100000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2728.600000023842,
+     "t1": 2760.600000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2728.6999999284744,
+     "t1": 2760.5
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2762.100000023842,
+     "t1": 2762.600000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2780.2999999523163,
+     "t1": 3029.1999999284744,
+     "chars": 1113731
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 74.39999997615814,
+     "d": 3027
+    }
+   ],
+   "prontoDom": 3101.899999976158
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 4,
+   "posicao": 8,
+   "memoriaLivreMB": 1262,
+   "cache": "frio",
+   "visivelMs": 3038,
+   "interativoMs": 3038,
+   "domContentLoadedMs": 2994,
+   "recursosMs": 63,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2908,
+   "maiorTarefaMs": 2908,
+   "codificarMs": 202,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 227.89999997615814,
+     "t1": 2924.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 228.10000002384186,
+     "t1": 2722.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 230.80000007152557,
+     "t1": 2143.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2143.899999976158,
+     "t1": 2721.899999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2722.399999976158,
+     "t1": 2924.3000000715256,
+     "chars": 1102555
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 87.70000004768372,
+     "d": 2908
+    }
+   ],
+   "prontoDom": 2996.2000000476837
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 4,
+   "posicao": 9,
+   "memoriaLivreMB": 1266,
+   "cache": "frio",
+   "visivelMs": 8420,
+   "interativoMs": 8420,
+   "domContentLoadedMs": 8118,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8046,
+   "maiorTarefaMs": 8046,
+   "codificarMs": 188,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 232.19999992847443,
+     "t1": 8052.599999904633
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 232.5,
+     "t1": 7821.599999904633
+    },
+    {
+     "n": "elevacao",
+     "t0": 234.89999997615814,
+     "t1": 2171.399999976158
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2321,
+     "t1": 7619
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2459.6999999284744,
+     "t1": 7619
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2459.7999999523163,
+     "t1": 2491.399999976158
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2491.399999976158,
+     "t1": 7619
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2491.5999999046326,
+     "t1": 6947.899999976158
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2491.6999999284744,
+     "t1": 4896.599999904633
+    },
+    {
+     "n": "elevacao",
+     "t0": 2492,
+     "t1": 4239.5
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4239.699999928474,
+     "t1": 4896.599999904633
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 4859.199999928474,
+     "t1": 4886.799999952316
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 4859.199999928474,
+     "t1": 4886.699999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 4888.699999928474,
+     "t1": 4889.099999904633
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 4896.699999928474,
+     "t1": 6947.599999904633
+    },
+    {
+     "n": "elevacao",
+     "t0": 4897,
+     "t1": 6591.699999928474
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 6810.299999952316,
+     "t1": 6941.199999928474
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 6920.199999928474,
+     "t1": 6941.199999928474
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 6920.199999928474,
+     "t1": 6941.099999904633
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 6941.199999928474,
+     "t1": 6941.299999952316
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6949,
+     "t1": 7619
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6949.199999928474,
+     "t1": 7516.199999928474
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7619,
+     "t1": 7813.199999928474
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8009.799999952316,
+     "t1": 8052.099999904633
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8052.099999904633,
+     "t1": 8052.5
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7821.699999928474,
+     "t1": 8006.699999928474,
+     "chars": 1240163
+    },
+    {
+     "t0": 8048,
+     "t1": 8051.099999904633,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8052.599999904633,
+     "t1": 8143.299999952316
+    }
+   ],
+   "longas": [
+    {
+     "t0": 73.39999997615814,
+     "d": 8046
+    }
+   ],
+   "prontoDom": 8190.299999952316
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 4,
+   "posicao": 10,
+   "memoriaLivreMB": 1345,
+   "cache": "frio",
+   "visivelMs": 8460,
+   "interativoMs": 8460,
+   "domContentLoadedMs": 8197,
+   "recursosMs": 37,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 8124,
+   "maiorTarefaMs": 8124,
+   "codificarMs": 183,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 216.30000007152557,
+     "t1": 8141.200000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 216.60000002384186,
+     "t1": 7938.200000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 218.70000004768372,
+     "t1": 2152.600000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2153,
+     "t1": 7937.899999976158
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2708.600000023842,
+     "t1": 7644.700000047684
+    },
+    {
+     "n": "planejar:adarlan",
+     "t0": 2708.8000000715256,
+     "t1": 7644.700000047684
+    },
+    {
+     "n": "relevoDeAmbosOsModos",
+     "t0": 2708.899999976158,
+     "t1": 6989.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 2708.899999976158,
+     "t1": 5046.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 2709.2000000476837,
+     "t1": 4437.100000023842
+    },
+    {
+     "n": "paintColorido",
+     "t0": 4437.200000047684,
+     "t1": 5046.700000047684
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 5047,
+     "t1": 6989.700000047684
+    },
+    {
+     "n": "elevacao",
+     "t0": 5047.300000071526,
+     "t1": 6787
+    },
+    {
+     "n": "planejarDistribuicao",
+     "t0": 6990.300000071526,
+     "t1": 7644.700000047684
+    },
+    {
+     "n": "construirCampos",
+     "t0": 6990.5,
+     "t1": 7533.399999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 7646.399999976158,
+     "t1": 7921.600000023842
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 8124.399999976158,
+     "t1": 8140.800000071526
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 8140.899999976158,
+     "t1": 8141.200000047684
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 7938.200000047684,
+     "t1": 8121.600000023842,
+     "chars": 1095943
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 8141.300000071526,
+     "t1": 8216.600000023842
+    }
+   ],
+   "longas": [
+    {
+     "t0": 76,
+     "d": 8124
+    }
+   ],
+   "prontoDom": 8238
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 4,
+   "posicao": 11,
+   "memoriaLivreMB": 1326,
+   "cache": "frio",
+   "visivelMs": 2695,
+   "interativoMs": 2695,
+   "domContentLoadedMs": 2655,
+   "recursosMs": 33,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2591,
+   "maiorTarefaMs": 2591,
+   "codificarMs": 208,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "overlayUrl",
+     "t0": 149.5,
+     "t1": 2585.600000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 149.79999995231628,
+     "t1": 2377.2000000476837
+    },
+    {
+     "n": "elevacao",
+     "t0": 151.10000002384186,
+     "t1": 2048
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2199.600000023842,
+     "t1": 2366.2999999523163
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2334.5,
+     "t1": 2366.2999999523163
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2334.7000000476837,
+     "t1": 2366.2999999523163
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2366.399999976158,
+     "t1": 2366.899999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2377.2999999523163,
+     "t1": 2585.399999976158,
+     "chars": 1290819
+    }
+   ],
+   "decodificar": [],
+   "longas": [
+    {
+     "t0": 64.89999997615814,
+     "d": 2591
+    }
+   ],
+   "prontoDom": 2657
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 4,
+   "posicao": 12,
+   "memoriaLivreMB": 1352,
+   "cache": "frio",
+   "visivelMs": 2969,
+   "interativoMs": 2969,
+   "domContentLoadedMs": 2762,
+   "recursosMs": 40,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2687,
+   "maiorTarefaMs": 2687,
+   "codificarMs": 206,
+   "codificacoes": 2,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 263.6999999284744,
+     "t1": 2707.100000023842
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 264.10000002384186,
+     "t1": 2475.399999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 267.2999999523163,
+     "t1": 2174.5
+    },
+    {
+     "n": "planejarClassico",
+     "t0": 2324.399999976158,
+     "t1": 2468.100000023842
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2441.1999999284744,
+     "t1": 2468.100000023842
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2441.2999999523163,
+     "t1": 2468.100000023842
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2468.1999999284744,
+     "t1": 2468.600000023842
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 2680.6999999284744,
+     "t1": 2706.6999999284744
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 2706.6999999284744,
+     "t1": 2707.100000023842
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2475.5,
+     "t1": 2677.1999999284744,
+     "chars": 1249483
+    },
+    {
+     "t0": 2701.899999976158,
+     "t1": 2705.7999999523163,
+     "chars": 46342
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 2707.100000023842,
+     "t1": 2785.1999999284744
+    }
+   ],
+   "longas": [
+    {
+     "t0": 77.69999992847443,
+     "d": 2687
+    }
+   ],
+   "prontoDom": 2799
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 4,
+   "posicao": 13,
+   "memoriaLivreMB": 1359,
+   "cache": "frio",
+   "visivelMs": 3147,
+   "interativoMs": 3147,
+   "domContentLoadedMs": 2942,
+   "recursosMs": 34,
+   "bytesTransferidos": 467995,
+   "tarefasLongas": 1,
+   "somaTarefasLongasMs": 2876,
+   "maiorTarefaMs": 2876,
+   "codificarMs": 192,
+   "codificacoes": 1,
+   "spans": [
+    {
+     "n": "criarCapa",
+     "t0": 242.79999995231628,
+     "t1": 2890.5
+    },
+    {
+     "n": "renderTerrain",
+     "t0": 243.09999990463257,
+     "t1": 2684.899999976158
+    },
+    {
+     "n": "elevacao",
+     "t0": 245.29999995231628,
+     "t1": 2082.399999976158
+    },
+    {
+     "n": "paintColorido",
+     "t0": 2082.899999976158,
+     "t1": 2684.6999999284744
+    },
+    {
+     "n": "planejarBiomas",
+     "t0": 2631.1999999284744,
+     "t1": 2668.399999976158
+    },
+    {
+     "n": "planejar:terrasen",
+     "t0": 2631.399999976158,
+     "t1": 2668.399999976158
+    },
+    {
+     "n": "desenharFundos",
+     "t0": 2670.1999999284744,
+     "t1": 2670.5
+    },
+    {
+     "n": "construirSvgBiomas",
+     "t0": 2880.2999999523163,
+     "t1": 2890.0999999046326
+    },
+    {
+     "n": "inserirSvg",
+     "t0": 2890.1999999284744,
+     "t1": 2890.399999976158
+    }
+   ],
+   "codificar": [
+    {
+     "t0": 2684.899999976158,
+     "t1": 2876.7999999523163,
+     "chars": 1083271
+    }
+   ],
+   "decodificar": [
+    {
+     "t0": 2890.5,
+     "t1": 2963.2999999523163
+    }
+   ],
+   "longas": [
+    {
+     "t0": 67.39999997615814,
+     "d": 2876
+    }
+   ],
+   "prontoDom": 3079.899999976158
+  }
+ ],
+ "terminado": "2026-12-10T01:20:44.539Z"
+}
