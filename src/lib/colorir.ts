@@ -4,6 +4,7 @@ import { desenharGlifo } from './biomas/glifos'
 import type { EntradaBioma } from './biomas/bioma'
 import { aplicarPaletas, desenharFundos, filtrarSubstituidos, planejarBiomas, type BiomaAtivo, type BiomaQualquer, type OpcoesBiomas, type PlanoDeBioma } from './biomas/registro'
 import { ativos, catmullRom, criarObstaculos, dentroDoPoligono, lagoPoligono, rioPontos, type HidroAtiva, type Obstaculos } from './hidrografia'
+import type { Gerador } from './geografia'
 
 /**
  * Coloured painter, following the project's art direction guide.
@@ -55,12 +56,29 @@ export interface PaintCtx {
   H: number
   elev: Float32Array
   at: (x: number, y: number) => number
-  rnd: () => number
+  rnd: Gerador
   noise: (x: number, y: number) => number
   /** Active lakes and rivers read from the printed map; defaults to the highest-confidence tier. */
   hidro?: HidroAtiva
   /** Refined biomes (Terrasen is the only real one): active biomes, registry and the plan callback. */
   biomas?: OpcoesBiomas
+}
+
+/**
+ * Takes the paper grain out of the map's random stream: one value per pixel, the first thing either painter draws. The painter reads
+ * its grain from the returned generator and `rnd` is left right after it; code that only plans symbols calls this and ignores the result.
+ */
+export function reservarGrao(rnd: Gerador, W: number, H: number): Gerador {
+  const grao = rnd.clonar()
+  rnd.pular(W * H)
+  return grao
+}
+
+/** Lakes, river courses and the water obstacles of a terrain. The same in both modes. */
+export function hidrografiaDoTerreno(t: Pick<PaintCtx, 'W' | 'H' | 'at' | 'noise'>, hidro: HidroAtiva) {
+  const lagos = hidro.lagos.map((l) => lagoPoligono(l, t.W, t.H))
+  const rios = [...tracarRios(t, hidro.substituidos).map((r) => r.pts), ...hidro.rios.map((r) => rioPontos(r, t.W, t.H, t.at))]
+  return { lagos, rios, obst: criarObstaculos(lagos, rios) }
 }
 
 const INK: RGB = [64, 56, 45] // #40382D from the guide
@@ -157,6 +175,7 @@ export function paintColorido(p: PaintCtx) {
   const field = buildField(W, H, noise, zonasUsadas)
   const img = ctx.createImageData(W, H)
   const d = img.data
+  const grao = reservarGrao(rnd, W, H)
 
   const sea = {
     costeiro: hex(B.mar.padrao.costeiro),
@@ -174,7 +193,7 @@ export function paintColorido(p: PaintCtx) {
     for (let x = 0; x < W; x++) {
       const e = elev[y * W + x]!
       const i = (y * W + x) * 4
-      const grain = (rnd() - 0.5) * GRAO_PIXEL.cor
+      const grain = (grao() - 0.5) * GRAO_PIXEL.cor
       let r: number
       let g: number
       let b: number
@@ -239,13 +258,10 @@ export function paintColorido(p: PaintCtx) {
   }
   ctx.putImageData(img, 0, 0)
 
-  const hidro = p.hidro ?? ativos('alta')
-  const lagos = hidro.lagos.map((l) => lagoPoligono(l, W, H))
-  const rios = [...tracarRios(p, hidro.substituidos).map((r) => r.pts), ...hidro.rios.map((r) => rioPontos(r, W, H, at))]
-  const obst = criarObstaculos(lagos, rios)
+  const { lagos, rios, obst } = hidrografiaDoTerreno(p, p.hidro ?? ativos('alta'))
   const planos = biomasAtivos.length ? planejarBiomas(biomasAtivos, { W, H, at, noise, obst, field, zonas: zonasUsadas, relevoPadrao: p.biomas?.relevoPadrao }, p.biomas?.registro).planos : undefined
   if (planos) p.biomas?.aoPlanejar?.(planos)
-  drawWaves(p)
+  desenharOndas(ctx, planejarOndas(p))
   if (planos) desenharFundos(ctx, planos, 'cor')
   for (const poly of lagos) drawLake(ctx, poly)
   drawRiverSet(ctx, rios)
@@ -255,10 +271,16 @@ export function paintColorido(p: PaintCtx) {
   desenharVinheta(ctx, W, H, 'cor')
 }
 
-/** Small sepia wave strokes spread over the water. */
-function drawWaves({ ctx, W, H, at, rnd }: PaintCtx) {
-  ctx.lineCap = 'round'
-  ctx.lineWidth = 1.5
+interface Onda {
+  x: number
+  y: number
+  s: number
+  alfa: number
+}
+
+/** Decides where the wave strokes go. Every random draw of the waves happens here, and nothing is drawn. */
+export function planejarOndas({ W, H, at, rnd }: Pick<PaintCtx, 'W' | 'H' | 'at' | 'rnd'>): Onda[] {
+  const ondas: Onda[] = []
   const step = 34
   for (let gy = 70; gy < H - 70; gy += step) {
     for (let gx = 70; gx < W - 70; gx += step) {
@@ -268,13 +290,23 @@ function drawWaves({ ctx, W, H, at, rnd }: PaintCtx) {
       if (e > -0.06) continue
       if (rnd() > 0.5) continue
       const s = 7 + rnd() * 6
-      ctx.strokeStyle = css(INK, 0.26 + rnd() * 0.12)
-      ctx.beginPath()
-      ctx.moveTo(x - s, y)
-      ctx.quadraticCurveTo(x - s / 2, y - s * 0.55, x, y)
-      ctx.quadraticCurveTo(x + s / 2, y + s * 0.55, x + s, y)
-      ctx.stroke()
+      ondas.push({ x, y, s, alfa: 0.26 + rnd() * 0.12 })
     }
+  }
+  return ondas
+}
+
+/** Small sepia wave strokes spread over the water. */
+function desenharOndas(ctx: CanvasRenderingContext2D, ondas: readonly Onda[]) {
+  ctx.lineCap = 'round'
+  ctx.lineWidth = 1.5
+  for (const { x, y, s, alfa } of ondas) {
+    ctx.strokeStyle = css(INK, alfa)
+    ctx.beginPath()
+    ctx.moveTo(x - s, y)
+    ctx.quadraticCurveTo(x - s / 2, y - s * 0.55, x, y)
+    ctx.quadraticCurveTo(x + s / 2, y + s * 0.55, x + s, y)
+    ctx.stroke()
   }
 }
 

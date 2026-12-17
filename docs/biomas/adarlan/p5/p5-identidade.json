@@ -1,0 +1,321 @@
+{
+ "normal|cor|nenhum|padrao": {
+  "normal": {
+   "raster": "ce9f21027a9704e6",
+   "svg": null
+  },
+  "diag": {
+   "raster": "ce9f21027a9704e6",
+   "svg": null
+  },
+  "spans": [
+   "overlayUrl",
+   "renderTerrain",
+   "elevacao",
+   "paintColorido"
+  ],
+  "identico": true
+ },
+ "normal|sepia|nenhum|padrao": {
+  "normal": {
+   "raster": "7d79a020f47287c8",
+   "svg": null
+  },
+  "diag": {
+   "raster": "7d79a020f47287c8",
+   "svg": null
+  },
+  "spans": [
+   "overlayUrl",
+   "renderTerrain",
+   "elevacao"
+  ],
+  "identico": true
+ },
+ "normal|cor|terrasen|vetor": {
+  "normal": {
+   "raster": "f852fe3c41d3429a",
+   "svg": "cf91491356ed4a97"
+  },
+  "diag": {
+   "raster": "f852fe3c41d3429a",
+   "svg": "cf91491356ed4a97"
+  },
+  "spans": [
+   "criarCapa",
+   "renderTerrain",
+   "elevacao",
+   "paintColorido",
+   "planejarBiomas",
+   "planejar:terrasen",
+   "desenharFundos",
+   "construirSvgBiomas",
+   "inserirSvg"
+  ],
+  "identico": true
+ },
+ "normal|sepia|terrasen|vetor": {
+  "normal": {
+   "raster": "ca79a2e1d48e5066",
+   "svg": "4379665043eb4c77"
+  },
+  "diag": {
+   "raster": "ca79a2e1d48e5066",
+   "svg": "4379665043eb4c77"
+  },
+  "spans": [
+   "criarCapa",
+   "renderTerrain",
+   "elevacao",
+   "planejarClassico",
+   "planejarBiomas",
+   "planejar:terrasen",
+   "desenharFundos",
+   "construirSvgBiomas",
+   "inserirSvg"
+  ],
+  "identico": true
+ },
+ "normal|cor|terrasen|raster": {
+  "normal": {
+   "raster": "8c96ce99c81674a4",
+   "svg": null
+  },
+  "diag": {
+   "raster": "8c96ce99c81674a4",
+   "svg": null
+  },
+  "spans": [
+   "overlayUrl",
+   "renderTerrain",
+   "elevacao",
+   "paintColorido",
+   "planejarBiomas",
+   "planejar:terrasen",
+   "desenharFundos"
+  ],
+  "identico": true
+ },
+ "normal|sepia|terrasen|raster": {
+  "normal": {
+   "raster": "5a6926ae451a4a3b",
+   "svg": null
+  },
+  "diag": {
+   "raster": "5a6926ae451a4a3b",
+   "svg": null
+  },
+  "spans": [
+   "overlayUrl",
+   "renderTerrain",
+   "elevacao",
+   "planejarClassico",
+   "planejarBiomas",
+   "planejar:terrasen",
+   "desenharFundos"
+  ],
+  "identico": true
+ },
+ "normal|cor|adarlan|vetor": {
+  "normal": {
+   "raster": "33cec9756ee09c3b",
+   "svg": "f2207d65bb2de1c6"
+  },
+  "diag": {
+   "raster": "33cec9756ee09c3b",
+   "svg": "f2207d65bb2de1c6"
+  },
+  "spans": [
+   "criarCapa",
+   "renderTerrain",
+   "elevacao",
+   "paintColorido",
+   "planejarBiomas",
+   "planejar:adarlan",
+   "relevoDeAmbosOsModos",
+   "planejarDistribuicao",
+   "construirCampos",
+   "desenharFundos",
+   "construirSvgBiomas",
+   "inserirSvg"
+  ],
+  "identico": true
+ },
+ "normal|sepia|adarlan|vetor": {
+  "normal": {
+   "raster": "e62454bc7dcfbcf9",
+   "svg": "ead566ad20096724"
+  },
+  "diag": {
+   "raster": "e62454bc7dcfbcf9",
+   "svg": "ead566ad20096724"
+  },
+  "spans": [
+   "criarCapa",
+   "renderTerrain",
+   "elevacao",
+   "planejarClassico",
+   "planejarBiomas",
+   "planejar:adarlan",
+   "relevoDeAmbosOsModos",
+   "paintColorido",
+   "planejarDistribuicao",
+   "construirCampos",
+   "desenharFundos",
+   "construirSvgBiomas",
+   "inserirSvg"
+  ],
+  "identico": true
+ },
+ "normal|cor|adarlan|raster": {
+  "normal": {
+   "raster": "2d9440ffc191e1ec",
+   "svg": null
+  },
+  "diag": {
+   "raster": "2d9440ffc191e1ec",
+   "svg": null
+  },
+  "spans": [
+   "overlayUrl",
+   "renderTerrain",
+   "elevacao",
+   "paintColorido",
+   "planejarBiomas",
+   "planejar:adarlan",
+   "relevoDeAmbosOsModos",
+   "planejarDistribuicao",
+   "construirCampos",
+   "desenharFundos"
+  ],
+  "identico": true
+ },
+ "normal|sepia|adarlan|raster": {
+  "normal": {
+   "raster": "59f255844df9a58f",
+   "svg": null
+  },
+  "diag": {
+   "raster": "59f255844df9a58f",
+   "svg": null
+  },
+  "spans": [
+   "overlayUrl",
+   "renderTerrain",
+   "elevacao",
+   "planejarClassico",
+   "planejarBiomas",
+   "planejar:adarlan",
+   "relevoDeAmbosOsModos",
+   "paintColorido",
+   "planejarDistribuicao",
+   "construirCampos",
+   "desenharFundos"
+  ],
+  "identico": true
+ },
+ "normal|cor|ambos|vetor": {
+  "normal": {
+   "raster": "fa9cd858505f5122",
+   "svg": "da187ed5072e3101"
+  },
+  "diag": {
+   "raster": "fa9cd858505f5122",
+   "svg": "da187ed5072e3101"
+  },
+  "spans": [
+   "criarCapa",
+   "renderTerrain",
+   "elevacao",
+   "paintColorido",
+   "planejarBiomas",
+   "planejar:terrasen",
+   "planejar:adarlan",
+   "relevoDeAmbosOsModos",
+   "desenharFundos",
+   "planejarClassico",
+   "planejarDistribuicao",
+   "construirCampos",
+   "construirSvgBiomas",
+   "inserirSvg"
+  ],
+  "identico": true
+ },
+ "normal|sepia|ambos|vetor": {
+  "normal": {
+   "raster": "4d42719a50bf2df8",
+   "svg": "5f5783ffbef215f8"
+  },
+  "diag": {
+   "raster": "4d42719a50bf2df8",
+   "svg": "5f5783ffbef215f8"
+  },
+  "spans": [
+   "criarCapa",
+   "renderTerrain",
+   "elevacao",
+   "planejarClassico",
+   "planejarBiomas",
+   "planejar:terrasen",
+   "planejar:adarlan",
+   "relevoDeAmbosOsModos",
+   "paintColorido",
+   "desenharFundos",
+   "planejarDistribuicao",
+   "construirCampos",
+   "construirSvgBiomas",
+   "inserirSvg"
+  ],
+  "identico": true
+ },
+ "normal|cor|ambos|raster": {
+  "normal": {
+   "raster": "e5b0cdf3a4035fc0",
+   "svg": null
+  },
+  "diag": {
+   "raster": "e5b0cdf3a4035fc0",
+   "svg": null
+  },
+  "spans": [
+   "overlayUrl",
+   "renderTerrain",
+   "elevacao",
+   "paintColorido",
+   "planejarBiomas",
+   "planejar:terrasen",
+   "planejar:adarlan",
+   "relevoDeAmbosOsModos",
+   "desenharFundos",
+   "planejarClassico",
+   "planejarDistribuicao",
+   "construirCampos"
+  ],
+  "identico": true
+ },
+ "normal|sepia|ambos|raster": {
+  "normal": {
+   "raster": "0b64b6a418088b34",
+   "svg": null
+  },
+  "diag": {
+   "raster": "0b64b6a418088b34",
+   "svg": null
+  },
+  "spans": [
+   "overlayUrl",
+   "renderTerrain",
+   "elevacao",
+   "planejarClassico",
+   "planejarBiomas",
+   "planejar:terrasen",
+   "planejar:adarlan",
+   "relevoDeAmbosOsModos",
+   "paintColorido",
+   "desenharFundos",
+   "planejarDistribuicao",
+   "construirCampos"
+  ],
+  "identico": true
+ }
+}

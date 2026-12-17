@@ -1,0 +1,3908 @@
+{
+ "iniciado": "2026-12-10T01:21:58.329Z",
+ "rodadas": 5,
+ "amostras": [
+  {
+   "cenario": "ref|cor|nenhum|padrao",
+   "rodada": 0,
+   "memoriaLivreMB": 874,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1567,
+     "maiorTarefaMs": 1508,
+     "somaTarefasLongasMs": 1508,
+     "codificarMs": 108
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 0,
+   "memoriaLivreMB": 1475,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2304,
+     "maiorTarefaMs": 2183,
+     "somaTarefasLongasMs": 2183,
+     "codificarMs": 129
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 111,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 98,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|nenhum|padrao",
+   "rodada": 0,
+   "memoriaLivreMB": 1446,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2306,
+     "maiorTarefaMs": 2243,
+     "somaTarefasLongasMs": 2243,
+     "codificarMs": 149
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 75,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 83,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 0,
+   "memoriaLivreMB": 1344,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2652,
+     "maiorTarefaMs": 2589,
+     "somaTarefasLongasMs": 2589,
+     "codificarMs": 248
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 89,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|vetor",
+   "rodada": 0,
+   "memoriaLivreMB": 1452,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2261,
+     "maiorTarefaMs": 2162,
+     "somaTarefasLongasMs": 2162,
+     "codificarMs": 145
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 108,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 0,
+   "memoriaLivreMB": 1415,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2025,
+     "maiorTarefaMs": 1911,
+     "somaTarefasLongasMs": 1911,
+     "codificarMs": 147
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 100,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 102,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 0,
+   "memoriaLivreMB": 1356,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2089,
+     "maiorTarefaMs": 2013,
+     "somaTarefasLongasMs": 2013,
+     "codificarMs": 163
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 0,
+   "memoriaLivreMB": 1399,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2878,
+     "maiorTarefaMs": 2763,
+     "somaTarefasLongasMs": 2763,
+     "codificarMs": 124
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 103,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 109,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 109,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|raster",
+   "rodada": 0,
+   "memoriaLivreMB": 1451,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1951,
+     "maiorTarefaMs": 1894,
+     "somaTarefasLongasMs": 1894,
+     "codificarMs": 142
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 0,
+   "memoriaLivreMB": 1425,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1785,
+     "maiorTarefaMs": 1727,
+     "somaTarefasLongasMs": 1727,
+     "codificarMs": 128
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|vetor",
+   "rodada": 0,
+   "memoriaLivreMB": 1427,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1963,
+     "maiorTarefaMs": 1843,
+     "somaTarefasLongasMs": 1843,
+     "codificarMs": 134
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 110,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 0,
+   "memoriaLivreMB": 1412,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2187,
+     "maiorTarefaMs": 2132,
+     "somaTarefasLongasMs": 2132,
+     "codificarMs": 181
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 87,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 87,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 0,
+   "memoriaLivreMB": 1401,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2259,
+     "maiorTarefaMs": 2198,
+     "somaTarefasLongasMs": 2198,
+     "codificarMs": 189
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 83,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 101,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 89,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 0,
+   "memoriaLivreMB": 1400,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2399,
+     "maiorTarefaMs": 2341,
+     "somaTarefasLongasMs": 2341,
+     "codificarMs": 202
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 98,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 0,
+   "memoriaLivreMB": 1424,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2239,
+     "maiorTarefaMs": 2106,
+     "somaTarefasLongasMs": 2106,
+     "codificarMs": 115
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 99,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 100,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 0,
+   "memoriaLivreMB": 1323,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2239,
+     "maiorTarefaMs": 2120,
+     "somaTarefasLongasMs": 2120,
+     "codificarMs": 154
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 103,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 98,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 103,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 0,
+   "memoriaLivreMB": 1390,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2254,
+     "maiorTarefaMs": 2189,
+     "somaTarefasLongasMs": 2189,
+     "codificarMs": 159
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 0,
+   "memoriaLivreMB": 1373,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2116,
+     "maiorTarefaMs": 1981,
+     "somaTarefasLongasMs": 1981,
+     "codificarMs": 121
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 102,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 102,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 0,
+   "memoriaLivreMB": 1453,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1895,
+     "maiorTarefaMs": 1837,
+     "somaTarefasLongasMs": 1837,
+     "codificarMs": 147
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|raster",
+   "rodada": 0,
+   "memoriaLivreMB": 1441,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2321,
+     "maiorTarefaMs": 2254,
+     "somaTarefasLongasMs": 2254,
+     "codificarMs": 200
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 89,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|vetor",
+   "rodada": 1,
+   "memoriaLivreMB": 1404,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2391,
+     "maiorTarefaMs": 2286,
+     "somaTarefasLongasMs": 2286,
+     "codificarMs": 147
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 103,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|raster",
+   "rodada": 1,
+   "memoriaLivreMB": 1339,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1978,
+     "maiorTarefaMs": 1918,
+     "somaTarefasLongasMs": 1918,
+     "codificarMs": 156
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 75,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 75,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 1,
+   "memoriaLivreMB": 1462,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2436,
+     "maiorTarefaMs": 2292,
+     "somaTarefasLongasMs": 2292,
+     "codificarMs": 123
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 105,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|nenhum|padrao",
+   "rodada": 1,
+   "memoriaLivreMB": 1341,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1796,
+     "maiorTarefaMs": 1726,
+     "somaTarefasLongasMs": 1726,
+     "codificarMs": 128
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 90,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|vetor",
+   "rodada": 1,
+   "memoriaLivreMB": 1295,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1991,
+     "maiorTarefaMs": 1870,
+     "somaTarefasLongasMs": 1870,
+     "codificarMs": 137
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|nenhum|padrao",
+   "rodada": 1,
+   "memoriaLivreMB": 1327,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2242,
+     "maiorTarefaMs": 2181,
+     "somaTarefasLongasMs": 2181,
+     "codificarMs": 152
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 75,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 1,
+   "memoriaLivreMB": 1325,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2336,
+     "maiorTarefaMs": 2242,
+     "somaTarefasLongasMs": 2242,
+     "codificarMs": 121
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 1,
+   "memoriaLivreMB": 1348,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1997,
+     "maiorTarefaMs": 1941,
+     "somaTarefasLongasMs": 1941,
+     "codificarMs": 174
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 101,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 1,
+   "memoriaLivreMB": 1337,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2268,
+     "maiorTarefaMs": 2171,
+     "somaTarefasLongasMs": 2171,
+     "codificarMs": 141
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 100,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 1,
+   "memoriaLivreMB": 1357,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2454,
+     "maiorTarefaMs": 2295,
+     "somaTarefasLongasMs": 2295,
+     "codificarMs": 122
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 108,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 1,
+   "memoriaLivreMB": 1321,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2600,
+     "maiorTarefaMs": 2543,
+     "somaTarefasLongasMs": 2543,
+     "codificarMs": 245
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 62,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 102,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 1,
+   "memoriaLivreMB": 1306,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1847,
+     "maiorTarefaMs": 1783,
+     "somaTarefasLongasMs": 1783,
+     "codificarMs": 125
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 87,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 89,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 1,
+   "memoriaLivreMB": 1344,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2261,
+     "maiorTarefaMs": 2198,
+     "somaTarefasLongasMs": 2198,
+     "codificarMs": 184
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 83,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|raster",
+   "rodada": 1,
+   "memoriaLivreMB": 1336,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2286,
+     "maiorTarefaMs": 2230,
+     "somaTarefasLongasMs": 2230,
+     "codificarMs": 186
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 1,
+   "memoriaLivreMB": 1319,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1972,
+     "maiorTarefaMs": 1908,
+     "somaTarefasLongasMs": 1908,
+     "codificarMs": 144
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 87,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 1,
+   "memoriaLivreMB": 1343,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2236,
+     "maiorTarefaMs": 2179,
+     "somaTarefasLongasMs": 2179,
+     "codificarMs": 158
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 1,
+   "memoriaLivreMB": 1348,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2121,
+     "maiorTarefaMs": 1944,
+     "somaTarefasLongasMs": 1944,
+     "codificarMs": 123
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 110,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 1,
+   "memoriaLivreMB": 1362,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1987,
+     "maiorTarefaMs": 1923,
+     "somaTarefasLongasMs": 1923,
+     "codificarMs": 158
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 99,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 88,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 87,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 1,
+   "memoriaLivreMB": 1389,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2406,
+     "maiorTarefaMs": 2354,
+     "somaTarefasLongasMs": 2354,
+     "codificarMs": 210
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 83,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 83,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 1,
+   "memoriaLivreMB": 1355,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2024,
+     "maiorTarefaMs": 1910,
+     "somaTarefasLongasMs": 1910,
+     "codificarMs": 144
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 104,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 104,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 2,
+   "memoriaLivreMB": 1350,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2244,
+     "maiorTarefaMs": 2138,
+     "somaTarefasLongasMs": 2138,
+     "codificarMs": 151
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 115,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 101,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 104,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 2,
+   "memoriaLivreMB": 1268,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2401,
+     "maiorTarefaMs": 2270,
+     "somaTarefasLongasMs": 2270,
+     "codificarMs": 134
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|raster",
+   "rodada": 2,
+   "memoriaLivreMB": 1297,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2233,
+     "maiorTarefaMs": 2172,
+     "somaTarefasLongasMs": 2172,
+     "codificarMs": 179
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 89,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 2,
+   "memoriaLivreMB": 1318,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1933,
+     "maiorTarefaMs": 1811,
+     "somaTarefasLongasMs": 1811,
+     "codificarMs": 130
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 2,
+   "memoriaLivreMB": 1276,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2091,
+     "maiorTarefaMs": 1914,
+     "somaTarefasLongasMs": 1914,
+     "codificarMs": 121
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 97,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 111,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 2,
+   "memoriaLivreMB": 1301,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2470,
+     "maiorTarefaMs": 2402,
+     "somaTarefasLongasMs": 2402,
+     "codificarMs": 231
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 2,
+   "memoriaLivreMB": 1271,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2023,
+     "maiorTarefaMs": 1903,
+     "somaTarefasLongasMs": 1903,
+     "codificarMs": 109
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 99,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 2,
+   "memoriaLivreMB": 1272,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2436,
+     "maiorTarefaMs": 2270,
+     "somaTarefasLongasMs": 2270,
+     "codificarMs": 121
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 97,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 99,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 103,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|vetor",
+   "rodada": 2,
+   "memoriaLivreMB": 1271,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1985,
+     "maiorTarefaMs": 1872,
+     "somaTarefasLongasMs": 1872,
+     "codificarMs": 140
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 103,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 105,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 107,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|vetor",
+   "rodada": 2,
+   "memoriaLivreMB": 1188,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2347,
+     "maiorTarefaMs": 2248,
+     "somaTarefasLongasMs": 2248,
+     "codificarMs": 151
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 108,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 113,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 2,
+   "memoriaLivreMB": 1212,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2834,
+     "maiorTarefaMs": 2760,
+     "somaTarefasLongasMs": 2760,
+     "codificarMs": 233
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 2,
+   "memoriaLivreMB": 717,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2328,
+     "maiorTarefaMs": 2262,
+     "somaTarefasLongasMs": 2262,
+     "codificarMs": 175
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 89,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 2,
+   "memoriaLivreMB": 1145,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2971,
+     "maiorTarefaMs": 2904,
+     "somaTarefasLongasMs": 2904,
+     "codificarMs": 228
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 75,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 2,
+   "memoriaLivreMB": 1264,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1807,
+     "maiorTarefaMs": 1752,
+     "somaTarefasLongasMs": 1752,
+     "codificarMs": 123
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 2,
+   "memoriaLivreMB": 1357,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2175,
+     "maiorTarefaMs": 2115,
+     "somaTarefasLongasMs": 2115,
+     "codificarMs": 180
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|nenhum|padrao",
+   "rodada": 2,
+   "memoriaLivreMB": 1410,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1821,
+     "maiorTarefaMs": 1762,
+     "somaTarefasLongasMs": 1762,
+     "codificarMs": 126
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 2,
+   "memoriaLivreMB": 1395,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2181,
+     "maiorTarefaMs": 2116,
+     "somaTarefasLongasMs": 2116,
+     "codificarMs": 158
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 83,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|nenhum|padrao",
+   "rodada": 2,
+   "memoriaLivreMB": 1403,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2267,
+     "maiorTarefaMs": 2209,
+     "somaTarefasLongasMs": 2209,
+     "codificarMs": 155
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 90,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|raster",
+   "rodada": 2,
+   "memoriaLivreMB": 1375,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2049,
+     "maiorTarefaMs": 1983,
+     "somaTarefasLongasMs": 1983,
+     "codificarMs": 155
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 89,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 2,
+   "memoriaLivreMB": 1391,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2223,
+     "maiorTarefaMs": 2158,
+     "somaTarefasLongasMs": 2158,
+     "codificarMs": 176
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 3,
+   "memoriaLivreMB": 1372,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2259,
+     "maiorTarefaMs": 2083,
+     "somaTarefasLongasMs": 2083,
+     "codificarMs": 113
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 102,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 112,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 100,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 3,
+   "memoriaLivreMB": 1409,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1985,
+     "maiorTarefaMs": 1875,
+     "somaTarefasLongasMs": 1875,
+     "codificarMs": 138
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 105,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 99,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|vetor",
+   "rodada": 3,
+   "memoriaLivreMB": 1370,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1985,
+     "maiorTarefaMs": 1860,
+     "somaTarefasLongasMs": 1860,
+     "codificarMs": 137
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 104,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 103,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 3,
+   "memoriaLivreMB": 1399,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2714,
+     "maiorTarefaMs": 2552,
+     "somaTarefasLongasMs": 2552,
+     "codificarMs": 165
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 116,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 3,
+   "memoriaLivreMB": 1475,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2239,
+     "maiorTarefaMs": 2173,
+     "somaTarefasLongasMs": 2173,
+     "codificarMs": 176
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 3,
+   "memoriaLivreMB": 1457,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2453,
+     "maiorTarefaMs": 2396,
+     "somaTarefasLongasMs": 2396,
+     "codificarMs": 229
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 3,
+   "memoriaLivreMB": 1461,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1937,
+     "maiorTarefaMs": 1880,
+     "somaTarefasLongasMs": 1880,
+     "codificarMs": 150
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 3,
+   "memoriaLivreMB": 1460,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1984,
+     "maiorTarefaMs": 1920,
+     "somaTarefasLongasMs": 1920,
+     "codificarMs": 154
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 88,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|nenhum|padrao",
+   "rodada": 3,
+   "memoriaLivreMB": 1469,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2236,
+     "maiorTarefaMs": 2181,
+     "somaTarefasLongasMs": 2181,
+     "codificarMs": 148
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 3,
+   "memoriaLivreMB": 1464,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2285,
+     "maiorTarefaMs": 2226,
+     "somaTarefasLongasMs": 2226,
+     "codificarMs": 151
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 85,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 3,
+   "memoriaLivreMB": 1435,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2003,
+     "maiorTarefaMs": 1946,
+     "somaTarefasLongasMs": 1946,
+     "codificarMs": 171
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 88,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 3,
+   "memoriaLivreMB": 1470,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2252,
+     "maiorTarefaMs": 2159,
+     "somaTarefasLongasMs": 2159,
+     "codificarMs": 140
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|nenhum|padrao",
+   "rodada": 3,
+   "memoriaLivreMB": 1482,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1753,
+     "maiorTarefaMs": 1692,
+     "somaTarefasLongasMs": 1692,
+     "codificarMs": 131
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 3,
+   "memoriaLivreMB": 1465,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2453,
+     "maiorTarefaMs": 2395,
+     "somaTarefasLongasMs": 2395,
+     "codificarMs": 204
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 91,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 75,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 3,
+   "memoriaLivreMB": 1471,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2035,
+     "maiorTarefaMs": 1915,
+     "somaTarefasLongasMs": 1915,
+     "codificarMs": 111
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|vetor",
+   "rodada": 3,
+   "memoriaLivreMB": 1463,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2294,
+     "maiorTarefaMs": 2186,
+     "somaTarefasLongasMs": 2186,
+     "codificarMs": 146
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 101,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|raster",
+   "rodada": 3,
+   "memoriaLivreMB": 1383,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2234,
+     "maiorTarefaMs": 2177,
+     "somaTarefasLongasMs": 2177,
+     "codificarMs": 177
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 3,
+   "memoriaLivreMB": 1381,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1767,
+     "maiorTarefaMs": 1707,
+     "somaTarefasLongasMs": 1707,
+     "codificarMs": 124
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 75,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|raster",
+   "rodada": 3,
+   "memoriaLivreMB": 1376,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2017,
+     "maiorTarefaMs": 1955,
+     "somaTarefasLongasMs": 1955,
+     "codificarMs": 159
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 3,
+   "memoriaLivreMB": 1393,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2345,
+     "maiorTarefaMs": 2244,
+     "somaTarefasLongasMs": 2244,
+     "codificarMs": 126
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 101,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 115,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 94,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|vetor",
+   "rodada": 4,
+   "memoriaLivreMB": 1477,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2500,
+     "maiorTarefaMs": 2345,
+     "somaTarefasLongasMs": 2345,
+     "codificarMs": 145
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 106,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|raster",
+   "rodada": 4,
+   "memoriaLivreMB": 1383,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2074,
+     "maiorTarefaMs": 1995,
+     "somaTarefasLongasMs": 1995,
+     "codificarMs": 153
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 83,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|nenhum|padrao",
+   "rodada": 4,
+   "memoriaLivreMB": 1321,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2325,
+     "maiorTarefaMs": 2265,
+     "somaTarefasLongasMs": 2265,
+     "codificarMs": 156
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 97,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|adarlan|vetor",
+   "rodada": 4,
+   "memoriaLivreMB": 1300,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2014,
+     "maiorTarefaMs": 1886,
+     "somaTarefasLongasMs": 1886,
+     "codificarMs": 105
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 119,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|vetor",
+   "rodada": 4,
+   "memoriaLivreMB": 1286,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2241,
+     "maiorTarefaMs": 2143,
+     "somaTarefasLongasMs": 2143,
+     "codificarMs": 134
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 98,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 97,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|nenhum|padrao",
+   "rodada": 4,
+   "memoriaLivreMB": 1279,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1783,
+     "maiorTarefaMs": 1723,
+     "somaTarefasLongasMs": 1723,
+     "codificarMs": 122
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|raster",
+   "rodada": 4,
+   "memoriaLivreMB": 1252,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1947,
+     "maiorTarefaMs": 1888,
+     "somaTarefasLongasMs": 1888,
+     "codificarMs": 149
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 86,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|terrasen|raster",
+   "rodada": 4,
+   "memoriaLivreMB": 1246,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2238,
+     "maiorTarefaMs": 2184,
+     "somaTarefasLongasMs": 2184,
+     "codificarMs": 176
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|terrasen|raster",
+   "rodada": 4,
+   "memoriaLivreMB": 1228,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2336,
+     "maiorTarefaMs": 2281,
+     "somaTarefasLongasMs": 2281,
+     "codificarMs": 202
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 81,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 76,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|vetor",
+   "rodada": 4,
+   "memoriaLivreMB": 1248,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2043,
+     "maiorTarefaMs": 1879,
+     "somaTarefasLongasMs": 1879,
+     "codificarMs": 110
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 115,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 98,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|sepia|nenhum|padrao",
+   "rodada": 4,
+   "memoriaLivreMB": 1372,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2271,
+     "maiorTarefaMs": 2207,
+     "somaTarefasLongasMs": 2207,
+     "codificarMs": 149
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|raster",
+   "rodada": 4,
+   "memoriaLivreMB": 1417,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1938,
+     "maiorTarefaMs": 1882,
+     "somaTarefasLongasMs": 1882,
+     "codificarMs": 139
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 100,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|terrasen|vetor",
+   "rodada": 4,
+   "memoriaLivreMB": 1451,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1997,
+     "maiorTarefaMs": 1873,
+     "somaTarefasLongasMs": 1873,
+     "codificarMs": 135
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 101,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|raster",
+   "rodada": 4,
+   "memoriaLivreMB": 1490,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2519,
+     "maiorTarefaMs": 2458,
+     "somaTarefasLongasMs": 2458,
+     "codificarMs": 204
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 103,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 79,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 82,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|nenhum|padrao",
+   "rodada": 4,
+   "memoriaLivreMB": 1520,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1838,
+     "maiorTarefaMs": 1776,
+     "somaTarefasLongasMs": 1776,
+     "codificarMs": 128
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 84,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 92,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|cor|ambos|raster",
+   "rodada": 4,
+   "memoriaLivreMB": 1459,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 2121,
+     "maiorTarefaMs": 2055,
+     "somaTarefasLongasMs": 2055,
+     "codificarMs": 191
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 83,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 80,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 78,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|vetor",
+   "rodada": 4,
+   "memoriaLivreMB": 1451,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2449,
+     "maiorTarefaMs": 2299,
+     "somaTarefasLongasMs": 2299,
+     "codificarMs": 110
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 98,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 104,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 95,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "ref|cor|terrasen|vetor",
+   "rodada": 4,
+   "memoriaLivreMB": 1461,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "sepia",
+     "ms": 1961,
+     "maiorTarefaMs": 1848,
+     "somaTarefasLongasMs": 1848,
+     "codificarMs": 128
+    },
+    {
+     "ordem": 2,
+     "para": "cor",
+     "ms": 101,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "sepia",
+     "ms": 96,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "cor",
+     "ms": 108,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|ambos|raster",
+   "rodada": 4,
+   "memoriaLivreMB": 1483,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2501,
+     "maiorTarefaMs": 2437,
+     "somaTarefasLongasMs": 2437,
+     "codificarMs": 232
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 87,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 90,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 77,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  },
+  {
+   "cenario": "normal|sepia|adarlan|vetor",
+   "rodada": 4,
+   "memoriaLivreMB": 1469,
+   "trocas": [
+    {
+     "ordem": 1,
+     "para": "cor",
+     "ms": 2827,
+     "maiorTarefaMs": 2712,
+     "somaTarefasLongasMs": 2712,
+     "codificarMs": 134
+    },
+    {
+     "ordem": 2,
+     "para": "sepia",
+     "ms": 101,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 3,
+     "para": "cor",
+     "ms": 116,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    },
+    {
+     "ordem": 4,
+     "para": "sepia",
+     "ms": 93,
+     "maiorTarefaMs": 0,
+     "somaTarefasLongasMs": 0,
+     "codificarMs": 0
+    }
+   ]
+  }
+ ],
+ "navegador": "159.0.8154.58",
+ "terminado": "2026-12-10T01:39:49.481Z"
+}

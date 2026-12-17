@@ -1,0 +1,2984 @@
+{
+ "carga": {
+  "normal|cor|nenhum|padrao|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2788.5,
+    "q1": 1953.3,
+    "q3": 3662,
+    "min": 1949,
+    "max": 3847,
+    "mad": 839.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2788.5,
+    "q1": 1953.3,
+    "q3": 3662,
+    "min": 1949,
+    "max": 3847,
+    "mad": 839.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2702.5,
+    "q1": 1877.5,
+    "q3": 3542.8,
+    "min": 1868,
+    "max": 3752,
+    "mad": 828.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2752,
+    "q1": 1922.5,
+    "q3": 3606.5,
+    "min": 1914,
+    "max": 3803,
+    "mad": 834
+   }
+  },
+  "normal|sepia|nenhum|padrao|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 1683.5,
+    "q1": 1621,
+    "q3": 3020,
+    "min": 1606,
+    "max": 3352,
+    "mad": 77.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 1683.5,
+    "q1": 1621,
+    "q3": 3020,
+    "min": 1606,
+    "max": 3352,
+    "mad": 77.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1610.5,
+    "q1": 1547.5,
+    "q3": 2911.8,
+    "min": 1534,
+    "max": 3239,
+    "mad": 76.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1651,
+    "q1": 1589.5,
+    "q3": 2972,
+    "min": 1573,
+    "max": 3294,
+    "mad": 78
+   }
+  },
+  "normal|cor|terrasen|vetor|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 3151.5,
+    "q1": 2269.8,
+    "q3": 3984.5,
+    "min": 2122,
+    "max": 4391,
+    "mad": 932.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 3151.5,
+    "q1": 2269.8,
+    "q3": 3984.5,
+    "min": 2122,
+    "max": 4391,
+    "mad": 932.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2826.5,
+    "q1": 2030.3,
+    "q3": 3656.3,
+    "min": 1922,
+    "max": 4038,
+    "mad": 852.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2879.5,
+    "q1": 2066,
+    "q3": 3709.5,
+    "min": 1958,
+    "max": 4098,
+    "mad": 855.5
+   }
+  },
+  "normal|sepia|terrasen|vetor|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2119.5,
+    "q1": 1960,
+    "q3": 3266.5,
+    "min": 1883,
+    "max": 3703,
+    "mad": 236.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2119.5,
+    "q1": 1960,
+    "q3": 3266.5,
+    "min": 1883,
+    "max": 3703,
+    "mad": 236.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1792,
+    "q1": 1713.3,
+    "q3": 2701.3,
+    "min": 1667,
+    "max": 3290,
+    "mad": 125
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1898,
+    "q1": 1752,
+    "q3": 2958,
+    "min": 1707,
+    "max": 3346,
+    "mad": 191
+   }
+  },
+  "normal|cor|terrasen|raster|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2875,
+    "q1": 2017,
+    "q3": 3678.5,
+    "min": 1934,
+    "max": 3937,
+    "mad": 863
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2875,
+    "q1": 2017,
+    "q3": 3678.5,
+    "min": 1934,
+    "max": 3937,
+    "mad": 863
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2788.5,
+    "q1": 1939,
+    "q3": 3561,
+    "min": 1866,
+    "max": 3807,
+    "mad": 856.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2836.5,
+    "q1": 1984.8,
+    "q3": 3626.3,
+    "min": 1903,
+    "max": 3867,
+    "mad": 857.5
+   }
+  },
+  "normal|sepia|terrasen|raster|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 1833.5,
+    "q1": 1771,
+    "q3": 2042.5,
+    "min": 1755,
+    "max": 3592,
+    "mad": 78.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 1833.5,
+    "q1": 1771,
+    "q3": 2042.5,
+    "min": 1755,
+    "max": 3592,
+    "mad": 78.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1717,
+    "q1": 1685.8,
+    "q3": 1953,
+    "min": 1680,
+    "max": 3487,
+    "mad": 37
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1765,
+    "q1": 1736.5,
+    "q3": 2008,
+    "min": 1720,
+    "max": 3543,
+    "mad": 45
+   }
+  },
+  "normal|cor|adarlan|vetor|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 6152.5,
+    "q1": 5886.3,
+    "q3": 10563.8,
+    "min": 5795,
+    "max": 10826,
+    "mad": 357.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 6152.5,
+    "q1": 5886.3,
+    "q3": 10563.8,
+    "min": 5795,
+    "max": 10826,
+    "mad": 357.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 5829.5,
+    "q1": 5620.5,
+    "q3": 10239.8,
+    "min": 5547,
+    "max": 10472,
+    "mad": 282.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 5872,
+    "q1": 5663.3,
+    "q3": 10293.8,
+    "min": 5595,
+    "max": 10527,
+    "mad": 277
+   }
+  },
+  "normal|sepia|adarlan|vetor|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 5828,
+    "q1": 5711.8,
+    "q3": 8784.5,
+    "min": 5644,
+    "max": 10145,
+    "mad": 184
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 5828,
+    "q1": 5711.8,
+    "q3": 8784.5,
+    "min": 5644,
+    "max": 10145,
+    "mad": 184
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 5537.5,
+    "q1": 5440,
+    "q3": 8400.5,
+    "min": 5399,
+    "max": 9719,
+    "mad": 138.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 5581.5,
+    "q1": 5480.8,
+    "q3": 8450.5,
+    "min": 5444,
+    "max": 9770,
+    "mad": 137.5
+   }
+  },
+  "normal|cor|adarlan|raster|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 5829.5,
+    "q1": 5775.5,
+    "q3": 9001.5,
+    "min": 5670,
+    "max": 10825,
+    "mad": 143.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 5829.5,
+    "q1": 5775.5,
+    "q3": 9001.5,
+    "min": 5670,
+    "max": 10825,
+    "mad": 143.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 5749,
+    "q1": 5701.3,
+    "q3": 8916.5,
+    "min": 5596,
+    "max": 10729,
+    "mad": 139
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 5793.5,
+    "q1": 5735.8,
+    "q3": 8960.5,
+    "min": 5639,
+    "max": 10781,
+    "mad": 140.5
+   }
+  },
+  "normal|sepia|adarlan|raster|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 7674.5,
+    "q1": 5584.5,
+    "q3": 10353.8,
+    "min": 5482,
+    "max": 10972,
+    "mad": 2192.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 7674.5,
+    "q1": 5584.5,
+    "q3": 10353.8,
+    "min": 5482,
+    "max": 10972,
+    "mad": 2192.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 7587,
+    "q1": 5508,
+    "q3": 10242.3,
+    "min": 5408,
+    "max": 10862,
+    "mad": 2179
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 7636,
+    "q1": 5547.8,
+    "q3": 10302.5,
+    "min": 5448,
+    "max": 10922,
+    "mad": 2188
+   }
+  },
+  "normal|cor|ambos|vetor|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 8438.5,
+    "q1": 6095,
+    "q3": 11422.8,
+    "min": 6021,
+    "max": 12081,
+    "mad": 2417.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 8438.5,
+    "q1": 6095,
+    "q3": 11422.8,
+    "min": 6021,
+    "max": 12081,
+    "mad": 2417.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 7936,
+    "q1": 5842.5,
+    "q3": 10912.3,
+    "min": 5751,
+    "max": 11575,
+    "mad": 2185
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 7984,
+    "q1": 5883.8,
+    "q3": 10968.3,
+    "min": 5792,
+    "max": 11642,
+    "mad": 2192
+   }
+  },
+  "normal|sepia|ambos|vetor|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 6099,
+    "q1": 5916,
+    "q3": 9302.3,
+    "min": 5852,
+    "max": 11057,
+    "mad": 202
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 6099,
+    "q1": 5916,
+    "q3": 9302.3,
+    "min": 5852,
+    "max": 11057,
+    "mad": 202
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 5851,
+    "q1": 5687.3,
+    "q3": 8878,
+    "min": 5509,
+    "max": 10600,
+    "mad": 298
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 5891,
+    "q1": 5727.8,
+    "q3": 8940.3,
+    "min": 5552,
+    "max": 10650,
+    "mad": 305
+   }
+  },
+  "normal|cor|ambos|raster|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 6208.5,
+    "q1": 5945.3,
+    "q3": 10687.3,
+    "min": 5864,
+    "max": 12520,
+    "mad": 344.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 6208.5,
+    "q1": 5945.3,
+    "q3": 10687.3,
+    "min": 5864,
+    "max": 12520,
+    "mad": 344.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 6105.5,
+    "q1": 5867.8,
+    "q3": 10595,
+    "min": 5792,
+    "max": 12405,
+    "mad": 313.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 6150.5,
+    "q1": 5909.3,
+    "q3": 10644.3,
+    "min": 5833,
+    "max": 12466,
+    "mad": 317.5
+   }
+  },
+  "normal|sepia|ambos|raster|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 6970,
+    "q1": 5995.5,
+    "q3": 10411.3,
+    "min": 5639,
+    "max": 11285,
+    "mad": 1331
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 6970,
+    "q1": 5995.5,
+    "q3": 10411.3,
+    "min": 5639,
+    "max": 11285,
+    "mad": 1331
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 6887,
+    "q1": 5914,
+    "q3": 10122.3,
+    "min": 5565,
+    "max": 10871,
+    "mad": 1322
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 6926.5,
+    "q1": 5957.8,
+    "q3": 10359.8,
+    "min": 5602,
+    "max": 11188,
+    "mad": 1324.5
+   }
+  },
+  "ref|cor|nenhum|padrao|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2001.5,
+    "q1": 1956.8,
+    "q3": 3550,
+    "min": 1915,
+    "max": 4076,
+    "mad": 86.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2001.5,
+    "q1": 1956.8,
+    "q3": 3550,
+    "min": 1915,
+    "max": 4076,
+    "mad": 86.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1934.5,
+    "q1": 1885,
+    "q3": 3451.8,
+    "min": 1844,
+    "max": 3955,
+    "mad": 90.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1969.5,
+    "q1": 1924.5,
+    "q3": 3503.5,
+    "min": 1885,
+    "max": 4020,
+    "mad": 84.5
+   }
+  },
+  "ref|sepia|nenhum|padrao|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2425,
+    "q1": 1610.8,
+    "q3": 3214.3,
+    "min": 1599,
+    "max": 3446,
+    "mad": 817
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2425,
+    "q1": 1610.8,
+    "q3": 3214.3,
+    "min": 1599,
+    "max": 3446,
+    "mad": 817
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2321,
+    "q1": 1539,
+    "q3": 3106.8,
+    "min": 1529,
+    "max": 3335,
+    "mad": 785
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2381,
+    "q1": 1577.8,
+    "q3": 3166.3,
+    "min": 1569,
+    "max": 3392,
+    "mad": 806
+   }
+  },
+  "ref|cor|terrasen|vetor|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 3064,
+    "q1": 2147.3,
+    "q3": 4038.5,
+    "min": 2129,
+    "max": 4550,
+    "mad": 929
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 3064,
+    "q1": 2147.3,
+    "q3": 4038.5,
+    "min": 2129,
+    "max": 4550,
+    "mad": 929
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2746,
+    "q1": 1929.3,
+    "q3": 3644,
+    "min": 1897,
+    "max": 4140,
+    "mad": 820
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2797,
+    "q1": 1968.8,
+    "q3": 3693.3,
+    "min": 1937,
+    "max": 4194,
+    "mad": 834
+   }
+  },
+  "ref|sepia|terrasen|vetor|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2753.5,
+    "q1": 2015.8,
+    "q3": 3422.8,
+    "min": 1941,
+    "max": 3839,
+    "mad": 737.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2753.5,
+    "q1": 2015.8,
+    "q3": 3422.8,
+    "min": 1941,
+    "max": 3839,
+    "mad": 737.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2418,
+    "q1": 1810.5,
+    "q3": 3062.5,
+    "min": 1731,
+    "max": 3381,
+    "mad": 658
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2473.5,
+    "q1": 1852.5,
+    "q3": 3110.3,
+    "min": 1769,
+    "max": 3431,
+    "mad": 649.5
+   }
+  },
+  "ref|cor|terrasen|raster|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2054.5,
+    "q1": 2018.5,
+    "q3": 2104.8,
+    "min": 1992,
+    "max": 3952,
+    "mad": 43.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2054.5,
+    "q1": 2018.5,
+    "q3": 2104.8,
+    "min": 1992,
+    "max": 3952,
+    "mad": 43.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1981,
+    "q1": 1950.3,
+    "q3": 2029.8,
+    "min": 1922,
+    "max": 3762,
+    "mad": 45
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2024.5,
+    "q1": 1988.5,
+    "q3": 2073,
+    "min": 1961,
+    "max": 3814,
+    "mad": 42.5
+   }
+  },
+  "ref|sepia|terrasen|raster|frio": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 1804,
+    "q1": 1776.3,
+    "q3": 2831.5,
+    "min": 1748,
+    "max": 3245,
+    "mad": 56
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 1804,
+    "q1": 1776.3,
+    "q3": 2831.5,
+    "min": 1748,
+    "max": 3245,
+    "mad": 56
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1721.5,
+    "q1": 1692.5,
+    "q3": 2740.5,
+    "min": 1664,
+    "max": 3135,
+    "mad": 57.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1770.5,
+    "q1": 1744.8,
+    "q3": 2785.3,
+    "min": 1713,
+    "max": 3200,
+    "mad": 57.5
+   }
+  },
+  "normal|cor|nenhum|padrao|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2610.5,
+    "q1": 1821.3,
+    "q3": 3452,
+    "min": 1793,
+    "max": 3659,
+    "mad": 817.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2610.5,
+    "q1": 1821.3,
+    "q3": 3452,
+    "min": 1793,
+    "max": 3659,
+    "mad": 817.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2518.5,
+    "q1": 1756.5,
+    "q3": 3333.5,
+    "min": 1736,
+    "max": 3535,
+    "mad": 782.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2540.5,
+    "q1": 1772.3,
+    "q3": 3367.8,
+    "min": 1757,
+    "max": 3569,
+    "mad": 783.5
+   }
+  },
+  "normal|sepia|nenhum|padrao|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 1501.5,
+    "q1": 1480.5,
+    "q3": 2806.3,
+    "min": 1464,
+    "max": 3051,
+    "mad": 37.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 1501.5,
+    "q1": 1480.5,
+    "q3": 2806.3,
+    "min": 1464,
+    "max": 3051,
+    "mad": 37.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1433.5,
+    "q1": 1418.8,
+    "q3": 2724.3,
+    "min": 1412,
+    "max": 2952,
+    "mad": 21.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1458,
+    "q1": 1438,
+    "q3": 2755.3,
+    "min": 1430,
+    "max": 2991,
+    "mad": 28
+   }
+  },
+  "normal|cor|terrasen|vetor|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2727.5,
+    "q1": 1993.3,
+    "q3": 3485.8,
+    "min": 1897,
+    "max": 3912,
+    "mad": 778.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2727.5,
+    "q1": 1993.3,
+    "q3": 3485.8,
+    "min": 1897,
+    "max": 3912,
+    "mad": 778.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2598.5,
+    "q1": 1893.5,
+    "q3": 3343.5,
+    "min": 1787,
+    "max": 3765,
+    "mad": 763.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2638,
+    "q1": 1922.3,
+    "q3": 3388.8,
+    "min": 1817,
+    "max": 3815,
+    "mad": 770
+   }
+  },
+  "normal|sepia|terrasen|vetor|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 1976,
+    "q1": 1706.3,
+    "q3": 2779.5,
+    "min": 1679,
+    "max": 3494,
+    "mad": 283
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 1976,
+    "q1": 1706.3,
+    "q3": 2779.5,
+    "min": 1679,
+    "max": 3494,
+    "mad": 283
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1856.5,
+    "q1": 1605.3,
+    "q3": 2659.8,
+    "min": 1575,
+    "max": 3323,
+    "mad": 265.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1895,
+    "q1": 1634.8,
+    "q3": 2699.8,
+    "min": 1594,
+    "max": 3372,
+    "mad": 269
+   }
+  },
+  "normal|cor|terrasen|raster|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2649.5,
+    "q1": 1867.5,
+    "q3": 3432,
+    "min": 1848,
+    "max": 3453,
+    "mad": 785.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2649.5,
+    "q1": 1867.5,
+    "q3": 3432,
+    "min": 1848,
+    "max": 3453,
+    "mad": 785.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2548,
+    "q1": 1802.3,
+    "q3": 3315,
+    "min": 1790,
+    "max": 3353,
+    "mad": 749
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2575.5,
+    "q1": 1827,
+    "q3": 3350.8,
+    "min": 1803,
+    "max": 3386,
+    "mad": 753.5
+   }
+  },
+  "normal|sepia|terrasen|raster|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 1692.5,
+    "q1": 1648,
+    "q3": 2707.8,
+    "min": 1628,
+    "max": 3422,
+    "mad": 64.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 1692.5,
+    "q1": 1648,
+    "q3": 2707.8,
+    "min": 1628,
+    "max": 3422,
+    "mad": 64.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1629,
+    "q1": 1588.3,
+    "q3": 2604.3,
+    "min": 1567,
+    "max": 3273,
+    "mad": 62
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1646,
+    "q1": 1607.5,
+    "q3": 2630,
+    "min": 1581,
+    "max": 3308,
+    "mad": 65
+   }
+  },
+  "normal|cor|adarlan|vetor|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 5777.5,
+    "q1": 5731.5,
+    "q3": 8613.3,
+    "min": 5676,
+    "max": 11328,
+    "mad": 99.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 5777.5,
+    "q1": 5731.5,
+    "q3": 8613.3,
+    "min": 5676,
+    "max": 11328,
+    "mad": 99.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 5644.5,
+    "q1": 5602.3,
+    "q3": 8438.5,
+    "min": 5549,
+    "max": 11103,
+    "mad": 88.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 5678,
+    "q1": 5633.8,
+    "q3": 8482.3,
+    "min": 5579,
+    "max": 11152,
+    "mad": 95
+   }
+  },
+  "normal|sepia|adarlan|vetor|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 7795.5,
+    "q1": 5717.8,
+    "q3": 9807.8,
+    "min": 5505,
+    "max": 10143,
+    "mad": 2201.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 7795.5,
+    "q1": 5717.8,
+    "q3": 9807.8,
+    "min": 5505,
+    "max": 10143,
+    "mad": 2201.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 7607.5,
+    "q1": 5583,
+    "q3": 9651,
+    "min": 5397,
+    "max": 10012,
+    "mad": 2158.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 7647.5,
+    "q1": 5604,
+    "q3": 9697,
+    "min": 5415,
+    "max": 10046,
+    "mad": 2156.5
+   }
+  },
+  "normal|cor|adarlan|raster|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 5851.5,
+    "q1": 5822.5,
+    "q3": 9182,
+    "min": 5613,
+    "max": 10548,
+    "mad": 157.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 5851.5,
+    "q1": 5822.5,
+    "q3": 9182,
+    "min": 5613,
+    "max": 10548,
+    "mad": 157.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 5763,
+    "q1": 5728.8,
+    "q3": 9010,
+    "min": 5556,
+    "max": 10414,
+    "mad": 148
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 5786.5,
+    "q1": 5752.5,
+    "q3": 9037.3,
+    "min": 5576,
+    "max": 10442,
+    "mad": 150.5
+   }
+  },
+  "normal|sepia|adarlan|raster|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 7400.5,
+    "q1": 5399.8,
+    "q3": 9888,
+    "min": 5305,
+    "max": 10358,
+    "mad": 2095.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 7400.5,
+    "q1": 5399.8,
+    "q3": 9888,
+    "min": 5305,
+    "max": 10358,
+    "mad": 2095.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 7304,
+    "q1": 5277.8,
+    "q3": 9768.5,
+    "min": 0,
+    "max": 10179,
+    "mad": 2424
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 7323.5,
+    "q1": 5336.8,
+    "q3": 9791.5,
+    "min": 5262,
+    "max": 10213,
+    "mad": 2061.5
+   }
+  },
+  "normal|cor|ambos|vetor|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 6173,
+    "q1": 5884.3,
+    "q3": 10820.5,
+    "min": 5831,
+    "max": 11060,
+    "mad": 342
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 6173,
+    "q1": 5884.3,
+    "q3": 10820.5,
+    "min": 5831,
+    "max": 11060,
+    "mad": 342
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 6031.5,
+    "q1": 5749.5,
+    "q3": 10582.8,
+    "min": 5677,
+    "max": 10877,
+    "mad": 354.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 6072,
+    "q1": 5788.8,
+    "q3": 10705,
+    "min": 5718,
+    "max": 10941,
+    "mad": 354
+   }
+  },
+  "normal|sepia|ambos|vetor|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 5853,
+    "q1": 5685.8,
+    "q3": 8632.5,
+    "min": 5556,
+    "max": 10403,
+    "mad": 215
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 5853,
+    "q1": 5685.8,
+    "q3": 8632.5,
+    "min": 5556,
+    "max": 10403,
+    "mad": 215
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 5689.5,
+    "q1": 5551.3,
+    "q3": 8454,
+    "min": 5433,
+    "max": 10221,
+    "mad": 205.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 5748.5,
+    "q1": 5593,
+    "q3": 8488.3,
+    "min": 5472,
+    "max": 10288,
+    "mad": 211.5
+   }
+  },
+  "normal|cor|ambos|raster|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 6052,
+    "q1": 5963,
+    "q3": 10971,
+    "min": 5895,
+    "max": 11778,
+    "mad": 157
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 6052,
+    "q1": 5963,
+    "q3": 10971,
+    "min": 5895,
+    "max": 11778,
+    "mad": 157
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 5963.5,
+    "q1": 5888.8,
+    "q3": 10805,
+    "min": 5804,
+    "max": 11535,
+    "mad": 159.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 5985,
+    "q1": 5911.8,
+    "q3": 10833.3,
+    "min": 5830,
+    "max": 11580,
+    "mad": 155
+   }
+  },
+  "normal|sepia|ambos|raster|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 7748,
+    "q1": 5693.5,
+    "q3": 10392.8,
+    "min": 5558,
+    "max": 10814,
+    "mad": 2190
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 7748,
+    "q1": 5693.5,
+    "q3": 10392.8,
+    "min": 5558,
+    "max": 10814,
+    "mad": 2190
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 7634.5,
+    "q1": 5601.3,
+    "q3": 10261.8,
+    "min": 5451,
+    "max": 10686,
+    "mad": 2183.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 7658.5,
+    "q1": 5624.3,
+    "q3": 10296.8,
+    "min": 5485,
+    "max": 10723,
+    "mad": 2173.5
+   }
+  },
+  "ref|cor|nenhum|padrao|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2301.5,
+    "q1": 1836.8,
+    "q3": 3570.5,
+    "min": 1784,
+    "max": 4427,
+    "mad": 517.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2301.5,
+    "q1": 1836.8,
+    "q3": 3570.5,
+    "min": 1784,
+    "max": 4427,
+    "mad": 517.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2222,
+    "q1": 1761.8,
+    "q3": 3428,
+    "min": 1729,
+    "max": 4211,
+    "mad": 493
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2240,
+    "q1": 1783.5,
+    "q3": 3461.5,
+    "min": 1749,
+    "max": 4262,
+    "mad": 491
+   }
+  },
+  "ref|sepia|nenhum|padrao|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2137.5,
+    "q1": 1482.8,
+    "q3": 2848.5,
+    "min": 1477,
+    "max": 3268,
+    "mad": 659.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2137.5,
+    "q1": 1482.8,
+    "q3": 2848.5,
+    "min": 1477,
+    "max": 3268,
+    "mad": 659.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2063,
+    "q1": 1417,
+    "q3": 2727,
+    "min": 1414,
+    "max": 3137,
+    "mad": 649
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2086,
+    "q1": 1437.5,
+    "q3": 2756.5,
+    "min": 1436,
+    "max": 3171,
+    "mad": 649
+   }
+  },
+  "ref|cor|terrasen|vetor|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2744.5,
+    "q1": 1910.3,
+    "q3": 3659.3,
+    "min": 1880,
+    "max": 3805,
+    "mad": 860.5
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2744.5,
+    "q1": 1910.3,
+    "q3": 3659.3,
+    "min": 1880,
+    "max": 3805,
+    "mad": 860.5
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2616,
+    "q1": 1813.3,
+    "q3": 3502.3,
+    "min": 1781,
+    "max": 3645,
+    "mad": 827
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2654.5,
+    "q1": 1843.3,
+    "q3": 3550.3,
+    "min": 1804,
+    "max": 3703,
+    "mad": 845.5
+   }
+  },
+  "ref|sepia|terrasen|vetor|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 2406,
+    "q1": 1784.8,
+    "q3": 3008.8,
+    "min": 1761,
+    "max": 3189,
+    "mad": 636
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 2406,
+    "q1": 1784.8,
+    "q3": 3008.8,
+    "min": 1761,
+    "max": 3189,
+    "mad": 636
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 2270,
+    "q1": 1676,
+    "q3": 2880.5,
+    "min": 1651,
+    "max": 3026,
+    "mad": 605
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 2318,
+    "q1": 1704.5,
+    "q3": 2923.3,
+    "min": 1680,
+    "max": 3071,
+    "mad": 636
+   }
+  },
+  "ref|cor|terrasen|raster|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 1932,
+    "q1": 1883.3,
+    "q3": 1936.5,
+    "min": 1843,
+    "max": 3485,
+    "mad": 53
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 1932,
+    "q1": 1883.3,
+    "q3": 1936.5,
+    "min": 1843,
+    "max": 3485,
+    "mad": 53
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1834,
+    "q1": 1794,
+    "q3": 1869,
+    "min": 1791,
+    "max": 3369,
+    "mad": 42
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1875.5,
+    "q1": 1820,
+    "q3": 1890.3,
+    "min": 1806,
+    "max": 3400,
+    "mad": 62.5
+   }
+  },
+  "ref|sepia|terrasen|raster|quente": {
+   "visivelMs": {
+    "n": 10,
+    "mediana": 1653,
+    "q1": 1638.8,
+    "q3": 2675.5,
+    "min": 1616,
+    "max": 3225,
+    "mad": 37
+   },
+   "interativoMs": {
+    "n": 10,
+    "mediana": 1653,
+    "q1": 1638.8,
+    "q3": 2675.5,
+    "min": 1616,
+    "max": 3225,
+    "mad": 37
+   },
+   "maiorTarefaMs": {
+    "n": 10,
+    "mediana": 1583.5,
+    "q1": 1552.8,
+    "q3": 2573.3,
+    "min": 0,
+    "max": 3092,
+    "mad": 165.5
+   },
+   "domContentLoadedMs": {
+    "n": 10,
+    "mediana": 1609.5,
+    "q1": 1586.3,
+    "q3": 2600,
+    "min": 1563,
+    "max": 3124,
+    "mad": 46.5
+   }
+  },
+  "memoriaLivreMB": {
+   "n": 200,
+   "mediana": 1343,
+   "q1": 1276.3,
+   "q3": 1452.3,
+   "min": 690,
+   "max": 1732,
+   "mad": 91,
+   "p95": 1558.2
+  }
+ },
+ "decomposicao": {
+  "normal|cor|nenhum|padrao": {
+   "n": 5,
+   "antesMs": 178.6,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1912.7,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 578.6,
+    "codificação JPEG (toDataURL)": 201.9,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.2
+   },
+   "depoisMs": 113.5,
+   "visivelMs": 3038,
+   "sondagemColoridoMs": null,
+   "sondagemSepiaMs": null,
+   "decodificacaoAssincronaMs": null
+  },
+  "normal|sepia|nenhum|padrao": {
+   "n": 5,
+   "antesMs": 177,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1903.7,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 158.6,
+    "codificação JPEG (toDataURL)": 174.1,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.4
+   },
+   "depoisMs": 110.7,
+   "visivelMs": 2525,
+   "sondagemColoridoMs": null,
+   "sondagemSepiaMs": null,
+   "decodificacaoAssincronaMs": null
+  },
+  "normal|cor|terrasen|vetor": {
+   "n": 5,
+   "antesMs": 242.8,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1934.2,
+    "planejamento Terrasen": 31.2,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 572,
+    "codificação JPEG (toDataURL)": 202.4,
+    "construção do SVG": 9.8,
+    "inserção do SVG": 0.3,
+    "outros síncronos do app": 3.3
+   },
+   "depoisMs": 258.6,
+   "visivelMs": 3218,
+   "sondagemColoridoMs": null,
+   "sondagemSepiaMs": null,
+   "decodificacaoAssincronaMs": 72.6
+  },
+  "normal|sepia|terrasen|vetor": {
+   "n": 5,
+   "antesMs": 232.7,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1907.2,
+    "planejamento Terrasen": 29.4,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 280.2,
+    "codificação JPEG (toDataURL)": 197.7,
+    "construção do SVG": 26.1,
+    "inserção do SVG": 0.4,
+    "outros síncronos do app": 0
+   },
+   "depoisMs": 343.1,
+   "visivelMs": 3003,
+   "sondagemColoridoMs": null,
+   "sondagemSepiaMs": null,
+   "decodificacaoAssincronaMs": 74.4
+  },
+  "normal|cor|terrasen|raster": {
+   "n": 5,
+   "antesMs": 188.3,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1996.7,
+    "planejamento Terrasen": 31.4,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 590.1,
+    "codificação JPEG (toDataURL)": 244.4,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.4
+   },
+   "depoisMs": 111.3,
+   "visivelMs": 3159,
+   "sondagemColoridoMs": null,
+   "sondagemSepiaMs": null,
+   "decodificacaoAssincronaMs": null
+  },
+  "normal|sepia|terrasen|raster": {
+   "n": 5,
+   "antesMs": 161.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1896.9,
+    "planejamento Terrasen": 31.6,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 297.6,
+    "codificação JPEG (toDataURL)": 208.1,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.5
+   },
+   "depoisMs": 110.9,
+   "visivelMs": 2695,
+   "sondagemColoridoMs": null,
+   "sondagemSepiaMs": null,
+   "decodificacaoAssincronaMs": null
+  },
+  "normal|cor|adarlan|vetor": {
+   "n": 5,
+   "antesMs": 236,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1933.9,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 4209.8,
+    "campos espaciais (Adarlan)": 546.7,
+    "planejamento e aceitação (Adarlan)": 111.6,
+    "renderização raster": 825.5,
+    "codificação JPEG (toDataURL)": 179.3,
+    "construção do SVG": 17.6,
+    "inserção do SVG": 0.3,
+    "outros síncronos do app": 3.2
+   },
+   "depoisMs": 361.6,
+   "visivelMs": 8460,
+   "sondagemColoridoMs": 2337.8,
+   "sondagemSepiaMs": 1872.7,
+   "decodificacaoAssincronaMs": 77.6
+  },
+  "normal|sepia|adarlan|vetor": {
+   "n": 5,
+   "antesMs": 251.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 2059.6,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 4386.6,
+    "campos espaciais (Adarlan)": 552.7,
+    "planejamento e aceitação (Adarlan)": 107.4,
+    "renderização raster": 507,
+    "codificação JPEG (toDataURL)": 189.6,
+    "construção do SVG": 33.6,
+    "inserção do SVG": 0.4,
+    "outros síncronos do app": 0.7
+   },
+   "depoisMs": 329.9,
+   "visivelMs": 8402,
+   "sondagemColoridoMs": 2379.8,
+   "sondagemSepiaMs": 1928.3,
+   "decodificacaoAssincronaMs": 79.6
+  },
+  "normal|cor|adarlan|raster": {
+   "n": 5,
+   "antesMs": 193.3,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1934.2,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 4241.7,
+    "campos espaciais (Adarlan)": 554.5,
+    "planejamento e aceitação (Adarlan)": 108.5,
+    "renderização raster": 832.9,
+    "codificação JPEG (toDataURL)": 279.4,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.7
+   },
+   "depoisMs": 114.4,
+   "visivelMs": 8291,
+   "sondagemColoridoMs": 2332.4,
+   "sondagemSepiaMs": 1881.4,
+   "decodificacaoAssincronaMs": null
+  },
+  "normal|sepia|adarlan|raster": {
+   "n": 5,
+   "antesMs": 183,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1921.5,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 4269.5,
+    "campos espaciais (Adarlan)": 549.3,
+    "planejamento e aceitação (Adarlan)": 106.2,
+    "renderização raster": 492,
+    "codificação JPEG (toDataURL)": 240.6,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.5
+   },
+   "depoisMs": 123.4,
+   "visivelMs": 7884,
+   "sondagemColoridoMs": 2344.6,
+   "sondagemSepiaMs": 1946.2,
+   "decodificacaoAssincronaMs": null
+  },
+  "normal|cor|ambos|vetor": {
+   "n": 5,
+   "antesMs": 237.2,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1955.9,
+    "planejamento Terrasen": 32.2,
+    "observação do relevo (2 sondagens)": 4455.8,
+    "campos espaciais (Adarlan)": 562.4,
+    "planejamento e aceitação (Adarlan)": 106.1,
+    "renderização raster": 849.1,
+    "codificação JPEG (toDataURL)": 169.6,
+    "construção do SVG": 21.8,
+    "inserção do SVG": 0.4,
+    "outros síncronos do app": 3.3
+   },
+   "depoisMs": 330.5,
+   "visivelMs": 8905,
+   "sondagemColoridoMs": 2401.1,
+   "sondagemSepiaMs": 2033.8,
+   "decodificacaoAssincronaMs": 80
+  },
+  "normal|sepia|ambos|vetor": {
+   "n": 5,
+   "antesMs": 223.9,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1943.6,
+    "planejamento Terrasen": 31.5,
+    "observação do relevo (2 sondagens)": 4485.2,
+    "campos espaciais (Adarlan)": 567.8,
+    "planejamento e aceitação (Adarlan)": 104.3,
+    "renderização raster": 527.1,
+    "codificação JPEG (toDataURL)": 188.1,
+    "construção do SVG": 45,
+    "inserção do SVG": 0.4,
+    "outros síncronos do app": 0.5
+   },
+   "depoisMs": 367.4,
+   "visivelMs": 8605,
+   "sondagemColoridoMs": 2374.6,
+   "sondagemSepiaMs": 2124.3,
+   "decodificacaoAssincronaMs": 90.7
+  },
+  "normal|cor|ambos|raster": {
+   "n": 5,
+   "antesMs": 181.4,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1964.4,
+    "planejamento Terrasen": 29.4,
+    "observação do relevo (2 sondagens)": 4374,
+    "campos espaciais (Adarlan)": 571.9,
+    "planejamento e aceitação (Adarlan)": 102.7,
+    "renderização raster": 837.3,
+    "codificação JPEG (toDataURL)": 303,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.5
+   },
+   "depoisMs": 113.2,
+   "visivelMs": 8452,
+   "sondagemColoridoMs": 2331.2,
+   "sondagemSepiaMs": 2050.2,
+   "decodificacaoAssincronaMs": null
+  },
+  "normal|sepia|ambos|raster": {
+   "n": 5,
+   "antesMs": 189,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1949.8,
+    "planejamento Terrasen": 31.4,
+    "observação do relevo (2 sondagens)": 4394.6,
+    "campos espaciais (Adarlan)": 565.5,
+    "planejamento e aceitação (Adarlan)": 105.4,
+    "renderização raster": 517.8,
+    "codificação JPEG (toDataURL)": 259.3,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.7
+   },
+   "depoisMs": 114.4,
+   "visivelMs": 8105,
+   "sondagemColoridoMs": 2343.1,
+   "sondagemSepiaMs": 2053.5,
+   "decodificacaoAssincronaMs": null
+  }
+ },
+ "alternancia": {
+  "normal|cor|nenhum|padrao": {
+   "primeira": {
+    "n": 5,
+    "mediana": 1807,
+    "q1": 1785,
+    "q3": 1838,
+    "min": 1767,
+    "max": 1847,
+    "mad": 31
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 84,
+    "q1": 82,
+    "q3": 87,
+    "min": 78,
+    "max": 94,
+    "mad": 3
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 92,
+    "q1": 77,
+    "q3": 92,
+    "min": 75,
+    "max": 96,
+    "mad": 4
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 78,
+    "q1": 77,
+    "q3": 80,
+    "min": 76,
+    "max": 89,
+    "mad": 2
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1752,
+    "q1": 1727,
+    "q3": 1776,
+    "min": 1707,
+    "max": 1783,
+    "mad": 25
+   }
+  },
+  "normal|sepia|nenhum|padrao": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2285,
+    "q1": 2254,
+    "q3": 2325,
+    "min": 2236,
+    "max": 2834,
+    "mad": 40
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 85,
+    "q1": 78,
+    "q3": 85,
+    "min": 76,
+    "max": 97,
+    "mad": 7
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 79,
+    "q1": 77,
+    "q3": 80,
+    "min": 76,
+    "max": 96,
+    "mad": 2
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 81,
+    "q1": 78,
+    "q3": 82,
+    "min": 76,
+    "max": 94,
+    "mad": 3
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2226,
+    "q1": 2189,
+    "q3": 2265,
+    "min": 2179,
+    "max": 2760,
+    "mad": 39
+   }
+  },
+  "normal|cor|terrasen|vetor": {
+   "primeira": {
+    "n": 5,
+    "mediana": 1997,
+    "q1": 1985,
+    "q3": 2024,
+    "min": 1933,
+    "max": 2025,
+    "mad": 27
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 104,
+    "q1": 101,
+    "q3": 105,
+    "min": 96,
+    "max": 106,
+    "mad": 2
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 100,
+    "q1": 95,
+    "q3": 104,
+    "min": 94,
+    "max": 106,
+    "mad": 5
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 95,
+    "q1": 94,
+    "q3": 99,
+    "min": 92,
+    "max": 102,
+    "mad": 3
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1875,
+    "q1": 1873,
+    "q3": 1910,
+    "min": 1811,
+    "max": 1911,
+    "mad": 35
+   }
+  },
+  "normal|sepia|terrasen|vetor": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2252,
+    "q1": 2244,
+    "q3": 2268,
+    "min": 2239,
+    "max": 2500,
+    "mad": 13
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 103,
+    "q1": 96,
+    "q3": 106,
+    "min": 96,
+    "max": 115,
+    "mad": 7
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 98,
+    "q1": 96,
+    "q3": 101,
+    "min": 95,
+    "max": 106,
+    "mad": 3
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 100,
+    "q1": 94,
+    "q3": 103,
+    "min": 92,
+    "max": 104,
+    "mad": 4
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2159,
+    "q1": 2138,
+    "q3": 2171,
+    "min": 2120,
+    "max": 2345,
+    "mad": 21
+   }
+  },
+  "normal|cor|terrasen|raster": {
+   "primeira": {
+    "n": 5,
+    "mediana": 1947,
+    "q1": 1937,
+    "q3": 1972,
+    "min": 1895,
+    "max": 2181,
+    "mad": 25
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 86,
+    "q1": 83,
+    "q3": 86,
+    "min": 81,
+    "max": 92,
+    "mad": 3
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 84,
+    "q1": 79,
+    "q3": 85,
+    "min": 76,
+    "max": 87,
+    "mad": 3
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 91,
+    "q1": 86,
+    "q3": 91,
+    "min": 80,
+    "max": 92,
+    "mad": 1
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1888,
+    "q1": 1880,
+    "q3": 1908,
+    "min": 1837,
+    "max": 2116,
+    "mad": 20
+   }
+  },
+  "normal|sepia|terrasen|raster": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2259,
+    "q1": 2239,
+    "q3": 2261,
+    "min": 2223,
+    "max": 2336,
+    "mad": 20
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 83,
+    "q1": 82,
+    "q3": 85,
+    "min": 81,
+    "max": 85,
+    "mad": 2
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 81,
+    "q1": 79,
+    "q3": 83,
+    "min": 78,
+    "max": 101,
+    "mad": 2
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 79,
+    "q1": 78,
+    "q3": 84,
+    "min": 76,
+    "max": 89,
+    "mad": 3
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2198,
+    "q1": 2173,
+    "q3": 2198,
+    "min": 2158,
+    "max": 2281,
+    "mad": 25
+   }
+  },
+  "normal|cor|adarlan|vetor": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2035,
+    "q1": 2023,
+    "q3": 2239,
+    "min": 2014,
+    "max": 2436,
+    "mad": 21
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 99,
+    "q1": 99,
+    "q3": 105,
+    "min": 94,
+    "max": 119,
+    "mad": 5
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 100,
+    "q1": 93,
+    "q3": 107,
+    "min": 92,
+    "max": 107,
+    "mad": 7
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 96,
+    "q1": 95,
+    "q3": 106,
+    "min": 95,
+    "max": 107,
+    "mad": 1
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1915,
+    "q1": 1903,
+    "q3": 2106,
+    "min": 1886,
+    "max": 2292,
+    "mad": 29
+   }
+  },
+  "normal|sepia|adarlan|vetor": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2345,
+    "q1": 2336,
+    "q3": 2401,
+    "min": 2304,
+    "max": 2827,
+    "mad": 41
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 95,
+    "q1": 93,
+    "q3": 101,
+    "min": 93,
+    "max": 101,
+    "mad": 2
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 111,
+    "q1": 107,
+    "q3": 115,
+    "min": 93,
+    "max": 116,
+    "mad": 4
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 93,
+    "q1": 93,
+    "q3": 94,
+    "min": 92,
+    "max": 98,
+    "mad": 1
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2244,
+    "q1": 2242,
+    "q3": 2270,
+    "min": 2183,
+    "max": 2712,
+    "mad": 26
+   }
+  },
+  "normal|cor|adarlan|raster": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2074,
+    "q1": 1987,
+    "q3": 2089,
+    "min": 1984,
+    "max": 2328,
+    "mad": 87
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 89,
+    "q1": 88,
+    "q3": 91,
+    "min": 83,
+    "max": 99,
+    "mad": 2
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 79,
+    "q1": 77,
+    "q3": 86,
+    "min": 77,
+    "max": 88,
+    "mad": 2
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 87,
+    "q1": 85,
+    "q3": 91,
+    "min": 78,
+    "max": 92,
+    "mad": 4
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1995,
+    "q1": 1923,
+    "q3": 2013,
+    "min": 1920,
+    "max": 2262,
+    "mad": 72
+   }
+  },
+  "normal|sepia|adarlan|raster": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2453,
+    "q1": 2406,
+    "q3": 2519,
+    "min": 2399,
+    "max": 2971,
+    "mad": 54
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 86,
+    "q1": 82,
+    "q3": 94,
+    "min": 75,
+    "max": 103,
+    "mad": 8
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 83,
+    "q1": 80,
+    "q3": 85,
+    "min": 79,
+    "max": 91,
+    "mad": 3
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 83,
+    "q1": 82,
+    "q3": 85,
+    "min": 75,
+    "max": 98,
+    "mad": 2
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2395,
+    "q1": 2354,
+    "q3": 2458,
+    "min": 2341,
+    "max": 2904,
+    "mad": 54
+   }
+  },
+  "normal|cor|ambos|vetor": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2116,
+    "q1": 2091,
+    "q3": 2121,
+    "min": 2043,
+    "max": 2259,
+    "mad": 25
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 102,
+    "q1": 102,
+    "q3": 107,
+    "min": 93,
+    "max": 115,
+    "mad": 5
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 106,
+    "q1": 98,
+    "q3": 110,
+    "min": 97,
+    "max": 112,
+    "mad": 6
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 100,
+    "q1": 96,
+    "q3": 102,
+    "min": 93,
+    "max": 111,
+    "mad": 4
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1944,
+    "q1": 1914,
+    "q3": 1981,
+    "min": 1879,
+    "max": 2083,
+    "mad": 37
+   }
+  },
+  "normal|sepia|ambos|vetor": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2454,
+    "q1": 2449,
+    "q3": 2714,
+    "min": 2436,
+    "max": 2878,
+    "mad": 18
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 103,
+    "q1": 98,
+    "q3": 108,
+    "min": 97,
+    "max": 116,
+    "mad": 5
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 104,
+    "q1": 99,
+    "q3": 107,
+    "min": 95,
+    "max": 109,
+    "mad": 5
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 95,
+    "q1": 93,
+    "q3": 103,
+    "min": 92,
+    "max": 109,
+    "mad": 3
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2299,
+    "q1": 2295,
+    "q3": 2552,
+    "min": 2270,
+    "max": 2763,
+    "mad": 29
+   }
+  },
+  "normal|cor|ambos|raster": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2121,
+    "q1": 2003,
+    "q3": 2175,
+    "min": 1997,
+    "max": 2187,
+    "mad": 66
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 84,
+    "q1": 83,
+    "q3": 88,
+    "min": 79,
+    "max": 91,
+    "mad": 4
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 85,
+    "q1": 84,
+    "q3": 87,
+    "min": 80,
+    "max": 93,
+    "mad": 2
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 82,
+    "q1": 78,
+    "q3": 87,
+    "min": 78,
+    "max": 101,
+    "mad": 4
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2055,
+    "q1": 1946,
+    "q3": 2115,
+    "min": 1941,
+    "max": 2132,
+    "mad": 77
+   }
+  },
+  "normal|sepia|ambos|raster": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2501,
+    "q1": 2470,
+    "q3": 2600,
+    "min": 2453,
+    "max": 2652,
+    "mad": 48
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 85,
+    "q1": 81,
+    "q3": 85,
+    "min": 62,
+    "max": 87,
+    "mad": 2
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 82,
+    "q1": 82,
+    "q3": 89,
+    "min": 79,
+    "max": 90,
+    "mad": 3
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 85,
+    "q1": 79,
+    "q3": 91,
+    "min": 77,
+    "max": 102,
+    "mad": 6
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2437,
+    "q1": 2402,
+    "q3": 2543,
+    "min": 2396,
+    "max": 2589,
+    "mad": 41
+   }
+  },
+  "ref|cor|nenhum|padrao": {
+   "primeira": {
+    "n": 5,
+    "mediana": 1783,
+    "q1": 1753,
+    "q3": 1796,
+    "min": 1567,
+    "max": 1821,
+    "mad": 30
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 82,
+    "q1": 82,
+    "q3": 84,
+    "min": 81,
+    "max": 86,
+    "mad": 1
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 80,
+    "q1": 80,
+    "q3": 81,
+    "min": 77,
+    "max": 86,
+    "mad": 1
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 79,
+    "q1": 78,
+    "q3": 85,
+    "min": 76,
+    "max": 90,
+    "mad": 3
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1723,
+    "q1": 1692,
+    "q3": 1726,
+    "min": 1508,
+    "max": 1762,
+    "mad": 31
+   }
+  },
+  "ref|sepia|nenhum|padrao": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2267,
+    "q1": 2242,
+    "q3": 2271,
+    "min": 2236,
+    "max": 2306,
+    "mad": 25
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 82,
+    "q1": 79,
+    "q3": 86,
+    "min": 77,
+    "max": 90,
+    "mad": 4
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 77,
+    "q1": 75,
+    "q3": 78,
+    "min": 75,
+    "max": 79,
+    "mad": 2
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 80,
+    "q1": 80,
+    "q3": 83,
+    "min": 79,
+    "max": 91,
+    "mad": 1
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2207,
+    "q1": 2181,
+    "q3": 2209,
+    "min": 2181,
+    "max": 2243,
+    "mad": 26
+   }
+  },
+  "ref|cor|terrasen|vetor": {
+   "primeira": {
+    "n": 5,
+    "mediana": 1985,
+    "q1": 1963,
+    "q3": 1985,
+    "min": 1961,
+    "max": 1991,
+    "mad": 6
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 104,
+    "q1": 103,
+    "q3": 106,
+    "min": 101,
+    "max": 110,
+    "mad": 2
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 96,
+    "q1": 94,
+    "q3": 105,
+    "min": 94,
+    "max": 107,
+    "mad": 2
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 103,
+    "q1": 95,
+    "q3": 107,
+    "min": 94,
+    "max": 108,
+    "mad": 5
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1860,
+    "q1": 1848,
+    "q3": 1870,
+    "min": 1843,
+    "max": 1872,
+    "mad": 12
+   }
+  },
+  "ref|sepia|terrasen|vetor": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2294,
+    "q1": 2261,
+    "q3": 2347,
+    "min": 2241,
+    "max": 2391,
+    "mad": 53
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 103,
+    "q1": 101,
+    "q3": 106,
+    "min": 98,
+    "max": 108,
+    "mad": 3
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 96,
+    "q1": 95,
+    "q3": 106,
+    "min": 93,
+    "max": 108,
+    "mad": 3
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 106,
+    "q1": 97,
+    "q3": 107,
+    "min": 92,
+    "max": 113,
+    "mad": 7
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2186,
+    "q1": 2162,
+    "q3": 2248,
+    "min": 2143,
+    "max": 2286,
+    "mad": 43
+   }
+  },
+  "ref|cor|terrasen|raster": {
+   "primeira": {
+    "n": 5,
+    "mediana": 1978,
+    "q1": 1951,
+    "q3": 2017,
+    "min": 1938,
+    "max": 2049,
+    "mad": 39
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 89,
+    "q1": 84,
+    "q3": 91,
+    "min": 75,
+    "max": 100,
+    "mad": 5
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 80,
+    "q1": 79,
+    "q3": 81,
+    "min": 75,
+    "max": 81,
+    "mad": 1
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 77,
+    "q1": 77,
+    "q3": 78,
+    "min": 76,
+    "max": 79,
+    "mad": 1
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 1918,
+    "q1": 1894,
+    "q3": 1955,
+    "min": 1882,
+    "max": 1983,
+    "mad": 36
+   }
+  },
+  "ref|sepia|terrasen|raster": {
+   "primeira": {
+    "n": 5,
+    "mediana": 2238,
+    "q1": 2234,
+    "q3": 2286,
+    "min": 2233,
+    "max": 2321,
+    "mad": 5
+   },
+   "volta": {
+    "n": 5,
+    "mediana": 84,
+    "q1": 84,
+    "q3": 86,
+    "min": 76,
+    "max": 89,
+    "mad": 2
+   },
+   "terceira": {
+    "n": 5,
+    "mediana": 79,
+    "q1": 78,
+    "q3": 80,
+    "min": 78,
+    "max": 89,
+    "mad": 1
+   },
+   "quarta": {
+    "n": 5,
+    "mediana": 81,
+    "q1": 79,
+    "q3": 82,
+    "min": 76,
+    "max": 96,
+    "mad": 2
+   },
+   "maiorTarefaNaPrimeiraMs": {
+    "n": 5,
+    "mediana": 2184,
+    "q1": 2177,
+    "q3": 2230,
+    "min": 2172,
+    "max": 2254,
+    "mad": 12
+   }
+  }
+ },
+ "alternanciaDecomposta": {
+  "normal|cor|nenhum|padrao": {
+   "totalMs": 1819.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1405.8,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 189.4,
+    "codificação JPEG (toDataURL)": 151,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.5999999999999943
+   }
+  },
+  "normal|sepia|nenhum|padrao": {
+   "totalMs": 2324,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1423,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 583.7,
+    "codificação JPEG (toDataURL)": 248.5,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0
+   }
+  },
+  "normal|cor|terrasen|vetor": {
+   "totalMs": 2370,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1625.1,
+    "planejamento Terrasen": 38.2,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 363.5,
+    "codificação JPEG (toDataURL)": 185,
+    "construção do SVG": 22.5,
+    "inserção do SVG": 0.2,
+    "outros síncronos do app": 0
+   }
+  },
+  "normal|sepia|terrasen|vetor": {
+   "totalMs": 2329.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1400.8,
+    "planejamento Terrasen": 25.1,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 620.2,
+    "codificação JPEG (toDataURL)": 148.5,
+    "construção do SVG": 8.8,
+    "inserção do SVG": 0.2,
+    "outros síncronos do app": 2.4000000000000057
+   }
+  },
+  "normal|cor|terrasen|raster": {
+   "totalMs": 1959.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1392.8,
+    "planejamento Terrasen": 24.6,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 295.6,
+    "codificação JPEG (toDataURL)": 173,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.5999999999999943
+   }
+  },
+  "normal|sepia|terrasen|raster": {
+   "totalMs": 2410.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1535.9,
+    "planejamento Terrasen": 25.1,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0,
+    "renderização raster": 596.4,
+    "codificação JPEG (toDataURL)": 181.5,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.09999999999999432
+   }
+  },
+  "normal|cor|adarlan|vetor": {
+   "totalMs": 2136,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1415.8,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0.3,
+    "renderização raster": 445.3,
+    "codificação JPEG (toDataURL)": 111.5,
+    "construção do SVG": 29.1,
+    "inserção do SVG": 0.2,
+    "outros síncronos do app": 0
+   }
+  },
+  "normal|sepia|adarlan|vetor": {
+   "totalMs": 2461.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1375.5,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0.4,
+    "renderização raster": 831.4,
+    "codificação JPEG (toDataURL)": 119.5,
+    "construção do SVG": 13.2,
+    "inserção do SVG": 0.2,
+    "outros síncronos do app": 2.5
+   }
+  },
+  "normal|cor|adarlan|raster": {
+   "totalMs": 2045.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1390.1,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0.4,
+    "renderização raster": 425.6,
+    "codificação JPEG (toDataURL)": 156.5,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.09999999999999432
+   }
+  },
+  "normal|sepia|adarlan|raster": {
+   "totalMs": 2475,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1396.8,
+    "planejamento Terrasen": 0,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0.3,
+    "renderização raster": 818.8,
+    "codificação JPEG (toDataURL)": 189,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0
+   }
+  },
+  "normal|cor|ambos|vetor": {
+   "totalMs": 2076.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1360.9,
+    "planejamento Terrasen": 22.4,
+    "observação do relevo (2 sondagens)": 0.1,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0.1,
+    "renderização raster": 420.2,
+    "codificação JPEG (toDataURL)": 105.5,
+    "construção do SVG": 35.1,
+    "inserção do SVG": 0.3,
+    "outros síncronos do app": 0
+   }
+  },
+  "normal|sepia|ambos|vetor": {
+   "totalMs": 2425,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1364.7,
+    "planejamento Terrasen": 22.2,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0.2,
+    "renderização raster": 744.8,
+    "codificação JPEG (toDataURL)": 118,
+    "construção do SVG": 18.3,
+    "inserção do SVG": 0.3,
+    "outros síncronos do app": 2.700000000000003
+   }
+  },
+  "normal|cor|ambos|raster": {
+   "totalMs": 2267.5,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1415.6,
+    "planejamento Terrasen": 23.8,
+    "observação do relevo (2 sondagens)": 0.1,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0.1,
+    "renderização raster": 591.7,
+    "codificação JPEG (toDataURL)": 173.5,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.19999999999998863
+   }
+  },
+  "normal|sepia|ambos|raster": {
+   "totalMs": 2832,
+   "fatiasMs": {
+    "geração do terreno (elevação)": 1453.8,
+    "planejamento Terrasen": 23.4,
+    "observação do relevo (2 sondagens)": 0,
+    "campos espaciais (Adarlan)": 0,
+    "planejamento e aceitação (Adarlan)": 0.2,
+    "renderização raster": 818.5,
+    "codificação JPEG (toDataURL)": 471.5,
+    "construção do SVG": 0,
+    "inserção do SVG": 0,
+    "outros síncronos do app": 0.10000000000002274
+   }
+  }
+ }
+}

@@ -4,6 +4,24 @@ import lugaresJson from '../data/lugares.json'
 import type { Place } from '../types'
 
 const lugares = lugaresJson as Place[]
+describe('mulberry32: copiar e avançar o gerador', () => {
+  it.each([0, 1, 7, 4097, MAP_W * MAP_H])('pular(%i) deixa o gerador como se os valores tivessem sido sorteados', (n) => {
+    const sorteado = mulberry32(11)
+    for (let i = 0; i < n; i++) sorteado()
+    const pulado = mulberry32(11)
+    pulado.pular(n)
+    for (let i = 0; i < 8; i++) expect(pulado()).toBe(sorteado())
+  })
+
+  it('clonar() continua do mesmo ponto e não mexe no original', () => {
+    const rnd = mulberry32(184)
+    for (let i = 0; i < 100; i++) rnd()
+    const copia = rnd.clonar()
+    const daCopia = [copia(), copia(), copia()]
+    expect([rnd(), rnd(), rnd()]).toEqual(daCopia)
+  })
+})
+
 const base = criarGeografia(mulberry32(11), MAP_W, MAP_H, 'v1')
 
 describe('terreno v1: a refatoração não mudou o mapa aprovado', () => {

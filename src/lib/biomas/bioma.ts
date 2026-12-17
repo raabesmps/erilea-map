@@ -29,7 +29,7 @@ export interface EntradaBioma {
   ocupacao: Ocupacao
   /**
    * The map's DEFAULT relief symbols (mountains, hill arcs) of BOTH modes, merged; `excluirBioma` is the biome asking, so the
-   * observation is made without it. Optional and lazy (it can cost a partial render): only a plan that needs it calls it.
+   * result belongs to the map without it. Optional and lazy (it plans the default symbols of both modes): only a plan that needs it calls it.
    */
   relevoPadrao?: (excluirBioma: string) => readonly SimboloRelevo[]
 }

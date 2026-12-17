@@ -11,6 +11,7 @@ import { copyFileSync, mkdirSync, readFileSync, rmSync, symlinkSync, writeFileSy
 import { createConnection } from 'node:net'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { estat, zoomMedido } from './comum.mjs'
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const REF = 'e34b710fd729b6f0f1979dffaaa13990d971e401'
@@ -59,35 +60,6 @@ async function subir(porta, cwd) {
     await new Promise((r) => setTimeout(r, 500))
   }
   throw new Error(`servidor ${porta} não subiu`)
-}
-
-const estat = (v) => {
-  const a = [...v].sort((x, y) => x - y)
-  const q = (p) => a[Math.min(a.length - 1, Math.floor(p * a.length))]
-  return { n: a.length, mediana: +q(0.5).toFixed(2), p95: +q(0.95).toFixed(2), max: +a[a.length - 1].toFixed(2) }
-}
-
-/** Samples frame intervals (rAF) for `ms` after a zoom key press; returns the intervals in ms. */
-async function zoomMedido(page, tecla, ms = 1100) {
-  const p = page.evaluate(
-    (ms) =>
-      new Promise((res) => {
-        const dts = []
-        let last = performance.now()
-        const t0 = last
-        const f = () => {
-          const n = performance.now()
-          dts.push(n - last)
-          last = n
-          if (n - t0 < ms) requestAnimationFrame(f)
-          else res(dts.slice(1))
-        }
-        requestAnimationFrame(f)
-      }),
-    ms,
-  )
-  await page.keyboard.press(tecla)
-  return p
 }
 
 async function preparar(page, base, modo, svgEstado, mascara) {
