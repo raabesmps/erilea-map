@@ -1,10 +1,10 @@
-﻿import { desenharHidroClassico, paintColorido, planejarClassico, tracarRios } from './colorir'
+﻿import { desenharHidroClassico, hidrografiaDoTerreno, paintColorido, planejarClassico, reservarGrao } from './colorir'
 import type { ProtoTerrasen } from './proto/terrasen'
 import { assinaturaDosAtivos, normalizarBiomas, type OpcoesBiomas } from './biomas/registro'
 import type { SimboloRelevo } from './biomas/bioma'
 import { desenharFundos, substituidoEm } from './biomas/registro'
 import { desenharGlifo } from './biomas/glifos'
-import { ativos, criarObstaculos, lagoPoligono, rioPontos, type NivelHidro, type Obstaculos } from './hidrografia'
+import { ativos, type NivelHidro, type Obstaculos } from './hidrografia'
 import { criarGeografia, GEO_PADRAO, mulberry32, MAP_H, MAP_W, type GeoId } from './geografia'
 import { desenharVinheta, GRAO_PIXEL } from './envelhecimento'
 
@@ -82,6 +82,7 @@ export function renderTerrain(W = MAP_W, H = MAP_H, seed = 11, style: MapStyle =
 
   const img = ctx.createImageData(W, H)
   const d = img.data
+  const grao = reservarGrao(rnd, W, H)
 
   for (let y = 0; y < H; y++) {
     for (let x = 0; x < W; x++) {
@@ -90,7 +91,7 @@ export function renderTerrain(W = MAP_W, H = MAP_H, seed = 11, style: MapStyle =
       let r: number
       let g: number
       let b: number
-      const grain = (rnd() - 0.5) * GRAO_PIXEL.sepia
+      const grain = (grao() - 0.5) * GRAO_PIXEL.sepia
       if (e > 0) {
         // land: paper with slope shading, darker toward the highlands
         const t = Math.min(1, Math.max(0, (e - 0.1) / 0.6))
@@ -136,10 +137,7 @@ export function renderTerrain(W = MAP_W, H = MAP_H, seed = 11, style: MapStyle =
   }
   ctx.putImageData(img, 0, 0)
 
-  const hidro = ativos(nivel)
-  const lagos = hidro.lagos.map((l) => lagoPoligono(l, W, H))
-  const rios = [...tracarRios({ W, H, at, noise: n2 }, hidro.substituidos).map((r) => r.pts), ...hidro.rios.map((r) => rioPontos(r, W, H, at))]
-  const obst = criarObstaculos(lagos, rios)
+  const { lagos, rios, obst } = hidrografiaDoTerreno({ W, H, at, noise: n2 }, ativos(nivel))
   const biomasAtivos = biomas.ativos
   const pr = biomasAtivos.length ? planejarClassico({ W, H, at, noise: n2 }, biomasAtivos, obst, biomas.registro, biomas.relevoPadrao) : undefined
   if (pr) biomas.aoPlanejar?.(pr)
@@ -161,21 +159,21 @@ export function renderTerrain(W = MAP_W, H = MAP_H, seed = 11, style: MapStyle =
   return canvas
 }
 
-function drawGlyphs(
-  ctx: CanvasRenderingContext2D,
+type SimboloClassico = { x: number; y: number; tipo: 'montanha' | 'arvore' | 'colina'; tam: number }
+
+/**
+ * Decides the default symbols of the sepia map. Every random draw happens here and nothing is drawn; symbols touching water are
+ * left out of the result, but still take their draws.
+ */
+function planejarGlifosClassico(
   W: number,
   H: number,
   at: (x: number, y: number) => number,
   rnd: () => number,
   noise: (x: number, y: number) => number,
   obst?: Obstaculos,
-  omitir?: (x: number, y: number, tipo: string) => boolean,
-  /** Diagnostics only: receives every default symbol that is not blocked by water, before any biome replacement. */
-  coletar?: (itens: { x: number; y: number; tipo: string; tam: number }[]) => void,
-) {
-  const vistos: { x: number; y: number; tipo: string; tam: number }[] = []
-  ctx.lineJoin = 'round'
-  ctx.lineCap = 'round'
+): SimboloClassico[] {
+  const vistos: SimboloClassico[] = []
   const step = 26
   for (let gy = 90; gy < H - 90; gy += step) {
     for (let gx = 90; gx < W - 90; gx += step) {
@@ -186,26 +184,35 @@ function drawGlyphs(
       // low-frequency noise groups the glyphs into mountain ranges and woods
       const range = noise((x / W) * 5 + 30, (y / W) * 5 + 30)
       const wood = noise((x / W) * 6 + 60, (y / W) * 6)
-      // same random draws as always; glyphs touching water (or replaced by the prototype) are skipped only at draw time
-      // a symbol is observed when water does not block it (whatever a biome later replaces) and drawn when nothing blocks it
-      const emite = (tipo: string, s: number, desenha: () => void) => {
-        const agua = obst?.perto(x, y, 6 + s * 0.8)
-        if (!agua) vistos.push({ x, y, tipo, tam: s })
-        if (agua || omitir?.(x, y, tipo)) return
-        desenha()
+      const emite = (tipo: SimboloClassico['tipo'], tam: number) => {
+        if (!obst?.perto(x, y, 6 + tam * 0.8)) vistos.push({ x, y, tipo, tam })
       }
-      if (range > 0.28 && e > 0.18 && rnd() < 0.65) {
-        const s = 12 + rnd() * 10
-        emite('montanha', s, () => mountain(ctx, x, y, s))
-      } else if (wood > 0.12 && e > 0.1 && rnd() < 0.55) {
-        const s = 6 + rnd() * 4
-        emite('arvore', s, () => tree(ctx, x, y, s))
-      } else if (rnd() < 0.025) {
-        const s = 10 + rnd() * 6
-        emite('colina', s, () => hill(ctx, x, y, s))
-      }
+      if (range > 0.28 && e > 0.18 && rnd() < 0.65) emite('montanha', 12 + rnd() * 10)
+      else if (wood > 0.12 && e > 0.1 && rnd() < 0.55) emite('arvore', 6 + rnd() * 4)
+      else if (rnd() < 0.025) emite('colina', 10 + rnd() * 6)
     }
   }
+  return vistos
+}
+
+const DESENHO_CLASSICO = { montanha: mountain, arvore: tree, colina: hill }
+
+function drawGlyphs(
+  ctx: CanvasRenderingContext2D,
+  W: number,
+  H: number,
+  at: (x: number, y: number) => number,
+  rnd: () => number,
+  noise: (x: number, y: number) => number,
+  obst?: Obstaculos,
+  omitir?: (x: number, y: number, tipo: string) => boolean,
+  /** Diagnostics only: receives every default symbol that is not blocked by water, before any biome replacement. */
+  coletar?: (itens: SimboloClassico[]) => void,
+) {
+  ctx.lineJoin = 'round'
+  ctx.lineCap = 'round'
+  const vistos = planejarGlifosClassico(W, H, at, rnd, noise, obst)
+  for (const { x, y, tipo, tam } of vistos) if (!omitir?.(x, y, tipo)) DESENHO_CLASSICO[tipo](ctx, x, y, tam)
   coletar?.(vistos)
 }
 

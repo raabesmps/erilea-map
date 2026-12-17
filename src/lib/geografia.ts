@@ -123,14 +123,31 @@ export interface Rugosidade {
 
 export const RUGOSIDADE: Record<GeoId, Rugosidade[]> = { v1: [], v2: [], v3: [{ cx: 0.83, cy: 0.47, r: 0.12, warp: 0.019, rug: 0.06 }] }
 
-export function mulberry32(seed: number) {
+/** The map's random stream. Besides drawing values it can be copied, or advanced without computing the values. */
+export interface Gerador {
+  (): number
+  /** Independent generator at the same point of the stream. */
+  clonar(): Gerador
+  /** Leaves the generator exactly as if `n` values had been drawn (constant time). */
+  pular(n: number): void
+}
+
+/** How much mulberry32's state moves per draw: drawing and skipping share it. */
+const PASSO_MULBERRY = 0x6d2b79f5
+
+export function mulberry32(seed: number): Gerador {
   let a = seed
-  return () => {
-    a = (a + 0x6d2b79f5) | 0
+  const rnd = (() => {
+    a = (a + PASSO_MULBERRY) | 0
     let t = Math.imul(a ^ (a >>> 15), 1 | a)
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }) as Gerador
+  rnd.clonar = () => mulberry32(a)
+  rnd.pular = (n) => {
+    a = (a + Math.imul(n, PASSO_MULBERRY)) | 0
   }
+  return rnd
 }
 
 export type Elevacao = (x: number, y: number) => number
