@@ -13,6 +13,38 @@ import { fileURLToPath } from 'node:url'
 const FIXTURE = fileURLToPath(new URL('../fixtures/relevo-p6.json', import.meta.url))
 const SEMENTES = [11, 184, 21, 37]
 
+for (const estilo of ['colorido', 'classico'] as const) {
+  test(`com Adarlan pedindo o relevo, o mapa ${estilo} gera o terreno uma única vez e não chama renderTerrain de dentro`, async ({ page }) => {
+    await page.goto('/tests/navegador/pagina.html')
+    const r = await page.evaluate(async (estilo) => {
+      const T = await import('/src/lib/terreno.ts')
+      const R = await import('/src/lib/biomas/registro.ts')
+      T.limparSondagensDeRelevo()
+      // every renderTerrain call allocates exactly one Float32Array(W * H), and nothing else allocates that size
+      const Original = window.Float32Array
+      let terrenos = 0
+      window.Float32Array = new Proxy(Original, {
+        construct(alvo, args, nt) {
+          if (args[0] === 2400 * 1680) terrenos++
+          return Reflect.construct(alvo, args, nt) as object
+        },
+      })
+      let glifos = 0
+      try {
+        T.renderTerrain(2400, 1680, 11, estilo, 'v3', 'alta', {
+          ativos: R.ativosDoEstado({ terrasen: 'AB', adarlan: estilo === 'colorido' ? 'A2d3r' : 'A3d3r' }, { vetor: true }),
+          aoPlanejar: (planos) => (glifos = planos.find((p) => p.ativo.bioma.id === 'adarlan')?.plano.glifos.length ?? 0),
+        })
+      } finally {
+        window.Float32Array = Original
+      }
+      return { terrenos, glifos }
+    }, estilo)
+    // the 56 glyphs prove that the D3r plan, which asks for the relief, really ran
+    expect(r).toEqual({ terrenos: 1, glifos: 56 })
+  })
+}
+
 for (const semente of SEMENTES) {
   test(`relevo padrão dos dois modos, semente ${semente}: igual ao dos pintores e ao registrado antes da P6`, async ({ page }) => {
     await page.goto('/tests/navegador/pagina.html')

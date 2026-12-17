@@ -1,11 +1,11 @@
-﻿import { desenharHidroClassico, hidrografiaDoTerreno, paintColorido, planejarClassico, reservarGrao } from './colorir'
+﻿import { buildField, desenharHidroClassico, hidrografiaDoTerreno, paintColorido, planejarClassico, planejarGlifos, planejarOndas, reservarGrao } from './colorir'
 import type { ProtoTerrasen } from './proto/terrasen'
 import { assinaturaDosAtivos, normalizarBiomas, type OpcoesBiomas } from './biomas/registro'
 import type { SimboloRelevo } from './biomas/bioma'
 import { desenharFundos, substituidoEm } from './biomas/registro'
 import { desenharGlifo } from './biomas/glifos'
 import { ativos, type NivelHidro, type Obstaculos } from './hidrografia'
-import { criarGeografia, GEO_PADRAO, mulberry32, MAP_H, MAP_W, type GeoId } from './geografia'
+import { criarGeografia, GEO_PADRAO, mulberry32, MAP_H, MAP_W, type Gerador, type GeoId } from './geografia'
 import { desenharVinheta, GRAO_PIXEL } from './envelhecimento'
 
 export type MapStyle = 'colorido' | 'classico'
@@ -24,34 +24,53 @@ const LAND_HI: [number, number, number] = [214, 190, 142]
 const SEA: [number, number, number] = [205, 192, 154]
 const SEA_DEEP: [number, number, number] = [188, 172, 132]
 
-// ---- default relief of both modes, observed without rendering (used by a biome that must avoid it) --------------------------------
-const PARADA = Symbol('relevo observado')
+/** Everything a render derives from (W, H, seed, geo) before any mode-specific work. */
+interface Terreno {
+  elev: Float32Array
+  at: (x: number, y: number) => number
+  noise: (x: number, y: number) => number
+  /** The map's random stream, right after the geography took its draws. */
+  rnd: Gerador
+}
+
+function gerarTerreno(W: number, H: number, seed: number, geo: GeoId): Terreno {
+  const rnd = mulberry32(seed)
+  const { elevacao, ruido } = criarGeografia(rnd, W, H, geo)
+  const elev = new Float32Array(W * H)
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) elev[y * W + x] = elevacao(x, y)
+  const at = (x: number, y: number) => elev[Math.min(H - 1, Math.max(0, y)) * W + Math.min(W - 1, Math.max(0, x))]!
+  return { elev, at, noise: ruido, rnd }
+}
+
+// ---- default relief of both modes (used by a biome that must avoid it) ------------------------------------------------------------
+// Only the resulting list of symbols is memoised; no terrain is kept.
 const SONDAGENS = new Map<string, readonly SimboloRelevo[]>()
 
-/**
- * The default mountains and hill arcs of BOTH modes for these terrain parameters, merged. Each mode is run with its own
- * `mulberry32(seed)` (the same stream state the real render reaches) and stopped right after the default symbols are planned, so
- * nothing is drawn and the real render's random stream is untouched. `excluirBioma` is left out of the observation (a biome asking
- * for it must not trigger its own plan again).
- */
-/** Test/diagnostic hook: forgets the cached observations (the next request observes again). */
+/** Test/diagnostic hook: forgets the memoised relief (the next request plans it again). */
 export const limparSondagensDeRelevo = () => SONDAGENS.clear()
 
-export function relevoDeAmbosOsModos(W: number, H: number, seed: number, geo: GeoId, nivel: NivelHidro, biomas: OpcoesBiomas, excluirBioma: string): readonly SimboloRelevo[] {
-  const ativos = biomas.ativos.filter((a) => a.bioma.id !== excluirBioma)
-  const chave = `${W}x${H}|${seed}|${geo}|${nivel}|${assinaturaDosAtivos(ativos)}`
+/**
+ * The default mountains and hill arcs of BOTH modes for these terrain parameters, merged (colour first, then sepia). They come from
+ * the same planning functions the painters use, on a copy of the random stream, so nothing is painted and no stream is disturbed.
+ * `terreno` is the terrain of the render in progress; without it (tests, diagnostics) it is generated here, once.
+ * The result does not depend on the active biomes; they are only part of the memo key.
+ */
+export function relevoDeAmbosOsModos(W: number, H: number, seed: number, geo: GeoId, nivel: NivelHidro, biomas: OpcoesBiomas, excluirBioma: string, terreno?: Terreno): readonly SimboloRelevo[] {
+  const outros = biomas.ativos.filter((a) => a.bioma.id !== excluirBioma)
+  const chave = `${W}x${H}|${seed}|${geo}|${nivel}|${assinaturaDosAtivos(outros)}`
   const guardado = SONDAGENS.get(chave)
   if (guardado) return guardado
+  const { at, noise, rnd: inicio } = terreno ?? gerarTerreno(W, H, seed, geo)
+  const { obst } = hidrografiaDoTerreno({ W, H, at, noise }, ativos(nivel))
+  // each mode reads its own copy of the stream and takes, in the painter's order, every draw that comes before its symbols
+  const rndCor = inicio.clonar()
+  reservarGrao(rndCor, W, H)
+  planejarOndas({ W, H, at, rnd: rndCor })
+  const rndSepia = inicio.clonar()
+  reservarGrao(rndSepia, W, H)
+  const planejados = [...planejarGlifos({ W, H, at, rnd: rndCor, noise }, buildField(W, H, noise), obst), ...planejarGlifosClassico(W, H, at, rndSepia, noise, obst)]
   const todos: SimboloRelevo[] = []
-  for (const estilo of ['colorido', 'classico'] as const) {
-    let itens: { x: number; y: number; tipo: string; tam: number }[] | undefined
-    try {
-      renderTerrain(W, H, seed, estilo, geo, nivel, { ativos, registro: biomas.registro, aoPlanejarPadrao: (it) => { itens = it; throw PARADA } })
-    } catch (e) {
-      if (e !== PARADA) throw e
-    }
-    for (const s of itens ?? []) if (s.tipo === 'montanha' || s.tipo === 'colina') todos.push({ x: s.x, y: s.y, tipo: s.tipo, tam: s.tam })
-  }
+  for (const s of planejados) if (s.tipo === 'montanha' || s.tipo === 'colina') todos.push({ x: s.x, y: s.y, tipo: s.tipo, tam: s.tam })
   SONDAGENS.set(chave, todos)
   if (SONDAGENS.size > 8) SONDAGENS.delete(SONDAGENS.keys().next().value!)
   return todos
@@ -60,18 +79,16 @@ export function relevoDeAmbosOsModos(W: number, H: number, seed: number, geo: Ge
 export function renderTerrain(W = MAP_W, H = MAP_H, seed = 11, style: MapStyle = 'colorido', geo: GeoId = GEO_PADRAO, nivel: NivelHidro = 'alta', proto?: ProtoTerrasen | OpcoesBiomas): HTMLCanvasElement {
   // the historical ?terrasen parameter object is still accepted; everything inside works with the generic options
   const base = normalizarBiomas(proto)
-  const biomas: OpcoesBiomas = base.relevoPadrao || !base.ativos.length ? base : { ...base, relevoPadrao: (excluir) => relevoDeAmbosOsModos(W, H, seed, geo, nivel, base, excluir) }
-  const rnd = mulberry32(seed)
-  const { elevacao, ruido: n2 } = criarGeografia(rnd, W, H, geo)
-
-  const elev = new Float32Array(W * H)
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) elev[y * W + x] = elevacao(x, y)
+  const terreno = gerarTerreno(W, H, seed, geo)
+  const { elev, at, noise: n2 } = terreno
+  // the painters draw from their own copy: `terreno.rnd` stays right after the geography, where the relief planning starts
+  const rnd = terreno.rnd.clonar()
+  const biomas: OpcoesBiomas = base.relevoPadrao || !base.ativos.length ? base : { ...base, relevoPadrao: (excluir) => relevoDeAmbosOsModos(W, H, seed, geo, nivel, base, excluir, terreno) }
 
   const canvas = document.createElement('canvas')
   canvas.width = W
   canvas.height = H
   const ctx = canvas.getContext('2d')!
-  const at = (x: number, y: number) => elev[Math.min(H - 1, Math.max(0, y)) * W + Math.min(W - 1, Math.max(0, x))]!
 
   if (style === 'colorido') {
     paintColorido({ ctx, W, H, elev, at, rnd, noise: n2, hidro: ativos(nivel), biomas })
