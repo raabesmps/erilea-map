@@ -1,0 +1,90 @@
+{
+ "commit": "70f2618e1b2ca32c426b162cf2045e6424b81363",
+ "navegador": "159.0.8154.59",
+ "cenarios": {
+  "normal|cor|nenhum|padrao": {
+   "raster": "ce9f21027a9704e6336367daaab61cffe57077bdd24c8bb1ee3f1c12ecf552c3",
+   "svg": null,
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|sepia|nenhum|padrao": {
+   "raster": "7d79a020f47287c8f965ea1d372af9259b1164ff460b436fe55c4c6da1770135",
+   "svg": null,
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|cor|terrasen|vetor": {
+   "raster": "f852fe3c41d3429a345ee4ecd719dc98109805d58723958c606235a61163fa78",
+   "svg": "cf91491356ed4a979744f59499de9a5c78507280dfebfd49823245e21676d37a",
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|sepia|terrasen|vetor": {
+   "raster": "ca79a2e1d48e50661d4e511f6e2ad023e90aa34b8d3fd1a5cbd15a0b950fb98b",
+   "svg": "4379665043eb4c77a567e83f95e639c3acaa4b6c4ac8e10f69cc5ce09068b35d",
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|cor|terrasen|raster": {
+   "raster": "8c96ce99c81674a4800e79399d1a271e8c97814c77152bac29afd9b97d3e1bcf",
+   "svg": null,
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|sepia|terrasen|raster": {
+   "raster": "5a6926ae451a4a3b28f8b2e08ef28557cfae9c1135172f7fe2217bf69b9fd1cf",
+   "svg": null,
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|cor|adarlan|vetor": {
+   "raster": "33cec9756ee09c3b03e2d031b44d7a3584b3054ee4c4e4815e89f0bf85ef7c48",
+   "svg": "f2207d65bb2de1c6d362ebe0ac25510aa7c16f1c372902544c0cead9cd77443f",
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|sepia|adarlan|vetor": {
+   "raster": "e62454bc7dcfbcf9b03b0d254a17d593aa4f2aa020a847c8c7ffc990ebc78a45",
+   "svg": "ead566ad2009672421d6f7c7bd5ecd46308b581cddda41e497ac3a6bda995f36",
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|cor|adarlan|raster": {
+   "raster": "2d9440ffc191e1ecd93b771ec3e7996369727632040038e187b71c789e11943f",
+   "svg": null,
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|sepia|adarlan|raster": {
+   "raster": "59f255844df9a58f9425ada97013707a8ef6123afc8a535bed8ee61b84f7a9aa",
+   "svg": null,
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|cor|ambos|vetor": {
+   "raster": "fa9cd858505f51225b934b7738842ad1cf44ea7fcd63e2397c674eba39706b88",
+   "svg": "da187ed5072e31018d8936c8ce18a21556d18ff212ac17a0af496eb002e9fedd",
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|sepia|ambos|vetor": {
+   "raster": "4d42719a50bf2df87b6097da1ec8adfabf73c2b35a73c2eaed8f81ab75a27f96",
+   "svg": "5f5783ffbef215f8d19dcc3e5a4f2f2e2dbcbb5ff3a68295ba6c99a0e7539b1c",
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|cor|ambos|raster": {
+   "raster": "e5b0cdf3a4035fc0e53e2902ae3a8c4773781fe314050afc8f6e0be4c25fd41d",
+   "svg": null,
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  },
+  "normal|sepia|ambos|raster": {
+   "raster": "0b64b6a418088b344b278625cd5abf826a1a63f8ab989bd70edcc16e98f4b719",
+   "svg": null,
+   "geracoesDeTerreno": 1,
+   "chamadasAninhadas": 0
+  }
+ }
+}
